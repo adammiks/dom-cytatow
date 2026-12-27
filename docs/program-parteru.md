@@ -27,6 +27,14 @@ Stałe elementy programu:
 - **Gazeta Domu Cytatów** — nowości, odkrycia i wybrane cytaty.
 - **Księga Gości** — miejsce na refleksje odwiedzających.
 
+### Dostęp do kawiarni
+
+Kawiarnia Literacka będzie miała dwa wejścia:
+1. **Od strony holu wejściowego** — aby można było wejść do niej bezpośrednio po przekroczeniu bramy kamienicy.
+2. **Od strony Dziedzińca Myśli** — aby można było swobodnie przejść z dziedzińca do kawiarni i z powrotem.
+
+Dwa wejścia mają uczynić kawiarnię naturalnym łącznikiem między wnętrzem kamienicy a jej centralnym dziedzińcem. Ich dokładne położenie i rozwiązanie komunikacyjne zostaną ustalone na rzucie parteru.
+
 ## Przestrzenie wspólne
 
 - **Hol wejściowy** — powitanie, opis kamienicy, plan pięter i nawigacja.
