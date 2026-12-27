@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="920" viewBox="0 0 1200 920" role="img" aria-labelledby="t d">
+<title id="t">DOM CYTATÓW — RZUT PARTERU</title><desc id="d">Schemat koncepcyjny: 9 pokoi tematycznych i jedna Kawiarnia Literacka.</desc>
+<style>
+text{font-family:Georgia,serif;fill:#28231e}.small{font-size:17px}.label{font-size:21px;font-weight:bold}.room{fill:#f4eadb;stroke:#594b3b;stroke-width:3}.gallery{fill:#e9dfd0;stroke:#8b7964;stroke-width:2}.yard{fill:#e3eadc;stroke:#52634e;stroke-width:4}.core{fill:#ddd2c2;stroke:#594b3b;stroke-width:3}.title{font-size:32px;font-weight:bold}.sub{font-size:19px;fill:#65594d}
+</style>
+<rect width="1200" height="920" fill="#faf7f0"/>
+<text x="600" y="48" text-anchor="middle" class="title">DOM CYTATÓW — RZUT PARTERU</text>
+<text x="600" y="78" text-anchor="middle" class="sub">Schemat koncepcyjny: 9 pokoi tematycznych i jedna Kawiarnia Literacka.</text>
+<rect x="100" y="120" width="1000" height="700" fill="#fffdf8" stroke="#382f27" stroke-width="9"/>
+<!-- central courtyard and surrounding galleries -->
+<rect x="355" y="330" width="490" height="280" class="yard"/>
+<text x="600" y="455" text-anchor="middle" class="title">DZIEDZINIEC</text><text x="600" y="490" text-anchor="middle" class="label">MYŚLI</text><text x="600" y="525" text-anchor="middle" class="small">otwarty od góry</text>
+<rect x="285" y="260" width="630" height="420" fill="none" stroke="#9b8b77" stroke-width="34"/>
+<text x="600" y="296" text-anchor="middle" class="small">GALERIA / KORYTARZ OBWODOWY</text>
+<!-- Front wing rooms -->
+<rect x="120" y="135" width="250" height="110" class="room"/><text x="245" y="180" text-anchor="middle" class="label">POKÓJ 1</text>
+<rect x="375" y="135" width="250" height="110" class="room"/><text x="500" y="180" text-anchor="middle" class="label">POKÓJ 2</text>
+<rect x="630" y="135" width="250" height="110" class="room"/><text x="755" y="180" text-anchor="middle" class="label">POKÓJ 3</text>
+<!-- side wings -->
+<rect x="120" y="275" width="135" height="210" class="room"/><text x="187" y="375" text-anchor="middle" class="label">POKÓJ 6</text>
+<rect x="120" y="495" width="135" height="210" class="room"/><text x="187" y="595" text-anchor="middle" class="label">POKÓJ 7</text>
+<rect x="945" y="275" width="135" height="210" class="room"/><text x="1012" y="375" text-anchor="middle" class="label">POKÓJ 4</text>
+<rect x="945" y="495" width="135" height="210" class="room"/><text x="1012" y="595" text-anchor="middle" class="label">POKÓJ 5</text>
+<!-- rear wing -->
+<rect x="120" y="710" width="250" height="95" class="room"/><text x="245" y="768" text-anchor="middle" class="label">POKÓJ 8</text>
+<rect x="375" y="710" width="250" height="95" class="room"/><text x="500" y="768" text-anchor="middle" class="label">POKÓJ 9</text>
+<rect x="630" y="710" width="250" height="95" class="room"/><text x="755" y="768" text-anchor="middle" class="label">KAWIARNIA LITERACKA</text>
+<!-- circulation cores, schematic -->
+<rect x="895" y="135" width="185" height="110" class="core"/><text x="987" y="175" text-anchor="middle" class="small">KLATKA</text><text x="987" y="199" text-anchor="middle" class="small">SCHODOWA</text>
+<rect x="120" y="135" width="0" height="0" fill="none"/>
+<rect x="895" y="710" width="185" height="95" class="core"/><text x="987" y="752" text-anchor="middle" class="small">ZAPLECZE /</text><text x="987" y="775" text-anchor="middle" class="small">KOMUNIKACJA</text>
+<path d="M600 820 L600 855" stroke="#382f27" stroke-width="5"/><path d="M585 842 L600 860 L615 842" fill="none" stroke="#382f27" stroke-width="5"/>
+<text x="600" y="892" text-anchor="middle" class="small">STRONA ULICY / WEJŚCIE GŁÓWNE — UKŁAD DO DOPRACOWANIA</text>
+</svg>
