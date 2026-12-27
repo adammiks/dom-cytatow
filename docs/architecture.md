@@ -1,0 +1,78 @@
+# Etap I – plan architektoniczny
+
+## 1. Program budynku
+
+Przyjęty program kondygnacji:
+
+| Poziom | Program |
+|---|---|
+| Parter | 9 pokoi tematycznych + jedyna Kawiarnia Literacka |
+| I piętro | 10 pokoi tematycznych |
+| II piętro | 10 pokoi tematycznych |
+| III piętro | 10 pokoi tematycznych |
+| Poddasze | 10 pokoi tematycznych |
+
+Poddasze jest pełną kondygnacją użytkową w ramach wirtualnego modelu. Ostateczny kształt dachu i wysokość pomieszczeń zostaną dopracowane na przekroju.
+
+## 2. Charakter i bryła
+
+Kamienica ma przypominać warszawską kamienicę mieszczańską z drugiej połowy XIX wieku, inspirowaną zabudową Nowego Światu i Krakowskiego Przedmieścia oraz literackim obrazem Warszawy z „Lalki” i „Katarynki”.
+
+Cechy bryły:
+- zwarta, miejska elewacja od ulicy;
+- reprezentacyjna brama przejazdowa;
+- wysokie okna, gzymsy i oszczędne dekoracje historyzujące;
+- pięć poziomów użytkowych: parter, trzy piętra i poddasze;
+- dach mansardowy lub wysoki dach miejski – do rozstrzygnięcia na elewacji;
+- wewnętrzne, prostokątne podwórko-studnia otwarte ku niebu.
+
+Nie kopiujemy konkretnego istniejącego budynku. Tworzymy własną, wiarygodną kamienicę w tym stylu.
+
+## 3. Dziedziniec Myśli
+
+Podwórko-studnia jest pustą przestrzenią w środku rzutu budynku, a nie dodatkowym pokojem. Otaczają je ściany kamienicy, galerie komunikacyjne i okna pomieszczeń. Jest otwarte od góry.
+
+Proponowane elementy:
+- brukowana nawierzchnia;
+- latarnia i ławki;
+- donice z zielenią i pnączami;
+- galerie z żeliwnymi balustradami;
+- przejście bramne łączące ulicę z dziedzińcem.
+
+## 4. Zasada powtarzalnego piętra
+
+Każde z trzech pięter (I–III) oraz poddasze otrzymuje ten sam schemat funkcjonalny i tę samą liczbę pokoi: dziesięć. Zmieniają się nazwy, tematy i wystrój pokoi, nie ich położenie w planie.
+
+Parter zachowuje tę samą logikę obiegu i zasadniczy rytm pomieszczeń, ale ma dziewięć pokoi tematycznych; dziesiąte pomieszczenie zajmuje jedyna Kawiarnia Literacka.
+
+## 5. Wstępny schemat organizacji rzutu
+
+To schemat funkcjonalny, nie dokumentacja budowlana. Dokładne proporcje, wymiary, położenie klatki schodowej, bramy i drzwi zostaną zatwierdzone na rysunku SVG.
+
+- Budynek ma front od strony ulicy.
+- Brama prowadzi z ulicy na wewnętrzny dziedziniec.
+- Dziedziniec znajduje się w środku kwartału zabudowy.
+- Pokoje rozmieszczone są wokół dziedzińca w obwodowym układzie skrzydeł.
+- Galerie i korytarze zapewniają dostęp do pokoi i łączą się z główną klatką schodową.
+- Klatka schodowa ma stałe położenie na wszystkich kondygnacjach.
+- Kawiarnia Literacka znajduje się na parterze, w pomieszczeniu dostępnym z głównego ciągu komunikacyjnego i pozostaje jedyna w budynku.
+
+## 6. Rysunki, które zatwierdzimy
+
+1. Rzut sytuacyjny: ulica, fasada, brama i dziedziniec.
+2. Rzut typowego piętra: dziesięć pokoi, komunikacja i klatka schodowa.
+3. Rzut parteru: dziewięć pokoi tematycznych i Kawiarnia Literacka.
+4. Rzut poddasza: dziesięć pokoi w tym samym układzie.
+5. Przekrój pionowy: wysokości kondygnacji, otwarty dziedziniec, galerie, schody i dach.
+6. Elewacja frontowa.
+
+## 7. Decyzje nadal otwarte
+
+- Dokładny kształt rzutu i proporcje dziedzińca.
+- Dokładne położenie bramy i klatki schodowej.
+- Czy galerie wokół dziedzińca są otwarte na każdej kondygnacji, czy częściowo osłonięte.
+- Szczegółowy układ drzwi i okien.
+- Forma dachu i sposób doświetlenia poddasza.
+- Ostateczne nazwy i tematy pokoi.
+
+**Zasada pracy:** najpierw zatwierdzamy logiczny i spójny rzut całej kamienicy. Dopiero potem przenosimy go do HTML i SVG oraz projektujemy dekoracje wnętrz.
