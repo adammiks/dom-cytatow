@@ -16,12 +16,12 @@
 <!-- roof and attic -->
 <path d="M190 250 L600 115 L1010 250 Z" fill="#b9a58d" stroke="#594b3b" stroke-width="6"/>
 <path d="M475 250 L600 115 L725 250" fill="none" stroke="#594b3b" stroke-width="4"/>
-<text x="600" y="215" text-anchor="middle" class="level">PODDASZE</text>
-<text x="330" y="300" text-anchor="middle" class="level">III PIĘTRO</text>
-<text x="330" y="410" text-anchor="middle" class="level">II PIĘTRO</text>
-<text x="330" y="520" text-anchor="middle" class="level">I PIĘTRO</text>
-<text x="330" y="630" text-anchor="middle" class="level">PARTER</text>
-<text x="330" y="755" text-anchor="middle" class="small">wejście / hol</text>
+<text x="600" y="315" text-anchor="middle" class="level">PODDASZE</text>
+<text x="330" y="425" text-anchor="middle" class="level">III PIĘTRO</text>
+<text x="330" y="535" text-anchor="middle" class="level">II PIĘTRO</text>
+<text x="330" y="645" text-anchor="middle" class="level">I PIĘTRO</text>
+<text x="330" y="755" text-anchor="middle" class="level">PARTER</text>
+<text x="330" y="790" text-anchor="middle" class="small">wejście / hol</text>
 <!-- future extension -->
 <path d="M210 250H990 M210 140H990 M210 140V250 M990 140V250" class="future"/>
 <text x="1015" y="175" class="small">MOŻLIWE</text><text x="1015" y="199" class="small">DODATKOWE</text><text x="1015" y="223" class="small">PIĘTRA</text>
