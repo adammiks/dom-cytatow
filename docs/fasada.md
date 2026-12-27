@@ -11,7 +11,14 @@ Fasada Domu Cytatów ma przedstawiać realistyczną, niemal fotograficzną rekon
 - gzymsy i subtelne detale architektoniczne;
 - solidna, reprezentacyjna brama wejściowa;
 - widoczne ślady czasu, bez efektu ruiny lub zaniedbania;
-- dyskretny szyld z napisem „Dom Cytatów”, harmonijnie wpisany w fasadę.
+- elegancka markiza nad wejściem, na której przedniej części widnieje wyraźny napis „Dom Cytatów”;
+- czerwony dywan rozłożony przed wejściem, prowadzący od chodnika do bramy.
+
+### Markiza i wejście
+
+Markiza ma przypominać eleganckie zadaszenie wejściowe spotykane przed klasycznymi hotelami. Proponowany kierunek kolorystyczny to ciemny burgund lub głęboka czerwień, z jasnym, czytelnym napisem „Dom Cytatów” na przedniej falbanie lub przednim panelu. Wykończenie powinno być staranne i subtelne, dopasowane do historycznej fasady.
+
+Czerwony dywan ma tworzyć zapraszającą drogę do wejścia. Całość powinna wyglądać uroczyście i gościnnie, ale bez przesadnego przepychu i skojarzenia z galą lub luksusowym hotelem. To znak rozpoznawczy domu literatury.
 
 ### Bez wskazania konkretnego adresu
 
