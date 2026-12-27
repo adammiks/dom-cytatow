@@ -83,7 +83,27 @@ I piętro otrzymuje temat przewodni **„Człowiek i życie”**, a nazwę użyt
 
 Inspiracją literacką dla klimatu tego piętra są między innymi „Noce i dnie” Marii Dąbrowskiej. To inspiracja tematyczna, nie ograniczenie zbioru do jednego utworu czy epoki. Piętro koncentruje się na drodze życiowej, codziennych zajęciach i doświadczeniach człowieka; parter pozostaje przestrzenią uczuć i relacji.
 
-## 8. Decyzje nadal otwarte
+
+## 9. Zatwierdzony program III piętra – Człowiek i społeczeństwo
+
+III piętro otrzymuje temat przewodni **„Człowiek i społeczeństwo”**. Jego literackimi patronami są Bolesław Prus i Stefan Żeromski. Piętro skupia się na życiu zbiorowym, nierównościach, odpowiedzialności społecznej, historii i relacji jednostki ze wspólnotą.
+
+Dziesięć pokoi:
+
+1. Społeczeństwo i jego warstwy.
+2. Bieda i bogactwo.
+3. Sprawiedliwość i niesprawiedliwość.
+4. Władza i polityka.
+5. Patriotyzm i ojczyzna.
+6. Historia i pamięć narodowa.
+7. Wojna i pokój.
+8. Praca społeczna i odpowiedzialność.
+9. Człowiek wobec innych ludzi.
+10. Ideały i rozczarowania społeczne.
+
+Punkty odniesienia obejmują między innymi „Lalkę”, „Emancypantki” i „Faraona” Bolesława Prusa oraz „Ludzi bezdomnych”, „Syzyfowe prace” i „Przedwiośnie” Stefana Żeromskiego. Są to inspiracje, a kolekcja pozostaje otwarta na literaturę polską i światową.
+
+## 10. Decyzje nadal otwarte
 
 - Dokładny kształt rzutu i proporcje dziedzińca.
 - Dokładne położenie bramy i klatki schodowej.
