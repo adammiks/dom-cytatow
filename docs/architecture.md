@@ -73,6 +73,6 @@ To schemat funkcjonalny, nie dokumentacja budowlana. Dokładne proporcje, wymiar
 - Czy galerie wokół dziedzińca są otwarte na każdej kondygnacji, czy częściowo osłonięte.
 - Szczegółowy układ drzwi i okien.
 - Forma dachu i sposób doświetlenia poddasza.
-- Ostateczne nazwy i tematy pokoi.
+- Ostateczne nazwy i tematy pokoi na piętrach I–III oraz poddaszu. Program parteru został zatwierdzony i opisany w `docs/program-parteru.md`.
 
 **Zasada pracy:** najpierw zatwierdzamy logiczny i spójny rzut całej kamienicy. Dopiero potem przenosimy go do HTML i SVG oraz projektujemy dekoracje wnętrz.
