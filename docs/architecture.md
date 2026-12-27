@@ -66,7 +66,24 @@ To schemat funkcjonalny, nie dokumentacja budowlana. Dokładne proporcje, wymiar
 5. Przekrój pionowy: wysokości kondygnacji, otwarty dziedziniec, galerie, schody i dach.
 6. Elewacja frontowa.
 
-## 7. Decyzje nadal otwarte
+## 7. Zatwierdzony program I piętra – Dom Życia Codziennego
+
+I piętro otrzymuje temat przewodni **„Człowiek i życie”**, a nazwę użytkową **„Dom Życia Codziennego”**. Program obejmuje dziesięć pokoi:
+
+1. Codzienność i zwyczajne chwile.
+2. Rodzina i dom.
+3. Dzieciństwo i dorastanie.
+4. Praca i obowiązki.
+5. Marzenia i ambicje.
+6. Doświadczenie i życiowa mądrość.
+7. Szczęście w prostych rzeczach.
+8. Wybory i konsekwencje.
+9. Człowiek wobec losu.
+10. Starzenie się i wspomnienia.
+
+Inspiracją literacką dla klimatu tego piętra są między innymi „Noce i dnie” Marii Dąbrowskiej. To inspiracja tematyczna, nie ograniczenie zbioru do jednego utworu czy epoki. Piętro koncentruje się na drodze życiowej, codziennych zajęciach i doświadczeniach człowieka; parter pozostaje przestrzenią uczuć i relacji.
+
+## 8. Decyzje nadal otwarte
 
 - Dokładny kształt rzutu i proporcje dziedzińca.
 - Dokładne położenie bramy i klatki schodowej.
