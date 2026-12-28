@@ -199,3 +199,20 @@ Plik: [wariant-koncepcyjny-galerii-od-strony-dziedzinca.svg](rysunki/wariant-kon
 
 Rysunek ma charakter poglądowy. Nie określa rzeczywistych wymiarów, przekrojów, konstrukcji ani parametrów balustrad i oświetlenia. Nie jest jeszcze zatwierdzonym projektem wykonawczym.
 
+### Zatwierdzenie koncepcji galerii od strony Dziedzińca Myśli
+
+Użytkownik zaakceptował koncepcyjny widok galerii od strony Dziedzińca Myśli jako elegancki i zgodny z przyjętą wizją wnętrza kamienicy.
+
+Zaakceptowany kierunek obejmuje:
+- jasne ściany i ciemną boazerię z orzecha;
+- ciemne drewniane drzwi z geometrycznymi frezowaniami;
+- geometryczne balustrady z motywami wachlarzy i promieni, w wykończeniu starego złota / satynowego mosiądzu;
+- ciemne drewniane pochwyty;
+- jasne kamienne posadzki z subtelnym geometrycznym obramowaniem;
+- stopniowane sufity art déco;
+- ciepłe, ukryte oświetlenie pośrednie uzupełnione dyskretnymi kinkietami;
+- spójny widok pięciu poziomów galerii otwierających się na Dziedziniec Myśli.
+
+Plik: [wariant-koncepcyjny-galerii-od-strony-dziedzinca.svg](rysunki/wariant-koncepcyjny-galerii-od-strony-dziedzinca.svg).
+
+Status: koncepcja wizualna galerii została zaakceptowana. Rysunek pozostaje poglądowy i nie stanowi projektu wykonawczego; wymiary, konstrukcja, parametry balustrad, instalacje i oświetlenie wymagają dalszego opracowania oraz weryfikacji technicznej.
