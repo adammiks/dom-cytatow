@@ -344,3 +344,19 @@ Zatwierdzenie obejmuje następujące założenia funkcjonalne:
 Rysunek jest zatwierdzoną koncepcją funkcjonalną i wizualną parteru. Nie stanowi projektu budowlanego ani potwierdzenia zgodności z przepisami. Dokładne wymiary, proporcje, grubości ścian, otwory i kierunki otwierania drzwi, geometria schodów, dostępność, konstrukcja oraz drogi ewakuacyjne wymagają dalszego sprawdzenia technicznego przez uprawnionego projektanta. Ewentualne korekty techniczne nie powinny zmieniać zatwierdzonego programu i logiki funkcjonalnej bez ponownej konsultacji z użytkownikiem.
 
 Akceptacja dotyczy wariantu koncepcyjnego na gałęzi roboczej `draft/korytarze-i-klatka-schodowa`. Nie oznacza scalenia zmian z gałęzią `main` ani rozpoczęcia programowania aplikacji.
+
+
+## 19. Robocze ustalenia przestrzenne poddasza — kąciki wypoczynkowe
+
+W ramach dalszego opracowania wariantu poddasza przyjęto do uwzględnienia osobne, wyraźnie wydzielone kąciki wypoczynkowe w każdym z dziesięciu pokoi. Nie zmienia to zatwierdzonego programu literackiego poddasza ani układu komunikacji.
+
+Kąciki mają być lokalizowane w strefach pod skosami dachu i tworzyć kameralne miejsca do czytania, odpoczynku oraz spokojnej refleksji. Ich wydzielenie może wykorzystywać:
+- niskie biblioteczki lub ażurowe regały;
+- dywaniki oraz miękkie siedziska, fotele lub szezlongi;
+- subtelne, ciepłe oświetlenie;
+- odmienną, lecz spójną z pokojem kolorystykę i dekoracje;
+- niewielkie parawany, wyłącznie tam, gdzie pozwala na to przestrzeń i nie ograniczają przejść ani dostępu do wyposażenia.
+
+Każdy kącik powinien zachować indywidualny charakter wynikający z tematu danego pokoju, przy wspólnej atmosferze przytulności. Najniższe partie pod skosami należy wykorzystywać na niskie meble i zabudowę; główne przejścia oraz wyposażenie wymagające pozycji stojącej pozostają w strefach o odpowiedniej wysokości.
+
+Zasady te są roboczymi wytycznymi do dopracowania rzutu i aranżacji, a nie zatwierdzeniem całego wariantu poddasza. Należy sprawdzić, czy każda strefa jest czytelnie wydzielona i nie koliduje z drzwiami, komunikacją, dostępem do wyposażenia ani wymaganymi wysokościami użytkowymi. Ostateczny zasięg skosów, wysokości i możliwości aranżacyjne wymagają koordynacji z przekrojem oraz projektem dachu.
