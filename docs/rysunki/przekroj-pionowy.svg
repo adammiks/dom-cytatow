@@ -1,19 +1,110 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1100" viewBox="0 0 1400 1100" role="img" aria-labelledby="t d">
-<title id="t">Dom Cytatów — skoordynowany przekrój pionowy</title><desc id="d">Pięć poziomów, cztery galerie, otwarty dziedziniec i pion komunikacji schodowej w prawym górnym narożniku dziedzińca.</desc>
-<style>text{font-family:Georgia,serif;fill:#28231e}.title{font-size:32px;font-weight:bold}.level{font-size:20px;font-weight:bold}.small{font-size:15px}.wall{fill:#eadfce;stroke:#594b3b;stroke-width:4}.slab{stroke:#594b3b;stroke-width:10}.yard{fill:#e3eadc;stroke:#52634e;stroke-width:3}.gallery{fill:#d7c8b3;stroke:#6f5c48;stroke-width:2}.stair{fill:none;stroke:#6c5745;stroke-width:6}</style>
-<rect width="1400" height="1100" fill="#faf7f0"/><text x="700" y="45" text-anchor="middle" class="title">DOM CYTATÓW — PRZEKRÓJ PIONOWY</text>
-<text x="700" y="75" text-anchor="middle" class="small">Pięć poziomów • otwarty dziedziniec • schody w stałym narożniku</text>
-<rect x="130" y="210" width="1140" height="720" class="wall"/>
-<rect x="500" y="300" width="400" height="630" class="yard"/>
-<text x="700" y="560" text-anchor="middle" class="level">DZIEDZINIEC MYŚLI</text><text x="700" y="590" text-anchor="middle" class="small">otwarty ku niebu</text>
-<path d="M500 210V120 M900 210V120" stroke="#8ba17d" stroke-width="3" stroke-dasharray="8 8"/><text x="700" y="110" text-anchor="middle" class="small">NIEBO — BRAK ZADASZENIA</text>
-<g class="slab"><path d="M130 790H500 M900 790H1270 M130 650H500 M900 650H1270 M130 510H500 M900 510H1270 M130 370H500 M900 370H1270 M130 930H1270"/></g>
-<g class="gallery"><rect x="460" y="780" width="80" height="12"/><rect x="860" y="780" width="80" height="12"/><rect x="460" y="640" width="80" height="12"/><rect x="860" y="640" width="80" height="12"/><rect x="460" y="500" width="80" height="12"/><rect x="860" y="500" width="80" height="12"/><rect x="460" y="360" width="80" height="12"/><rect x="860" y="360" width="80" height="12"/></g>
-<g class="stair"><path d="M815 930l70 -65h-70l70 -75h-70l70 -75h-70l70 -75h-70l70 -75h-70l70 -75"/></g>
-<g stroke="#6c5745" stroke-width="4"><path d="M885 865H900 M885 715H900 M885 565H900 M885 415H900"/></g>
-<text x="850" y="600" class="small" transform="rotate(-90 850 600)" text-anchor="middle">SCHODY DWUBIEGOWE ZE SPOCZNIKAMI</text>
-<path d="M100 210L700 65L1300 210" fill="#74665a" stroke="#382f27" stroke-width="6"/>
-<g class="level"><text x="260" y="875">PARTER</text><text x="260" y="735">I PIĘTRO</text><text x="260" y="595">II PIĘTRO</text><text x="260" y="455">III PIĘTRO</text><text x="260" y="315">PODDASZE</text></g>
-<text x="700" y="1010" text-anchor="middle" class="small">Schemat koordynacyjny — wysokości, konstrukcja i parametry schodów pozostają orientacyjne.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1180" viewBox="0 0 1600 1180" role="img" aria-labelledby="t d">
+<title id="t">Dom Cytatów — przekrój pionowy z dachem mansardowym</title>
+<desc id="d">Roboczy przekrój koordynacyjny pięciopoziomowej kamienicy. Dach mansardowy z lukarnami przykrywa skrzydła budynku, a Dziedziniec Myśli pozostaje otwarty ku niebu. Pokazano galerie i schematyczny pion schodów ze spocznikami.</desc>
+<style>
+text{font-family:Georgia,serif;fill:#302820}.title{font-size:31px;font-weight:bold}.sub{font-size:16px;fill:#65594d}.level{font-size:19px;font-weight:bold}.label{font-size:15px}.small{font-size:13px}.tiny{font-size:11px}.wall{fill:#e7d9c6;stroke:#594b3b;stroke-width:4}.slab{stroke:#594b3b;stroke-width:9}.gallery{fill:#cdbba3;stroke:#6f5c48;stroke-width:2}.yard{fill:#e6eddf;stroke:#64765b;stroke-width:3}.roof{fill:#76665b;stroke:#382f27;stroke-width:6}.roofline{fill:none;stroke:#382f27;stroke-width:6}.stair{fill:none;stroke:#705840;stroke-width:5}.landing{fill:#cdbba3;stroke:#594b3b;stroke-width:2}.dormer{fill:#e7d9c6;stroke:#382f27;stroke-width:4}.window{fill:#d7e2df;stroke:#594b3b;stroke-width:2}.guide{stroke:#9b8b78;stroke-width:1.5;stroke-dasharray:6 6}.green{fill:#e3eadc;stroke:#61775b;stroke-width:2}
+</style>
+<rect width="1600" height="1180" fill="#faf7f0"/>
+<text x="800" y="42" text-anchor="middle" class="title">DOM CYTATÓW — PRZEKRÓJ PIONOWY</text>
+<text x="800" y="72" text-anchor="middle" class="sub">WARIANT KOORDYNACYJNY • pięć poziomów • dach mansardowy • otwarty Dziedziniec Myśli</text>
+
+<!-- Building mass and floor bands -->
+<rect x="150" y="250" width="1300" height="700" class="wall"/>
+<rect x="590" y="250" width="420" height="700" class="yard"/>
+<text x="800" y="525" text-anchor="middle" class="level">DZIEDZINIEC MYŚLI</text>
+<text x="800" y="553" text-anchor="middle" class="label">otwarty ku niebu — bez zadaszenia</text>
+<path d="M590 235V115 M1010 235V115" class="guide"/>
+<text x="800" y="105" text-anchor="middle" class="label">OTWARTA PRZESTRZEŃ NAD DZIEDZIŃCEM</text>
+
+<!-- floor slabs, deliberately interrupted across courtyard -->
+<g class="slab">
+<path d="M150 790H590 M1010 790H1450"/>
+<path d="M150 630H590 M1010 630H1450"/>
+<path d="M150 470H590 M1010 470H1450"/>
+<path d="M150 310H590 M1010 310H1450"/>
+<path d="M150 950H1450"/>
+</g>
+
+<!-- Galleries at each level -->
+<g class="gallery">
+<rect x="540" y="778" width="90" height="12"/><rect x="970" y="778" width="90" height="12"/>
+<rect x="540" y="618" width="90" height="12"/><rect x="970" y="618" width="90" height="12"/>
+<rect x="540" y="458" width="90" height="12"/><rect x="970" y="458" width="90" height="12"/>
+<rect x="540" y="298" width="90" height="12"/><rect x="970" y="298" width="90" height="12"/>
+</g>
+<g stroke="#594b3b" stroke-width="3">
+<path d="M540 778v-22 M630 778v-22 M970 778v-22 M1060 778v-22"/>
+<path d="M540 618v-22 M630 618v-22 M970 618v-22 M1060 618v-22"/>
+<path d="M540 458v-22 M630 458v-22 M970 458v-22 M1060 458v-22"/>
+<path d="M540 298v-22 M630 298v-22 M970 298v-22 M1060 298v-22"/>
+</g>
+<g class="small">
+<text x="585" y="765" text-anchor="middle">GALERIA</text><text x="1015" y="765" text-anchor="middle">GALERIA</text>
+<text x="585" y="605" text-anchor="middle">GALERIA</text><text x="1015" y="605" text-anchor="middle">GALERIA</text>
+<text x="585" y="445" text-anchor="middle">GALERIA</text><text x="1015" y="445" text-anchor="middle">GALERIA</text>
+<text x="585" y="285" text-anchor="middle">GALERIA</text><text x="1015" y="285" text-anchor="middle">GALERIA</text>
+</g>
+
+<!-- conceptual stair core alongside the court, landings aligned with galleries -->
+<rect x="1015" y="300" width="120" height="650" fill="#eee5d8" stroke="#705840" stroke-width="3"/>
+<g class="stair">
+<path d="M1030 940l80 -75h-80l80 -85h-80l80 -75h-80l80 -85h-80l80 -75h-80l80 -85h-80l80 -75"/>
+</g>
+<g class="landing">
+<rect x="1020" y="778" width="105" height="12"/><rect x="1020" y="618" width="105" height="12"/><rect x="1020" y="458" width="105" height="12"/><rect x="1020" y="298" width="105" height="12"/>
+</g>
+<text x="1100" y="610" class="small" text-anchor="middle" transform="rotate(-90 1100 610)">WYDZIELONA KLATKA SCHODOWA • BIEGI I SPOCZNIKI</text>
+<path d="M1010 784H1020 M1010 624H1020 M1010 464H1020 M1010 304H1020" stroke="#8b5747" stroke-width="5"/>
+
+<!-- Mansard roof: separate roof volumes on both wings, leaving courtyard fully open -->
+<path d="M150 250 L255 130 L470 72 L590 72 L590 250 Z" class="roof"/>
+<path d="M1010 250 L1010 72 L1130 72 L1345 130 L1450 250 Z" class="roof"/>
+<path d="M150 250L255 130L470 72L590 72 M1010 72L1130 72L1345 130L1450 250" class="roofline"/>
+<path d="M255 130L470 72 M1130 72L1345 130" stroke="#9b8c7b" stroke-width="3" fill="none"/>
+<text x="365" y="105" text-anchor="middle" fill="#fff7eb" style="font-size:15px">POŁAĆ MANSARDOWA</text>
+<text x="1235" y="105" text-anchor="middle" fill="#fff7eb" style="font-size:15px">POŁAĆ MANSARDOWA</text>
+
+<!-- Dormers on the mansard slopes -->
+<g class="dormer">
+<path d="M255 190L282 145L309 190Z"/><rect x="265" y="190" width="34" height="47" class="window"/>
+<path d="M395 150L422 105L449 150Z"/><rect x="405" y="150" width="34" height="54" class="window"/>
+<path d="M1151 190L1178 145L1205 190Z"/><rect x="1161" y="190" width="34" height="47" class="window"/>
+<path d="M1291 150L1318 105L1345 150Z"/><rect x="1301" y="150" width="34" height="54" class="window"/>
+</g>
+<g class="small">
+<text x="350" y="225" text-anchor="middle">LUKARNA</text><text x="1245" y="225" text-anchor="middle">LUKARNA</text>
+</g>
+
+<!-- attic use zones under slopes -->
+<rect x="170" y="265" width="340" height="38" class="green"/>
+<rect x="1090" y="265" width="340" height="38" class="green"/>
+<text x="340" y="291" text-anchor="middle" class="small">STREFA POD SKOSEM • NISKIE WYPOSAŻENIE</text>
+<text x="1260" y="291" text-anchor="middle" class="small">STREFA POD SKOSEM • NISKIE WYPOSAŻENIE</text>
+<text x="800" y="275" text-anchor="middle" class="tiny">PODDASZE — GŁÓWNA STREFA UŻYTKOWA POZA NAJNIŻSZYMI SKOSAMI</text>
+
+<!-- floor labels -->
+<g class="level">
+<text x="205" y="900">PARTER</text>
+<text x="205" y="740">I PIĘTRO</text>
+<text x="205" y="580">II PIĘTRO</text>
+<text x="205" y="420">III PIĘTRO</text>
+<text x="205" y="260">PODDASZE</text>
+</g>
+<g class="guide">
+<path d="M140 950H1460 M140 790H1460 M140 630H1460 M140 470H1460 M140 310H1460"/>
+</g>
+
+<!-- ground and courtyard garden -->
+<path d="M90 950H1510" stroke="#382f27" stroke-width="7"/>
+<ellipse cx="800" cy="925" rx="100" ry="18" fill="#b7c9a9" stroke="#61775b" stroke-width="2"/>
+<circle cx="760" cy="914" r="13" fill="#6f8a60"/><circle cx="800" cy="906" r="17" fill="#78966b"/><circle cx="840" cy="914" r="13" fill="#66865a"/>
+<text x="800" y="985" text-anchor="middle" class="small">poziom terenu / posadzka parteru</text>
+
+<!-- explanatory callouts -->
+<rect x="120" y="1020" width="1360" height="115" rx="7" fill="#f0e9de" stroke="#c8b9a5" stroke-width="2"/>
+<text x="150" y="1050" class="label" font-weight="bold">ZAŁOŻENIA PRZEKROJU</text>
+<text x="150" y="1076" class="small">• Dach mansardowy przykrywa skrzydła kamienicy; lukarny doświetlają poddasze. Dziedziniec pozostaje otwarty ku niebu.</text>
+<text x="150" y="1099" class="small">• Galerie i stropy są pokazane na pięciu poziomach; pion schodów ze spocznikami ma łączyć galerie kolejnych kondygnacji.</text>
+<text x="150" y="1122" class="small">• Skosy i strefy niskiego wyposażenia są orientacyjne. Wysokości, konstrukcja, geometria schodów, wymiary i zgodność z przepisami wymagają weryfikacji projektowej.</text>
 </svg>
