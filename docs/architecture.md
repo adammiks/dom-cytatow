@@ -378,3 +378,22 @@ Zatwierdzenie koncepcji obejmuje:
 Program dziesięciu pokoi pozostaje bez zmian. Akceptacja dotyczy koncepcji funkcjonalnej i aranżacyjnej, nie projektu budowlanego ani potwierdzenia zgodności z przepisami. Przebieg i wysokość skosów, konstrukcja dachu, rozmieszczenie i parametry lukarn, wysokości użytkowe, ergonomia, rzeczywiste wymiary, dostępność oraz drogi ewakuacyjne wymagają dalszej weryfikacji technicznej przez uprawnionego projektanta.
 
 Rysunek i niniejsze ustalenia pozostają na gałęzi roboczej `draft/korytarze-i-klatka-schodowa`. Zatwierdzenie koncepcji poddasza nie oznacza scalenia tej gałęzi z `main` ani rozpoczęcia programowania aplikacji.
+
+
+
+## 21. Dach mansardowy — decyzja i aktualizacja przekroju pionowego
+
+Użytkownik wybrał **dach mansardowy** jako docelowy kierunek architektoniczny Domu Cytatów. Decyzja wynika z historycznego charakteru warszawskiej kamienicy z drugiej połowy XIX wieku oraz potrzeby uzyskania użytecznej przestrzeni na poddaszu.
+
+Przyjęte założenia koncepcyjne:
+- dach mansardowy przykrywa skrzydła kamienicy;
+- załamanie połaci mansardowej ma umożliwiać lepsze wykorzystanie przestrzeni poddasza;
+- lukarny doświetlają pokoje poddasza; ich liczba, rozmieszczenie, proporcje i konstrukcja pozostają do dalszego opracowania;
+- Dziedziniec Myśli pozostaje całkowicie otwarty ku niebu — dach nie może go przykrywać ani zamykać;
+- strefy o najmniejszej wysokości pod skosami służą przede wszystkim niskiej zabudowie i wydzielonym kącikom wypoczynkowym; główne przejścia i funkcje wymagające pełnej wysokości należy lokować w odpowiednio wysokich częściach pomieszczeń.
+
+Zaktualizowany rysunek [przekroju pionowego](rysunki/przekroj-pionowy.svg) pokazuje pięć poziomów, galerie na kolejnych kondygnacjach, schematyczny pion klatki schodowej ze spocznikami oraz mansardowe połacie z lukarnami po obu stronach otwartego dziedzińca. Jest to roboczy przekrój koordynacyjny do dalszej oceny, a nie projekt budowlany.
+
+Na rysunku wysokości kondygnacji, grubości i konstrukcja stropów, geometria schodów, kształt i parametry lukarn, przebieg skosów, wysokości użytkowe, wentylacja, odwodnienie, dostępność oraz drogi ewakuacyjne są orientacyjne i wymagają weryfikacji przez uprawnionego projektanta. Decyzja o mansardzie ustala kierunek architektoniczny, nie zatwierdza jeszcze szczegółowego projektu dachu.
+
+Aktualizacja pozostaje na gałęzi roboczej `draft/korytarze-i-klatka-schodowa`. Nie oznacza scalenia zmian z `main` ani rozpoczęcia programowania aplikacji.
