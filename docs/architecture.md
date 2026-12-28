@@ -45,6 +45,17 @@ Każde z trzech pięter (I–III) oraz poddasze otrzymuje ten sam schemat funkcj
 
 Parter zachowuje tę samą logikę obiegu i zasadniczy rytm pomieszczeń, ale ma dziewięć pokoi tematycznych; dziesiąte pomieszczenie zajmuje jedyna Kawiarnia Literacka.
 
+### Przechodnie pokoje
+
+Na każdym typowym piętrze dziesięć pokoi ma być połączonych wewnętrznymi przejściami, najlepiej drzwiami pomiędzy sąsiednimi pomieszczeniami. Układ ma umożliwiać zwiedzanie kondygnacji po obwodzie, w naturalnej trasie prowadzącej od pokoju do pokoju.
+
+Jednocześnie każdy pokój ma mieć także dostęp od strony galerii lub korytarza. Dzięki temu odwiedzający może:
+- przejść przez całe piętro, odwiedzając pokoje kolejno;
+- wejść bezpośrednio do wybranego pokoju z galerii lub korytarza;
+- opuścić trasę w dowolnym miejscu i nie musi przechodzić przez wszystkie pokoje.
+
+Przejścia wewnętrzne nie mogą być jedyną drogą dostępu ani powodować konieczności przechodzenia przez jeden pokój, aby dostać się do innego. Dokładne położenie drzwi i przebieg trasy zostaną ustalone na rzucie typowego piętra.
+
 ## 5. Wstępny schemat organizacji rzutu
 
 To schemat funkcjonalny, nie dokumentacja budowlana. Dokładne proporcje, wymiary, położenie klatki schodowej, bramy i drzwi zostaną zatwierdzone na rysunku SVG.
@@ -53,15 +64,17 @@ To schemat funkcjonalny, nie dokumentacja budowlana. Dokładne proporcje, wymiar
 - Brama prowadzi z ulicy na wewnętrzny dziedziniec.
 - Dziedziniec znajduje się w środku kwartału zabudowy.
 - Pokoje rozmieszczone są wokół dziedzińca w obwodowym układzie skrzydeł.
-- Galerie i korytarze zapewniają dostęp do pokoi i łączą się z główną klatką schodową.
+- Galerie i korytarze zapewniają dostęp do każdego pokoju i łączą się z główną klatką schodową.
 - Klatka schodowa ma stałe położenie na wszystkich kondygnacjach.
-- Kawiarnia Literacka znajduje się na parterze, w pomieszczeniu dostępnym z głównego ciągu komunikacyjnego i pozostaje jedyna w budynku.
+- Typowe piętro ma dziesięć pokoi: trzy w skrzydle frontowym, trzy w tylnym oraz po dwa w każdym ze skrzydeł bocznych. Ten rozkład jest wstępną zasadą do sprawdzenia na rzucie.
+- Pokoje są połączone przejściami wewnętrznymi, tworząc obwodową trasę zwiedzania, a zarazem każdy ma niezależne wejście z galerii lub korytarza.
+- Kawiarnia Literacka znajduje się wyłącznie na parterze i ma dwa wejścia: od strony holu oraz od strony Dziedzińca Myśli.
 
 ## 6. Rysunki, które zatwierdzimy
 
 1. Rzut sytuacyjny: ulica, fasada, brama i dziedziniec.
-2. Rzut typowego piętra: dziesięć pokoi, komunikacja i klatka schodowa.
-3. Rzut parteru: dziewięć pokoi tematycznych i Kawiarnia Literacka.
+2. Rzut typowego piętra: dziesięć pokoi, przejścia między nimi, komunikacja i klatka schodowa.
+3. Rzut parteru: dziewięć pokoi tematycznych, Kawiarnia Literacka z dwoma wejściami oraz przestrzenie wspólne.
 4. Rzut poddasza: dziesięć pokoi w tym samym układzie.
 5. Przekrój pionowy: wysokości kondygnacji, otwarty dziedziniec, galerie, schody i dach.
 6. Elewacja frontowa.
@@ -83,8 +96,7 @@ I piętro otrzymuje temat przewodni **„Człowiek i życie”**, a nazwę użyt
 
 Inspiracją literacką dla klimatu tego piętra są między innymi „Noce i dnie” Marii Dąbrowskiej. To inspiracja tematyczna, nie ograniczenie zbioru do jednego utworu czy epoki. Piętro koncentruje się na drodze życiowej, codziennych zajęciach i doświadczeniach człowieka; parter pozostaje przestrzenią uczuć i relacji.
 
-
-## 9. Zatwierdzony program III piętra – Człowiek i społeczeństwo
+## 8. Zatwierdzony program III piętra – Człowiek i społeczeństwo
 
 III piętro otrzymuje temat przewodni **„Człowiek i społeczeństwo”**. Jego literackimi patronami są Bolesław Prus i Stefan Żeromski. Piętro skupia się na życiu zbiorowym, nierównościach, odpowiedzialności społecznej, historii i relacji jednostki ze wspólnotą.
 
@@ -103,13 +115,13 @@ Dziesięć pokoi:
 
 Punkty odniesienia obejmują między innymi „Lalkę”, „Emancypantki” i „Faraona” Bolesława Prusa oraz „Ludzi bezdomnych”, „Syzyfowe prace” i „Przedwiośnie” Stefana Żeromskiego. Są to inspiracje, a kolekcja pozostaje otwarta na literaturę polską i światową.
 
-## 10. Decyzje nadal otwarte
+## 9. Decyzje nadal otwarte
 
 - Dokładny kształt rzutu i proporcje dziedzińca.
 - Dokładne położenie bramy i klatki schodowej.
 - Czy galerie wokół dziedzińca są otwarte na każdej kondygnacji, czy częściowo osłonięte.
-- Szczegółowy układ drzwi i okien.
+- Szczegółowy układ drzwi i okien, w tym przejść pomiędzy pokojami.
 - Forma dachu i sposób doświetlenia poddasza.
-- Ostateczne nazwy i tematy pokoi na piętrach I–III oraz poddaszu. Program parteru został zatwierdzony i opisany w `docs/program-parteru.md`.
+- Ostateczne nazwy i tematy pokoi na piętrach II oraz poddaszu. Programy parteru, I i III piętra są opisane w osobnych dokumentach.
 
 **Zasada pracy:** najpierw zatwierdzamy logiczny i spójny rzut całej kamienicy. Dopiero potem przenosimy go do HTML i SVG oraz projektujemy dekoracje wnętrz.
