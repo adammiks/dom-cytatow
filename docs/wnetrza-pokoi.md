@@ -206,3 +206,17 @@ Kolekcja ma obejmować literaturę erotyczną i zmysłową, poezję, klasykę or
 **Zaakceptowano koncepcyjnie:** wydzieloną przestrzeń „pokój w pokoju” oraz połączenie klasycznej elegancji z bardziej intymnym i odważnym charakterem.
 
 **Do dalszego ustalenia:** ostateczna nazwa, dokładna forma wydzielenia przestrzeni, lista autorów i tytułów, sposób oznaczenia kolekcji oraz zasady dostępu i prezentacji treści. Gabinet pozostaje częścią Salonu „Miłość”, a nie osobnym pokojem w układzie architektonicznym kamienicy.
+
+
+### Uzupełnienie Gabinetu Erosa — mitologie i opowieści o miłości
+
+Do programu księgozbioru Gabinetu Erosa włączono **mitologie** jako równorzędny, ważny nurt kolekcji. Mitologiczne opowieści będą prezentować miłość, pożądanie, piękno, zazdrość, uwodzenie, namiętność i przemianę jako tematy obecne w kulturach różnych epok.
+
+Wstępny podział kolekcji:
+- **Mitologia grecka i rzymska** — m.in. Eros i Psyche, Afrodyta i Adonis oraz opowieści o miłości, zazdrości, pożądaniu i pięknie.
+- **Mitologie i tradycje innych kultur** — opowieści o miłości, zmysłowości, więzi i pragnieniu z różnych kręgów kulturowych, dobierane z uwzględnieniem ich własnego kontekstu.
+- **Literackie opracowania mitów** — klasyczne i współczesne teksty nawiązujące do mitologicznych historii i postaci.
+
+Mitologia będzie sąsiadować z literaturą erotyczną i zmysłową, ale zachowa własną, czytelnie oznaczoną część biblioteczki. Konkretne zbiory mitów, autorzy, przekłady i tytuły zostaną wybrane podczas opracowywania katalogu.
+
+**Status:** włączenie mitologii do koncepcji Gabinetu Erosa zostało zaakceptowane. Szczegółowy dobór tradycji i książek pozostaje do opracowania.
