@@ -179,3 +179,12 @@ Użytkownik zaakceptował koncepcyjny układ przekroju pionowego oraz skoordynow
 - środek dziedzińca, klomb, ławki i główna trasa spacerowa pozostają wolne.
 
 Zaakceptowano koncepcję i jej przedstawienie na rysunkach, nie dokumentację techniczną. Wymiary, konstrukcja, szerokości, geometria stopni, balustrady, zgodność z przepisami i bezpieczeństwo ewakuacji wymagają osobnego sprawdzenia na dalszym etapie.
+
+
+## 7. Oficjalne programy literackie kondygnacji
+
+- [Program parteru](program-parteru.md) – zatwierdzony.
+- [Program I piętra – Dom Życia Codziennego](program-i-pietra.md) – zatwierdzony.
+- [Program II piętra – Piętro Wielkich Pytań](program-ii-pietra.md) – zatwierdzony.
+- [Program III piętra – Człowiek i społeczeństwo](program-iii-pietra.md) – zatwierdzony.
+- [Program poddasza – Opowieści między snem a jawą](program-poddasza.md) – zatwierdzony.
