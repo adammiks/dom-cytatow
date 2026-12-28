@@ -180,3 +180,29 @@ Do kolekcji salonu „Miłość” dodano konkretny tytuł **„Łagodna” — 
 Utwór zostaje przypisany do proponowanego działu **„Miłość, która nie daje spokoju”**. Reprezentuje motywy dumy, milczenia, niezrozumienia, samotności, cierpienia oraz trudności w okazywaniu i przyjmowaniu uczuć.
 
 Dział ten może skupiać utwory o miłości niespełnionej, trudnej i tragicznej. „Łagodna” jest pierwszym zapisanym tu tytułem; kolejne pozycje będą dobierane osobno.
+
+
+## 10. Wydzielony gabinet literatury erotycznej w Salonie „Miłość”
+
+Zaakceptowano koncepcję stworzenia **„pokoju w pokoju”** — kameralnej, wyraźnie wydzielonej przestrzeni poświęconej literaturze erotycznej, zmysłowości i cielesnemu wymiarowi miłości. Robocza nazwa tej przestrzeni to **„Gabinet Erosa”**; nazwa może zostać jeszcze potwierdzona na dalszym etapie.
+
+### Kierunek aranżacyjny
+
+Wybrano połączenie obu założeń: klasycznej elegancji i intymnego, odważniejszego charakteru. Gabinet ma być literacki i nastrojowy, bez wulgarności, ale też bez unikania ważnych i śmiałych dzieł.
+
+Wstępne elementy wystroju:
+- ciemny orzech, burgund i głęboka śliwka;
+- aksamitne tkaniny i subtelne detale starego złota lub mosiądzu;
+- ciepłe, przygaszone, kameralne oświetlenie;
+- niewielka, starannie zaprojektowana biblioteczka lub wydzielona kolekcja;
+- wygodne miejsce do spokojnego czytania.
+
+### Profil księgozbioru
+
+Kolekcja ma obejmować literaturę erotyczną i zmysłową, poezję, klasykę oraz współczesne teksty literackie podejmujące temat cielesności, pożądania i intymności. Dobór ma być kuratorski i literacki, z uwzględnieniem wartości dzieł, kontekstu kulturowego i różnorodności ujęć.
+
+### Status i kwestie otwarte
+
+**Zaakceptowano koncepcyjnie:** wydzieloną przestrzeń „pokój w pokoju” oraz połączenie klasycznej elegancji z bardziej intymnym i odważnym charakterem.
+
+**Do dalszego ustalenia:** ostateczna nazwa, dokładna forma wydzielenia przestrzeni, lista autorów i tytułów, sposób oznaczenia kolekcji oraz zasady dostępu i prezentacji treści. Gabinet pozostaje częścią Salonu „Miłość”, a nie osobnym pokojem w układzie architektonicznym kamienicy.
