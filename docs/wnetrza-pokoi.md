@@ -161,3 +161,13 @@ Do księgozbioru salonu „Miłość” dodano dwa konkretne tytuły:
 Obie powieści należą do klasycznego trzonu kolekcji i pokazują miłość jako doświadczenie złożone, nie zawsze szczęśliwe i niepozbawione konfliktów.
 
 **Status:** wskazane tytuły zostały dodane do kolekcji salonu „Miłość”; szczegółowy katalog wydań i przekładów pozostaje do opracowania.
+
+
+### Uzupełnienie kolekcji — klasyczne powieści o miłości
+
+Do głównego zbioru powieściowego salonu „Miłość” dodano dwa konkretne tytuły:
+
+- **„Lalka” — Bolesław Prus** — miłość romantyczna, idealizacja ukochanej osoby, niespełnienie, samotność oraz zderzenie marzeń z rzeczywistością.
+- **„Anna Karenina” — Lew Tołstoj** — namiętność, miłość i małżeństwo, konflikt uczuć z normami społecznymi, zazdrość, szczęście i cierpienie.
+
+Obie powieści należą do głównej kolekcji literackiej salonu i poszerzają jej klasyczny nurt. Nie są przypisywane do działu „Miłość poza schematami”.
