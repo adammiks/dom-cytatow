@@ -127,3 +127,15 @@ Kolekcja ma obejmować literaturę polską i światową, w tym światową litera
 Powyższe nazwiska wyznaczają zatwierdzony kierunek doboru zbiorów. Konkretne tytuły, wydania, przekłady i układ tematyczny półek zostaną opracowane w osobnym etapie. Kolekcja ma być rzeczywistym, merytorycznie dobranym księgozbiorem, a nie dekoracją z przypadkowych książek.
 
 **Status:** zatwierdzono koncepcję biblioteczki zajmującej całą ścianę oraz wskazany zestaw autorów i obszarów literackich. Szczegółowy katalog książek pozostaje do przygotowania.
+
+
+### Uzupełnienie kolekcji — opowieści o miłości i tęsknocie
+
+Do księgozbioru salonu „Miłość” dopisano następujące tytuły i tradycje opowieści:
+
+- **„Baśnie z tysiąca i jednej nocy”** — zbiór opowieści, w których obok miłości pojawiają się tęsknota, rozłąka, wierność, zazdrość, poświęcenie i pragnienie bliskości.
+- **„Layla i Majnun”** — klasyczna opowieść miłosna tradycji perskiej i arabskiej, związana z motywami miłości niespełnionej, tęsknoty i oddania.
+- **Perskie i arabskie opowieści miłosne** — wybór tekstów poświęconych miłości, rozłące, wierności i poszukiwaniu ukochanej osoby.
+- **Baśnie o rozłące i wierności** — wybrane utwory z różnych tradycji, dobrane pod kątem motywów tęsknoty i oczekiwania na ukochaną osobę.
+
+Pozycje te tworzą proponowany dział tematyczny **„Miłość, tęsknota i opowieści Orientu”**. Konkretne wydania, przekłady i dobór poszczególnych tekstów zostaną ustalone podczas opracowywania katalogu. Tytuły i kierunek tego uzupełnienia zostały wskazane przez użytkownika do włączenia do kolekcji.
