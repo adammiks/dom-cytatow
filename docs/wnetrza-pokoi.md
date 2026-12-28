@@ -139,3 +139,13 @@ Do księgozbioru salonu „Miłość” dopisano następujące tytuły i tradycj
 - **Baśnie o rozłące i wierności** — wybrane utwory z różnych tradycji, dobrane pod kątem motywów tęsknoty i oczekiwania na ukochaną osobę.
 
 Pozycje te tworzą proponowany dział tematyczny **„Miłość, tęsknota i opowieści Orientu”**. Konkretne wydania, przekłady i dobór poszczególnych tekstów zostaną ustalone podczas opracowywania katalogu. Tytuły i kierunek tego uzupełnienia zostały wskazane przez użytkownika do włączenia do kolekcji.
+
+
+### Uzupełnienie kolekcji — miłość poza schematami
+
+Do biblioteczki salonu „Miłość” dodano powieść **„Ptasiek” Williama Whartona**.
+
+Książka zostaje przypisana do osobnego działu tematycznego **„Miłość poza schematami — bliskość, zrozumienie, akceptacja”**. Dział ten poszerza rozumienie miłości poza relację romantyczną: obejmuje także przyjaźń, empatię, akceptację odmienności, troskę oraz próbę zrozumienia wewnętrznego świata drugiego człowieka.
+
+**„Ptasiek”** jest wskazany jako konkretny tytuł otwierający ten dział. Kolejne książki można będzie dobierać później, kierując się tymi motywami.
+
