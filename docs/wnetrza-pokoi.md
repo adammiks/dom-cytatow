@@ -171,3 +171,12 @@ Do głównego zbioru powieściowego salonu „Miłość” dodano dwa konkretne 
 - **„Anna Karenina” — Lew Tołstoj** — namiętność, miłość i małżeństwo, konflikt uczuć z normami społecznymi, zazdrość, szczęście i cierpienie.
 
 Obie powieści należą do głównej kolekcji literackiej salonu i poszerzają jej klasyczny nurt. Nie są przypisywane do działu „Miłość poza schematami”.
+
+
+### Uzupełnienie kolekcji — Dostojewski i „Łagodna”
+
+Do kolekcji salonu „Miłość” dodano konkretny tytuł **„Łagodna” — Fiodor Dostojewski**.
+
+Utwór zostaje przypisany do proponowanego działu **„Miłość, która nie daje spokoju”**. Reprezentuje motywy dumy, milczenia, niezrozumienia, samotności, cierpienia oraz trudności w okazywaniu i przyjmowaniu uczuć.
+
+Dział ten może skupiać utwory o miłości niespełnionej, trudnej i tragicznej. „Łagodna” jest pierwszym zapisanym tu tytułem; kolejne pozycje będą dobierane osobno.
