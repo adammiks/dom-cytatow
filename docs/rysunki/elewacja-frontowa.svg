@@ -1,17 +1,70 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="t d">
-<title id="t">Dom Cytatów — elewacja frontowa</title><desc id="d">Koncepcyjna elewacja warszawskiej kamienicy mieszczańskiej z drugiej połowy XIX wieku, pięć poziomów, dach mansardowy, markiza nad bramą.</desc>
-<style>text{font-family:Georgia,serif;fill:#302820}.title{font-size:30px;font-weight:bold}.small{font-size:16px}.window{fill:#d7e1df;stroke:#594b3b;stroke-width:4}.wall{fill:#d9c8b1;stroke:#594b3b;stroke-width:5}.trim{fill:none;stroke:#806d57;stroke-width:5}.label{font-size:18px;font-weight:bold}</style>
-<rect width="1200" height="900" fill="#faf7f0"/><text x="600" y="45" text-anchor="middle" class="title">DOM CYTATÓW — ELEWACJA FRONTOWA</text>
+<title id="t">Dom Cytatów — elewacja frontowa, wariant skoordynowany</title>
+<desc id="d">Koncepcyjna elewacja warszawskiej kamienicy mieszczańskiej z drugiej połowy XIX wieku. Pięć poziomów: parter, trzy piętra i użytkowe poddasze w mansardzie z lukarnami. Zachowano skromną bordową markizę, reprezentacyjną bramę i czerwony dywan. Bez adresu i numeru.</desc>
+<style>
+text{font-family:Georgia,serif;fill:#302820}.title{font-size:29px;font-weight:bold}.small{font-size:15px}.tiny{font-size:12px}.level{font-size:14px;font-weight:bold;fill:#695b4a}.window{fill:#d7e1df;stroke:#594b3b;stroke-width:3}.wall{fill:#d9c8b1;stroke:#594b3b;stroke-width:5}.trim{fill:none;stroke:#806d57;stroke-width:4}.roof{fill:#74645a;stroke:#382f27;stroke-width:5}.dormer{fill:#d9c8b1;stroke:#382f27;stroke-width:3}.stone{fill:#c4ae92;stroke:#594b3b;stroke-width:2}
+</style>
+<rect width="1200" height="900" fill="#faf7f0"/>
+<text x="600" y="42" text-anchor="middle" class="title">DOM CYTATÓW — ELEWACJA FRONTOWA</text>
+<text x="600" y="68" text-anchor="middle" class="small">WARIANT SKOORDYNOWANY Z ZATWIERDZONYM PRZEKROJEM PIONOWYM</text>
+
+<!-- Mansard roof: steep lower slopes and shallow upper roof; the attic is lit by dormers -->
+<path d="M145 220 L225 105 L355 72 L845 72 L975 105 L1055 220 Z" class="roof"/>
+<path d="M225 105 L355 72 L845 72 L975 105" fill="none" stroke="#a99a88" stroke-width="2.5"/>
+<path d="M180 220 H1020" stroke="#382f27" stroke-width="7"/>
+<text x="600" y="94" text-anchor="middle" fill="#f5eadb" style="font-size:15px">DACH MANSARDOWY</text>
+
+<!-- Main facade and aligned storey datums -->
 <rect x="180" y="220" width="840" height="590" class="wall"/>
-<path d="M145 220 L600 75 L1055 220 Z" fill="#74665a" stroke="#382f27" stroke-width="6"/>
-<path d="M180 220 H1020 M180 340 H1020 M180 460 H1020 M180 580 H1020 M180 700 H1020" class="trim"/>
+<path d="M180 340 H1020 M180 460 H1020 M180 580 H1020 M180 700 H1020" class="trim"/>
+<path d="M165 340 H1035 M165 460 H1035 M165 580 H1035 M165 700 H1035" stroke="#b49d7d" stroke-width="2"/>
+<path d="M180 235 H1020" stroke="#8c765e" stroke-width="3"/>
+
+<!-- Repeated tall windows on the three upper floors and ground floor -->
 <g class="window">
-<rect x="225" y="270" width="70" height="88"/><path d="M260 270v88 M225 314h70" stroke="#594b3b" stroke-width="2"/><rect x="225" y="390" width="70" height="88"/><path d="M260 390v88 M225 434h70" stroke="#594b3b" stroke-width="2"/><rect x="225" y="510" width="70" height="88"/><path d="M260 510v88 M225 554h70" stroke="#594b3b" stroke-width="2"/><rect x="225" y="630" width="70" height="88"/><path d="M260 630v88 M225 674h70" stroke="#594b3b" stroke-width="2"/><rect x="395" y="270" width="70" height="88"/><path d="M430 270v88 M395 314h70" stroke="#594b3b" stroke-width="2"/><rect x="395" y="390" width="70" height="88"/><path d="M430 390v88 M395 434h70" stroke="#594b3b" stroke-width="2"/><rect x="395" y="510" width="70" height="88"/><path d="M430 510v88 M395 554h70" stroke="#594b3b" stroke-width="2"/><rect x="395" y="630" width="70" height="88"/><path d="M430 630v88 M395 674h70" stroke="#594b3b" stroke-width="2"/><rect x="565" y="270" width="70" height="88"/><path d="M600 270v88 M565 314h70" stroke="#594b3b" stroke-width="2"/><rect x="565" y="390" width="70" height="88"/><path d="M600 390v88 M565 434h70" stroke="#594b3b" stroke-width="2"/><rect x="565" y="510" width="70" height="88"/><path d="M600 510v88 M565 554h70" stroke="#594b3b" stroke-width="2"/><rect x="565" y="630" width="70" height="88"/><path d="M600 630v88 M565 674h70" stroke="#594b3b" stroke-width="2"/><rect x="735" y="270" width="70" height="88"/><path d="M770 270v88 M735 314h70" stroke="#594b3b" stroke-width="2"/><rect x="735" y="390" width="70" height="88"/><path d="M770 390v88 M735 434h70" stroke="#594b3b" stroke-width="2"/><rect x="735" y="510" width="70" height="88"/><path d="M770 510v88 M735 554h70" stroke="#594b3b" stroke-width="2"/><rect x="735" y="630" width="70" height="88"/><path d="M770 630v88 M735 674h70" stroke="#594b3b" stroke-width="2"/><rect x="905" y="270" width="70" height="88"/><path d="M940 270v88 M905 314h70" stroke="#594b3b" stroke-width="2"/><rect x="905" y="390" width="70" height="88"/><path d="M940 390v88 M905 434h70" stroke="#594b3b" stroke-width="2"/><rect x="905" y="510" width="70" height="88"/><path d="M940 510v88 M905 554h70" stroke="#594b3b" stroke-width="2"/><rect x="905" y="630" width="70" height="88"/><path d="M940 630v88 M905 674h70" stroke="#594b3b" stroke-width="2"/>
+<rect x="225" y="270" width="70" height="88"/><rect x="395" y="270" width="70" height="88"/><rect x="565" y="270" width="70" height="88"/><rect x="735" y="270" width="70" height="88"/><rect x="905" y="270" width="70" height="88"/>
+<rect x="225" y="390" width="70" height="88"/><rect x="395" y="390" width="70" height="88"/><rect x="565" y="390" width="70" height="88"/><rect x="735" y="390" width="70" height="88"/><rect x="905" y="390" width="70" height="88"/>
+<rect x="225" y="510" width="70" height="88"/><rect x="395" y="510" width="70" height="88"/><rect x="565" y="510" width="70" height="88"/><rect x="735" y="510" width="70" height="88"/><rect x="905" y="510" width="70" height="88"/>
+<rect x="225" y="630" width="70" height="88"/><rect x="395" y="630" width="70" height="88"/><rect x="735" y="630" width="70" height="88"/><rect x="905" y="630" width="70" height="88"/>
 </g>
-<rect x="535" y="690" width="130" height="120" fill="#4a3b30" stroke="#302820" stroke-width="5"/><path d="M600 690 V810" stroke="#c6a978" stroke-width="3"/>
+<g stroke="#594b3b" stroke-width="2">
+<path d="M260 270v88 M225 314h70 M430 270v88 M395 314h70 M600 270v88 M565 314h70 M770 270v88 M735 314h70 M940 270v88 M905 314h70"/>
+<path d="M260 390v88 M225 434h70 M430 390v88 M395 434h70 M600 390v88 M565 434h70 M770 390v88 M735 434h70 M940 390v88 M905 434h70"/>
+<path d="M260 510v88 M225 554h70 M430 510v88 M395 554h70 M600 510v88 M565 554h70 M770 510v88 M735 554h70 M940 510v88 M905 554h70"/>
+<path d="M260 630v88 M225 674h70 M430 630v88 M395 674h70 M770 630v88 M735 674h70 M940 630v88 M905 674h70"/>
+</g>
+
+<!-- Attic dormers, placed on the mansard roof -->
+<g class="dormer">
+<path d="M255 183 L290 124 L325 183 Z"/><rect x="267" y="183" width="46" height="54" class="window"/>
+<path d="M430 145 L465 86 L500 145 Z"/><rect x="442" y="145" width="46" height="58" class="window"/>
+<path d="M700 145 L735 86 L770 145 Z"/><rect x="712" y="145" width="46" height="58" class="window"/>
+<path d="M875 183 L910 124 L945 183 Z"/><rect x="887" y="183" width="46" height="54" class="window"/>
+</g>
+<g stroke="#594b3b" stroke-width="2"><path d="M290 183v54 M267 210h46 M465 145v58 M442 174h46 M735 145v58 M712 174h46 M910 183v54 M887 210h46"/></g>
+
+<!-- Ground-floor entrance: preserve the approved modest, welcoming character -->
+<rect x="535" y="690" width="130" height="120" fill="#4a3b30" stroke="#302820" stroke-width="5"/>
+<path d="M600 690 V810" stroke="#c6a978" stroke-width="3"/>
 <path d="M500 675 Q600 645 700 675 L700 695 H500 Z" fill="#642d37" stroke="#382f27" stroke-width="3"/>
 <text x="600" y="687" text-anchor="middle" fill="#f5eadb" style="font-size:16px">DOM CYTATÓW</text>
-<path d="M515 810 H685 L715 845 H485 Z" fill="#9b4038"/><path d="M180 810 H1020" stroke="#382f27" stroke-width="7"/>
-<text x="600" y="875" text-anchor="middle" class="small">Wariant koncepcyjny • bez adresu i nazwy ulicy • proporcje do dalszej kalibracji</text>
+<path d="M515 810 H685 L715 845 H485 Z" fill="#9b4038"/>
+<path d="M180 810 H1020" stroke="#382f27" stroke-width="7"/>
+
+<!-- Subtle stone accents and level annotations -->
+<g class="stone">
+<rect x="172" y="332" width="16" height="16"/><rect x="1012" y="332" width="16" height="16"/>
+<rect x="172" y="452" width="16" height="16"/><rect x="1012" y="452" width="16" height="16"/>
+<rect x="172" y="572" width="16" height="16"/><rect x="1012" y="572" width="16" height="16"/>
+<rect x="172" y="692" width="16" height="16"/><rect x="1012" y="692" width="16" height="16"/>
+</g>
+<g class="level">
+<text x="1050" y="330">III PIĘTRO</text>
+<text x="1050" y="450">II PIĘTRO</text>
+<text x="1050" y="570">I PIĘTRO</text>
+<text x="1050" y="690">PARTER</text>
+<text x="1050" y="180">PODDASZE</text>
+</g>
+<text x="600" y="875" text-anchor="middle" class="small">Koncepcja skoordynowana • pięć poziomów • proporcje i wymiary orientacyjne</text>
 </svg>
