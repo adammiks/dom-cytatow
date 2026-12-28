@@ -50,35 +50,17 @@ text{font-family:Georgia,serif;fill:#302820}.title{font-size:30px;font-weight:bo
 <text x="582" y="287" text-anchor="middle">GALERIA</text><text x="1018" y="287" text-anchor="middle">GALERIA</text>
 </g>
 
-<!-- Stair core on the right-hand corner side; each storey has two flights and an intermediate landing -->
+<!-- Stair core in the right-hand corner zone; two clear switchback flights per storey -->
 <rect x="1065" y="300" width="245" height="650" fill="#f1e9dd" stroke="#705840" stroke-width="2.5"/>
-<g class="stair">
-<!-- Ground to first floor -->
-<path d="M1075 938h18v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10"/>
-<!-- First intermediate landing -->
-<path d="M1195 778h90" class="stair"/>
-<!-- first-floor to second-floor return flight -->
-<path d="M1285 778h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10"/>
-<!-- Second intermediate landing -->
-<path d="M1075 618h90" class="stair"/>
-<!-- second to third -->
-<path d="M1075 618h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10"/>
-<path d="M1195 458h90" class="stair"/>
-<!-- third to attic return -->
-<path d="M1285 458h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10"/>
-<path d="M1075 298h90" class="stair"/>
-</g>
+<g fill="none" stroke="#705840" stroke-width="4" stroke-linecap="round">
+<path d="M1080 938 L1190 862 M1280 862 L1150 802"/><path d="M1088.75 934 l10 -10"/><path d="M1258.75 858.5 l10 -10"/><path d="M1102.5 925 l10 -10"/><path d="M1242.5 850 l10 -10"/><path d="M1116.25 916 l10 -10"/><path d="M1226.25 841.5 l10 -10"/><path d="M1130 907 l10 -10"/><path d="M1210 833 l10 -10"/><path d="M1143.75 898 l10 -10"/><path d="M1193.75 824.5 l10 -10"/><path d="M1157.5 889 l10 -10"/><path d="M1177.5 816 l10 -10"/><path d="M1171.25 880 l10 -10"/><path d="M1161.25 807.5 l10 -10"/><path d="M1080 778 L1190 702 M1280 702 L1150 642"/><path d="M1088.75 774 l10 -10"/><path d="M1258.75 698.5 l10 -10"/><path d="M1102.5 765 l10 -10"/><path d="M1242.5 690 l10 -10"/><path d="M1116.25 756 l10 -10"/><path d="M1226.25 681.5 l10 -10"/><path d="M1130 747 l10 -10"/><path d="M1210 673 l10 -10"/><path d="M1143.75 738 l10 -10"/><path d="M1193.75 664.5 l10 -10"/><path d="M1157.5 729 l10 -10"/><path d="M1177.5 656 l10 -10"/><path d="M1171.25 720 l10 -10"/><path d="M1161.25 647.5 l10 -10"/><path d="M1080 618 L1190 542 M1280 542 L1150 482"/><path d="M1088.75 614 l10 -10"/><path d="M1258.75 538.5 l10 -10"/><path d="M1102.5 605 l10 -10"/><path d="M1242.5 530 l10 -10"/><path d="M1116.25 596 l10 -10"/><path d="M1226.25 521.5 l10 -10"/><path d="M1130 587 l10 -10"/><path d="M1210 513 l10 -10"/><path d="M1143.75 578 l10 -10"/><path d="M1193.75 504.5 l10 -10"/><path d="M1157.5 569 l10 -10"/><path d="M1177.5 496 l10 -10"/><path d="M1171.25 560 l10 -10"/><path d="M1161.25 487.5 l10 -10"/><path d="M1080 458 L1190 382 M1280 382 L1150 322"/><path d="M1088.75 454 l10 -10"/><path d="M1258.75 378.5 l10 -10"/><path d="M1102.5 445 l10 -10"/><path d="M1242.5 370 l10 -10"/><path d="M1116.25 436 l10 -10"/><path d="M1226.25 361.5 l10 -10"/><path d="M1130 427 l10 -10"/><path d="M1210 353 l10 -10"/><path d="M1143.75 418 l10 -10"/><path d="M1193.75 344.5 l10 -10"/><path d="M1157.5 409 l10 -10"/><path d="M1177.5 336 l10 -10"/><path d="M1171.25 400 l10 -10"/><path d="M1161.25 327.5 l10 -10"/></g>
 <g class="landing">
-<rect x="1065" y="938" width="80" height="12"/><rect x="1195" y="778" width="90" height="12"/>
-<rect x="1065" y="778" width="80" height="12"/><rect x="1065" y="618" width="90" height="12"/>
-<rect x="1195" y="458" width="90" height="12"/><rect x="1065" y="458" width="80" height="12"/>
-<rect x="1065" y="298" width="90" height="12"/>
-</g>
+<rect x="1065" y="938" width="85" height="12"/><rect x="1065" y="778" width="85" height="12"/><rect x="1065" y="618" width="85" height="12"/><rect x="1065" y="458" width="85" height="12"/><rect x="1065" y="298" width="85" height="12"/><rect x="1190" y="862" width="90" height="12"/><rect x="1190" y="702" width="90" height="12"/><rect x="1190" y="542" width="90" height="12"/><rect x="1190" y="382" width="90" height="12"/></g>
 <g fill="#8b5747" stroke="none">
-<path d="M1130 856l-9 12h18z"/><path d="M1215 696l-9 12h18z"/><path d="M1130 536l-9 12h18z"/><path d="M1215 376l-9 12h18z"/>
+<path d="M1140 870l-8 12h16z"/><path d="M1225 710l-8 12h16z"/><path d="M1140 550l-8 12h16z"/><path d="M1225 390l-8 12h16z"/>
 </g>
-<text x="1185" y="595" text-anchor="middle" class="small" transform="rotate(-90 1185 595)">KLATKA SCHODOWA • DWA NAPRZEMIENNE BIEGI</text>
-<text x="1180" y="965" text-anchor="middle" class="tiny">WEJŚCIE Z GALERII</text>
+<text x="1190" y="600" text-anchor="middle" class="small" transform="rotate(-90 1190 600)">KLATKA SCHODOWA • DWA NAPRZEMIENNE BIEGI</text>
+<text x="1180" y="968" text-anchor="middle" class="tiny">WEJŚCIE Z GALERII</text>
 <path d="M1010 944H1065 M1010 784H1065 M1010 624H1065 M1010 464H1065 M1010 304H1065" class="route"/>
 
 <!-- Mansard roofs: separate masses over the two wings; the court gap remains completely clear -->
