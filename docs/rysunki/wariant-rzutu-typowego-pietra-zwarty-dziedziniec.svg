@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1120" viewBox="0 0 1400 1120" role="img" aria-labelledby="title desc">
+<title id="title">Dom Cytatów — wariant roboczy rzutu typowego piętra</title>
+<desc id="desc">Wariant koncepcyjny z zwartym kwadratowym dziedzińcem, prostokątnymi pokojami i ciągłą galerią obwodową.</desc>
+<style>
+text{font-family:Georgia,serif;fill:#2d2924}.heading{font-size:30px;font-weight:bold}.sub{font-size:16px;fill:#665b50}.room{fill:#f4eadb;stroke:#594b3b;stroke-width:5}.gallery{fill:#e9dfd0;stroke:#897762;stroke-width:4}.court{fill:#e1eadb;stroke:#53664f;stroke-width:4}.roomname{font-size:21px;font-weight:bold}.small{font-size:15px}.tiny{font-size:13px}.rail{fill:none;stroke:#61775b;stroke-width:5;stroke-dasharray:3 7}.door{stroke:#986f4f;stroke-width:3;fill:none}.route{fill:none;stroke:#527b91;stroke-width:5;stroke-dasharray:12 8}.stair{fill:#ddd1bf;stroke:#594b3b;stroke-width:3}
+</style>
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L8 3Z" fill="#527b91"/></marker></defs>
+<rect width="1400" height="1120" fill="#faf7f0"/>
+<text x="700" y="42" text-anchor="middle" class="heading">DOM CYTATÓW — WARIANT ROBOCZY RZUTU TYPOWEGO PIĘTRA</text>
+<text x="700" y="72" text-anchor="middle" class="sub">zwarty dziedziniec • prostokątne pokoje • otwarta galeria obwodowa</text>
+<rect x="150" y="105" width="980" height="790" fill="#fffdf8" stroke="#382f27" stroke-width="10"/>
+<!-- rooms -->
+<rect x="180" y="115" width="300" height="155" class="room"/><rect x="480" y="115" width="300" height="155" class="room"/><rect x="780" y="115" width="320" height="155" class="room"/>
+<text x="330" y="190" text-anchor="middle" class="roomname">POKÓJ 1</text><text x="630" y="190" text-anchor="middle" class="roomname">POKÓJ 2</text><text x="940" y="190" text-anchor="middle" class="roomname">POKÓJ 3</text>
+<rect x="180" y="350" width="220" height="170" class="room"/><rect x="180" y="520" width="220" height="170" class="room"/>
+<text x="290" y="440" text-anchor="middle" class="roomname">POKÓJ 10</text><text x="290" y="610" text-anchor="middle" class="roomname">POKÓJ 9</text>
+<rect x="860" y="350" width="240" height="170" class="room"/><rect x="860" y="520" width="240" height="170" class="room"/>
+<text x="980" y="440" text-anchor="middle" class="roomname">POKÓJ 4</text><text x="980" y="610" text-anchor="middle" class="roomname">POKÓJ 5</text>
+<rect x="180" y="730" width="300" height="155" class="room"/><rect x="480" y="730" width="300" height="155" class="room"/><rect x="780" y="730" width="320" height="155" class="room"/>
+<text x="330" y="810" text-anchor="middle" class="roomname">POKÓJ 8</text><text x="630" y="810" text-anchor="middle" class="roomname">POKÓJ 7</text><text x="940" y="810" text-anchor="middle" class="roomname">POKÓJ 6</text>
+<!-- gallery ring and square courtyard -->
+<rect x="400" y="270" width="460" height="460" class="gallery"/>
+<rect x="480" y="350" width="300" height="300" class="court"/>
+<text x="630" y="475" text-anchor="middle" class="heading">DZIEDZINIEC</text><text x="630" y="512" text-anchor="middle" class="heading">MYŚLI</text><text x="630" y="542" text-anchor="middle" class="small">zwarty, niemal kwadratowy</text><text x="630" y="566" text-anchor="middle" class="small">klomb • ławki • spacer</text>
+<!-- central green and seating -->
+<rect x="570" y="435" width="120" height="85" rx="8" fill="#b9c9a9" stroke="#637b5a" stroke-width="2"/>
+<circle cx="600" cy="462" r="13" fill="#6d8b60"/><circle cx="638" cy="480" r="17" fill="#78966b"/><circle cx="666" cy="455" r="12" fill="#66865a"/>
+<rect x="535" y="590" width="55" height="12" rx="4" fill="#9b7758"/><rect x="670" y="590" width="55" height="12" rx="4" fill="#9b7758"/>
+<!-- open balustrade on courtyard side, interrupted at stair corner -->
+<path d="M480 350 H700 M780 350 V650 H480 V350" class="rail"/>
+<text x="590" y="338" text-anchor="middle" class="tiny">balustrada — galeria otwarta na dziedziniec</text>
+<!-- stair in NE gallery corner -->
+<rect x="700" y="270" width="160" height="80" class="stair"/>
+<path d="M710 337 H765 V282 M775 282 H850 V337" fill="none" stroke="#715b47" stroke-width="3"/>
+<path d="M718 326 H756 M718 316 H756 M718 306 H756 M718 296 H756 M786 292 H842 M786 302 H842 M786 312 H842 M786 322 H842" stroke="#715b47" stroke-width="2"/>
+<text x="780" y="365" text-anchor="middle" class="tiny">SCHODY — 2 BIEGI</text>
+<!-- gallery travel route -->
+<path d="M430 310 H830 V690 H430 Z" class="route" marker-end="url(#arr)"/>
+<text x="630" y="292" text-anchor="middle" class="tiny">ciągła trasa galerii</text>
+<!-- doors from rooms to gallery, shown as simple rectangular openings and leaves -->
+<g class="door">
+<path d="M330 270 V320 M630 270 V320 M940 270 V320 M400 425 H445 M400 595 H445 M860 425 H815 M860 595 H815 M330 730 V680 M630 730 V680 M940 730 V680"/>
+</g>
+<g stroke="#fffdf8" stroke-width="12">
+<path d="M330 270 V310 M630 270 V310 M940 270 V310 M400 425 H440 M400 595 H440 M860 425 H820 M860 595 H820 M330 730 V690 M630 730 V690 M940 730 V690"/>
+</g>
+<g class="door">
+<path d="M330 270 V310 M630 270 V310 M940 270 V310 M400 425 H440 M400 595 H440 M860 425 H820 M860 595 H820 M330 730 V690 M630 730 V690 M940 730 V690"/>
+</g>
+<!-- inter-room door markers -->
+<g stroke="#fffdf8" stroke-width="13">
+<path d="M480 170 V220 M780 170 V220 M940 520 V570 M940 690 V740 M780 810 V860 M480 810 V860 M290 690 V740 M290 520 V570 M290 350 V400 M630 730 V680"/>
+</g>
+<g class="door">
+<path d="M480 170 V215 M780 170 V215 M940 520 V565 M940 690 V735 M780 810 V855 M480 810 V855 M290 690 V735 M290 520 V565 M290 350 V395"/>
+</g>
+<!-- callouts -->
+<rect x="175" y="930" width="1050" height="125" rx="8" fill="#f1eadf" stroke="#c8b9a5" stroke-width="2"/>
+<text x="205" y="965" class="roomname">ZAŁOŻENIA WARIANTU</text>
+<text x="205" y="994" class="small">• Dziedziniec zwarty i zbliżony do kwadratu; pokoje oraz elementy komunikacji prostokątne.</text>
+<text x="205" y="1018" class="small">• Cztery odcinki galerii tworzą obwód; balustrada od strony dziedzińca, wejścia do pokoi od zewnątrz.</text>
+<text x="205" y="1042" class="small">• Rozkład 3–2–3–2 i schody w prawym górnym narożniku pozostają założeniami do wspólnej oceny.</text>
+<text x="700" y="1085" text-anchor="middle" class="tiny">WARIANT KONCEPCYJNY DO OCENY — NIE JEST ZATWIERDZONYM RZUTEM ANI PROJEKTEM TECHNICZNYM</text>
+</svg>
