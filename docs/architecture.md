@@ -360,3 +360,21 @@ Kąciki mają być lokalizowane w strefach pod skosami dachu i tworzyć kameraln
 Każdy kącik powinien zachować indywidualny charakter wynikający z tematu danego pokoju, przy wspólnej atmosferze przytulności. Najniższe partie pod skosami należy wykorzystywać na niskie meble i zabudowę; główne przejścia oraz wyposażenie wymagające pozycji stojącej pozostają w strefach o odpowiedniej wysokości.
 
 Zasady te są roboczymi wytycznymi do dopracowania rzutu i aranżacji, a nie zatwierdzeniem całego wariantu poddasza. Należy sprawdzić, czy każda strefa jest czytelnie wydzielona i nie koliduje z drzwiami, komunikacją, dostępem do wyposażenia ani wymaganymi wysokościami użytkowymi. Ostateczny zasięg skosów, wysokości i możliwości aranżacyjne wymagają koordynacji z przekrojem oraz projektem dachu.
+
+
+## 20. Zatwierdzenie koncepcji rzutu poddasza
+
+Użytkownik zaakceptował wariant skoordynowanego rzutu poddasza przedstawiony na rysunku [wariant-skoordynowanego-rzutu-poddasza.svg](rysunki/wariant-skoordynowanego-rzutu-poddasza.svg).
+
+Zatwierdzenie koncepcji obejmuje:
+- dziesięć pokoi tematycznych w zatwierdzonym programie literackim i w układzie zgodnym z kompozycją typowego piętra;
+- zwarty Dziedziniec Myśli i ciągłą galerię obwodową;
+- wydzieloną klatkę schodową z dostępem z galerii;
+- cztery przyjęte łączniki między pokojami: 1–10, 3–4, 8–9 i 5–6, przy czym łączniki 3–4 oraz 5–6 mają przebieg łamany;
+- osobno wydzielone kąciki wypoczynkowe pod skosami we wszystkich dziesięciu pokojach;
+- możliwość aranżacji kącików za pomocą niskich biblioteczek lub ażurowych regałów, dywaników, miękkich siedzisk, subtelnego oświetlenia, zróżnicowanej kolorystyki i dekoracji oraz niewielkich parawanów tam, gdzie nie ograniczają przejść;
+- zachowanie indywidualnego charakteru każdego kącika przy wspólnej, przytulnej atmosferze poddasza.
+
+Program dziesięciu pokoi pozostaje bez zmian. Akceptacja dotyczy koncepcji funkcjonalnej i aranżacyjnej, nie projektu budowlanego ani potwierdzenia zgodności z przepisami. Przebieg i wysokość skosów, konstrukcja dachu, rozmieszczenie i parametry lukarn, wysokości użytkowe, ergonomia, rzeczywiste wymiary, dostępność oraz drogi ewakuacyjne wymagają dalszej weryfikacji technicznej przez uprawnionego projektanta.
+
+Rysunek i niniejsze ustalenia pozostają na gałęzi roboczej `draft/korytarze-i-klatka-schodowa`. Zatwierdzenie koncepcji poddasza nie oznacza scalenia tej gałęzi z `main` ani rozpoczęcia programowania aplikacji.
