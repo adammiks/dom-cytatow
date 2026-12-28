@@ -56,3 +56,12 @@ Cytat może być przypisany do kilku tematów. Dane bibliograficzne powinny obej
 5. **Współtworzenie i publikacja:** konta, zgłoszenia, panel redakcyjny i uruchomienie serwisu.
 
 Szczegółowy opis założeń architektonicznych znajduje się w pliku [docs/architecture.md](docs/architecture.md).
+
+
+## Oficjalne programy literackie
+
+- [Parter](docs/program-parteru.md)
+- [I piętro – Dom Życia Codziennego](docs/program-i-pietra.md)
+- [II piętro – Piętro Wielkich Pytań](docs/program-ii-pietra.md)
+- [III piętro – Człowiek i społeczeństwo](docs/program-iii-pietra.md)
+- [Poddasze – Opowieści między snem a jawą](docs/program-poddasza.md)
