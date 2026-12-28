@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="t d">
-<title id="t">Dom Cytatów — elewacja frontowa, wariant skoordynowany</title>
-<desc id="d">Koncepcyjna elewacja warszawskiej kamienicy mieszczańskiej z drugiej połowy XIX wieku. Pięć poziomów: parter, trzy piętra i użytkowe poddasze w mansardzie z lukarnami. Zachowano skromną bordową markizę, reprezentacyjną bramę i czerwony dywan. Bez adresu i numeru.</desc>
+<title id="t">Dom Cytatów — elewacja frontowa — wariant uproszczony</title>
+<desc id="d">Koncepcyjna, uproszczona elewacja kamienicy mieszczańskiej inspirowanej Warszawą drugiej połowy XIX wieku. Pięć poziomów, prosty dach mansardowy z dwiema symetrycznymi lukarnami, regularny rytm wysokich okien i oszczędne gzymsy. Zachowano bordową markizę, bramę i czerwony dywan. Bez adresu i numeru.</desc>
 <style>
 text{font-family:Georgia,serif;fill:#302820}.title{font-size:29px;font-weight:bold}.small{font-size:15px}.tiny{font-size:12px}.level{font-size:14px;font-weight:bold;fill:#695b4a}.window{fill:#d7e1df;stroke:#594b3b;stroke-width:3}.wall{fill:#d9c8b1;stroke:#594b3b;stroke-width:5}.trim{fill:none;stroke:#806d57;stroke-width:4}.roof{fill:#74645a;stroke:#382f27;stroke-width:5}.dormer{fill:#d9c8b1;stroke:#382f27;stroke-width:3}.stone{fill:#c4ae92;stroke:#594b3b;stroke-width:2}
 </style>
 <rect width="1200" height="900" fill="#faf7f0"/>
 <text x="600" y="42" text-anchor="middle" class="title">DOM CYTATÓW — ELEWACJA FRONTOWA</text>
-<text x="600" y="68" text-anchor="middle" class="small">WARIANT SKOORDYNOWANY Z ZATWIERDZONYM PRZEKROJEM PIONOWYM</text>
+<text x="600" y="68" text-anchor="middle" class="small">WARIANT UPROSZCZONY • DWA LUKARNY • OSZCZĘDNA DEKORACJA</text>
 
 <!-- Mansard roof: steep lower slopes and shallow upper roof; the attic is lit by dormers -->
 <path d="M145 220 L225 105 L355 72 L845 72 L975 105 L1055 220 Z" class="roof"/>
@@ -35,14 +35,12 @@ text{font-family:Georgia,serif;fill:#302820}.title{font-size:29px;font-weight:bo
 <path d="M260 630v88 M225 674h70 M430 630v88 M395 674h70 M770 630v88 M735 674h70 M940 630v88 M905 674h70"/>
 </g>
 
-<!-- Attic dormers, placed on the mansard roof -->
+<!-- Two simple, symmetrical dormers -->
 <g class="dormer">
-<path d="M255 183 L290 124 L325 183 Z"/><rect x="267" y="183" width="46" height="54" class="window"/>
-<path d="M430 145 L465 86 L500 145 Z"/><rect x="442" y="145" width="46" height="58" class="window"/>
-<path d="M700 145 L735 86 L770 145 Z"/><rect x="712" y="145" width="46" height="58" class="window"/>
-<path d="M875 183 L910 124 L945 183 Z"/><rect x="887" y="183" width="46" height="54" class="window"/>
+<path d="M345 166 L390 105 L435 166 Z"/><rect x="358" y="166" width="64" height="70" class="window"/>
+<path d="M765 166 L810 105 L855 166 Z"/><rect x="778" y="166" width="64" height="70" class="window"/>
 </g>
-<g stroke="#594b3b" stroke-width="2"><path d="M290 183v54 M267 210h46 M465 145v58 M442 174h46 M735 145v58 M712 174h46 M910 183v54 M887 210h46"/></g>
+<g stroke="#594b3b" stroke-width="2"><path d="M390 166v70 M358 201h64 M810 166v70 M778 201h64"/></g>
 
 <!-- Ground-floor entrance: preserve the approved modest, welcoming character -->
 <rect x="535" y="690" width="130" height="120" fill="#4a3b30" stroke="#302820" stroke-width="5"/>
@@ -52,13 +50,8 @@ text{font-family:Georgia,serif;fill:#302820}.title{font-size:29px;font-weight:bo
 <path d="M515 810 H685 L715 845 H485 Z" fill="#9b4038"/>
 <path d="M180 810 H1020" stroke="#382f27" stroke-width="7"/>
 
-<!-- Subtle stone accents and level annotations -->
-<g class="stone">
-<rect x="172" y="332" width="16" height="16"/><rect x="1012" y="332" width="16" height="16"/>
-<rect x="172" y="452" width="16" height="16"/><rect x="1012" y="452" width="16" height="16"/>
-<rect x="172" y="572" width="16" height="16"/><rect x="1012" y="572" width="16" height="16"/>
-<rect x="172" y="692" width="16" height="16"/><rect x="1012" y="692" width="16" height="16"/>
-</g>
+<!-- Minimal cornice accents and level annotations -->
+
 <g class="level">
 <text x="1050" y="330">III PIĘTRO</text>
 <text x="1050" y="450">II PIĘTRO</text>
