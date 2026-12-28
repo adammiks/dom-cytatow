@@ -1,131 +1,69 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1280" viewBox="0 0 1600 1280" role="img" aria-labelledby="title desc">
-<title id="title">Dom Cytatów — wariant techniczno-koncepcyjny — korekta komunikacji komunikacji</title>
+<title id="title">Dom Cytatów — wariant techniczno-koncepcyjny — korekta komunikacji</title>
 <desc id="desc">Roboczy rzut typowego piętra z czterema łącznikami, niezależnymi wejściami do pokoi, wydzieloną klatką schodową, schematycznymi drzwiami i wymiarami orientacyjnymi.</desc>
 <style>
 text{font-family:Georgia,serif;fill:#302a24}.h{font-size:30px;font-weight:bold}.sub{font-size:17px;fill:#665b50}.room{fill:#f4eadb;stroke:#594b3b;stroke-width:4}.gallery{fill:#e9dfd0;stroke:#897762;stroke-width:3}.court{fill:#e1eadb;stroke:#53664f;stroke-width:3}.rn{font-size:21px;font-weight:bold}.sm{font-size:15px}.xs{font-size:12px}.corr{fill:#f8f0df;stroke:#9b7958;stroke-width:3}.stair{fill:#ddd1bf;stroke:#594b3b;stroke-width:4}.door{stroke:#986f4f;stroke-width:3;fill:none}.route{fill:none;stroke:#477c9a;stroke-width:5;stroke-dasharray:12 7}.dim{stroke:#4c6570;stroke-width:1.7;fill:none}.dimtxt{font-size:14px;fill:#365568}.note{font-size:14px}
 </style>
-<defs>
-<marker id="arr" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#4c6570"/></marker>
-</defs>
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#4c6570"/></marker></defs>
 <rect width="1600" height="1280" fill="#faf7f0"/>
 <text x="800" y="42" text-anchor="middle" class="h">DOM CYTATÓW — WARIANT TECHNICZNO-KONCEPCYJNY</text>
 <text x="800" y="72" text-anchor="middle" class="sub">typowe piętro • komunikacja pozioma • klatka schodowa • wymiary robocze</text>
-
-<!-- Obrys schematyczny kondygnacji -->
 <rect x="150" y="120" width="1300" height="900" fill="#fffdf8" stroke="#382f27" stroke-width="9"/>
-
 <!-- Pokoje północne -->
-<rect x="180" y="130" width="350" height="170" class="room"/>
-<rect x="530" y="130" width="350" height="170" class="room"/>
-<rect x="880" y="130" width="350" height="170" class="room"/>
-<text x="355" y="220" text-anchor="middle" class="rn">POKÓJ 1</text>
-<text x="705" y="220" text-anchor="middle" class="rn">POKÓJ 2</text>
-<text x="1055" y="220" text-anchor="middle" class="rn">POKÓJ 3</text>
-
+<rect x="180" y="130" width="350" height="170" class="room"/><rect x="530" y="130" width="350" height="170" class="room"/><rect x="880" y="130" width="350" height="170" class="room"/>
+<text x="355" y="220" text-anchor="middle" class="rn">POKÓJ 1</text><text x="705" y="220" text-anchor="middle" class="rn">POKÓJ 2</text><text x="1055" y="220" text-anchor="middle" class="rn">POKÓJ 3</text>
 <!-- Pokoje boczne -->
-<rect x="180" y="420" width="250" height="190" class="room"/>
-<rect x="180" y="610" width="250" height="170" class="room"/>
-<text x="305" y="520" text-anchor="middle" class="rn">POKÓJ 10</text>
-<text x="305" y="700" text-anchor="middle" class="rn">POKÓJ 9</text>
-<rect x="1170" y="420" width="250" height="190" class="room"/>
-<rect x="1170" y="610" width="250" height="170" class="room"/>
-<text x="1295" y="520" text-anchor="middle" class="rn">POKÓJ 4</text>
-<text x="1295" y="700" text-anchor="middle" class="rn">POKÓJ 5</text>
-
+<rect x="180" y="420" width="250" height="190" class="room"/><rect x="180" y="610" width="250" height="170" class="room"/>
+<text x="305" y="520" text-anchor="middle" class="rn">POKÓJ 10</text><text x="305" y="700" text-anchor="middle" class="rn">POKÓJ 9</text>
+<rect x="1170" y="420" width="250" height="190" class="room"/><rect x="1170" y="610" width="250" height="170" class="room"/>
+<text x="1295" y="520" text-anchor="middle" class="rn">POKÓJ 4</text><text x="1295" y="700" text-anchor="middle" class="rn">POKÓJ 5</text>
 <!-- Pokoje południowe -->
-<rect x="180" y="850" width="350" height="140" class="room"/>
-<rect x="530" y="850" width="350" height="140" class="room"/>
-<rect x="880" y="850" width="350" height="140" class="room"/>
-<text x="355" y="930" text-anchor="middle" class="rn">POKÓJ 8</text>
-<text x="705" y="930" text-anchor="middle" class="rn">POKÓJ 7</text>
-<text x="1055" y="930" text-anchor="middle" class="rn">POKÓJ 6</text>
-
-<!-- Obwodowa galeria i dziedziniec -->
-<rect x="430" y="300" width="740" height="550" class="gallery"/>
-<rect x="530" y="400" width="540" height="350" class="court"/>
-<text x="800" y="550" text-anchor="middle" class="h">DZIEDZINIEC MYŚLI</text>
-<text x="800" y="580" text-anchor="middle" class="sm">otwarty od góry • klomb • ławki • zieleń</text>
-<ellipse cx="800" cy="635" rx="105" ry="38" fill="#b9c9a9" stroke="#637b5a" stroke-width="2"/>
-<circle cx="755" cy="630" r="18" fill="#6d8b60"/><circle cx="800" cy="615" r="23" fill="#78966b"/><circle cx="845" cy="632" r="17" fill="#66865a"/>
-<path d="M680 700h70m180 0h70" stroke="#9b7758" stroke-width="10" stroke-linecap="round"/>
-<path d="M530 400H1070V750H530Z" fill="none" stroke="#61775b" stroke-width="4" stroke-dasharray="4 8"/>
+<rect x="180" y="850" width="350" height="140" class="room"/><rect x="530" y="850" width="350" height="140" class="room"/><rect x="880" y="850" width="350" height="140" class="room"/>
+<text x="355" y="930" text-anchor="middle" class="rn">POKÓJ 8</text><text x="705" y="930" text-anchor="middle" class="rn">POKÓJ 7</text><text x="1055" y="930" text-anchor="middle" class="rn">POKÓJ 6</text>
+<!-- Galeria i dziedziniec -->
+<rect x="430" y="300" width="740" height="550" class="gallery"/><rect x="530" y="400" width="540" height="350" class="court"/>
+<text x="800" y="550" text-anchor="middle" class="h">DZIEDZINIEC MYŚLI</text><text x="800" y="580" text-anchor="middle" class="sm">otwarty od góry • klomb • ławki • zieleń</text>
+<ellipse cx="800" cy="635" rx="105" ry="38" fill="#b9c9a9" stroke="#637b5a" stroke-width="2"/><circle cx="755" cy="630" r="18" fill="#6d8b60"/><circle cx="800" cy="615" r="23" fill="#78966b"/><circle cx="845" cy="632" r="17" fill="#66865a"/>
+<path d="M680 700h70m180 0h70" stroke="#9b7758" stroke-width="10" stroke-linecap="round"/><path d="M530 400H1070V750H530Z" fill="none" stroke="#61775b" stroke-width="4" stroke-dasharray="4 8"/>
 <text x="800" y="385" text-anchor="middle" class="xs">galeria obwodowa — balustrada od strony dziedzińca</text>
-
-<!-- Cztery korytarze łączące wskazane pary pokoi; każdy ma 1,50 m szerokości w założeniu -->
-<rect x="250" y="300" width="150" height="120" class="corr"/>
-<text x="325" y="350" text-anchor="middle" class="sm">ŁĄCZNIK</text><text x="325" y="372" text-anchor="middle" class="sm">1 ↔ 10</text>
-<path d="M1080 290 H1350 V420 H1200 V360 H1080 Z" class="corr"/>
-<text x="1260" y="330" text-anchor="middle" class="sm">ŁĄCZNIK ŁAMANY</text><text x="1260" y="352" text-anchor="middle" class="sm">3 ↔ 4</text>
-<rect x="250" y="780" width="150" height="70" class="corr"/>
-<text x="325" y="822" text-anchor="middle" class="sm">8 ↔ 9</text>
-<rect x="1200" y="780" width="150" height="70" class="corr"/>
-<text x="1275" y="822" text-anchor="middle" class="sm">5 ↔ 6</text>
-
+<!-- Łączniki -->
+<rect x="250" y="300" width="150" height="120" class="corr"/><text x="325" y="350" text-anchor="middle" class="sm">ŁĄCZNIK</text><text x="325" y="372" text-anchor="middle" class="sm">1 ↔ 10</text>
+<path d="M1080 290 H1350 V420 H1200 V360 H1080 Z" class="corr"/><text x="1260" y="330" text-anchor="middle" class="sm">ŁĄCZNIK ŁAMANY</text><text x="1260" y="352" text-anchor="middle" class="sm">3 ↔ 4</text>
+<rect x="250" y="780" width="150" height="70" class="corr"/><text x="325" y="822" text-anchor="middle" class="sm">8 ↔ 9</text>
+<!-- Łącznik 5–6 w układzie L, analogiczny w zasadzie do 3–4 -->
+<path d="M1200 780 H1350 V850 H1170 V810 H1200 Z" class="corr"/>
+<text x="1280" y="805" text-anchor="middle" class="sm">ŁĄCZNIK</text><text x="1280" y="827" text-anchor="middle" class="sm">ŁAMANY 5 ↔ 6</text>
 <!-- Wejścia z łączników do galerii -->
-<rect x="400" y="330" width="30" height="60" fill="#e9dfd0" stroke="#897762" stroke-width="2"/>
-<rect x="1170" y="375" width="30" height="45" fill="#e9dfd0" stroke="#897762" stroke-width="2"/>
-<rect x="400" y="790" width="30" height="45" fill="#e9dfd0" stroke="#897762" stroke-width="2"/>
-<rect x="1170" y="790" width="30" height="45" fill="#e9dfd0" stroke="#897762" stroke-width="2"/>
-
-<!-- Wydzielona klatka schodowa w prawym górnym narożniku galerii -->
-<rect x="1235" y="130" width="190" height="160" class="stair"/>
-<text x="1330" y="158" text-anchor="middle" class="sm">WYDZIELONA</text>
-<text x="1330" y="178" text-anchor="middle" class="sm">KLATKA SCHODOWA</text>
-<!-- dwa biegi i spocznik -->
-<rect x="1250" y="195" width="70" height="70" fill="#eee5d8" stroke="#715b47" stroke-width="2"/>
-<rect x="1345" y="195" width="70" height="70" fill="#eee5d8" stroke="#715b47" stroke-width="2"/>
-<rect x="1320" y="195" width="25" height="70" fill="#c8b9a5" stroke="#715b47" stroke-width="1"/>
-<path d="M996 440H1056 M996 430H1056 M996 420H1056 M996 410H1056 M996 400H1056 M996 390H1056 M996 380H1056
-M1084 440H1144 M1084 430H1144 M1084 420H1144 M1084 410H1144 M1084 400H1144 M1084 390H1144 M1084 380H1144" stroke="#715b47" stroke-width="2"/>
-<text x="1330" y="280" text-anchor="middle" class="xs">spocznik — schemat</text>
-
-<!-- Schematyczne drzwi: otwór, skrzydło i łuk; kierunki do potwierdzenia po sprawdzeniu ewakuacji -->
+<rect x="400" y="330" width="30" height="60" fill="#e9dfd0" stroke="#897762" stroke-width="2"/><rect x="1170" y="375" width="30" height="45" fill="#e9dfd0" stroke="#897762" stroke-width="2"/><rect x="400" y="790" width="30" height="45" fill="#e9dfd0" stroke="#897762" stroke-width="2"/><rect x="1170" y="790" width="30" height="45" fill="#e9dfd0" stroke="#897762" stroke-width="2"/>
+<!-- Klatka schodowa -->
+<rect x="1235" y="130" width="190" height="160" class="stair"/><text x="1330" y="158" text-anchor="middle" class="sm">WYDZIELONA</text><text x="1330" y="178" text-anchor="middle" class="sm">KLATKA SCHODOWA</text>
+<rect x="1250" y="195" width="70" height="70" fill="#eee5d8" stroke="#715b47" stroke-width="2"/><rect x="1345" y="195" width="70" height="70" fill="#eee5d8" stroke="#715b47" stroke-width="2"/><rect x="1320" y="195" width="25" height="70" fill="#c8b9a5" stroke="#715b47" stroke-width="1"/><text x="1330" y="280" text-anchor="middle" class="xs">spocznik — schemat</text>
+<!-- Drzwi -->
 <g class="door">
-<!-- wejścia niezależne z galerii -->
-<path d="M470 300v42 M470 300h42 M470 300a42 42 0 0 1 42 42"/>
-<path d="M700 300v42 M700 300h42 M700 300a42 42 0 0 1 42 42"/>
-<path d="M1130 300v42 M1130 300h42 M1130 300a42 42 0 0 1 42 42"/>
-<path d="M430 475h42 M430 475v42 M430 475a42 42 0 0 0 42 42"/>
-<path d="M1170 475h-42 M1170 475v42 M1170 475a42 42 0 0 1 -42 42"/>
-<path d="M430 695h42 M430 695v42 M430 695a42 42 0 0 0 42 42"/>
-<path d="M1170 695h-42 M1170 695v42 M1170 695a42 42 0 0 1 -42 42"/>
-<path d="M470 850v-42 M470 850h42 M470 850a42 42 0 0 0 42 -42"/>
-<path d="M700 850v-42 M700 850h42 M700 850a42 42 0 0 0 42 -42"/>
-<path d="M1130 850v-42 M1130 850h42 M1130 850a42 42 0 0 0 42 -42"/>
-<!-- drzwi pomiędzy pokojami a łącznikami -->
-<path d="M325 300v38 M325 300h38 M325 300a38 38 0 0 1 38 38"/>
-<path d="M325 420v-38 M325 420h38 M325 420a38 38 0 0 0 38 -38"/>
-<path d="M1275 300v38 M1275 300h38 M1275 300a38 38 0 0 1 38 38"/>
-<path d="M1275 420v-38 M1275 420h38 M1275 420a38 38 0 0 0 38 -38"/>
-<path d="M325 780v-35 M325 780h35 M325 780a35 35 0 0 0 35 -35"/>
-<path d="M325 850v-35 M325 850h35 M325 850a35 35 0 0 0 35 -35"/>
-<path d="M1275 780v-35 M1275 780h35 M1275 780a35 35 0 0 0 35 -35"/>
-<path d="M1215 850v-35 M1215 850h35 M1215 850a35 35 0 0 0 35 -35"/>
-<!-- drzwi wejściowe do klatki -->
+<path d="M470 300v42 M470 300h42 M470 300a42 42 0 0 1 42 42"/><path d="M700 300v42 M700 300h42 M700 300a42 42 0 0 1 42 42"/><path d="M1130 300v42 M1130 300h42 M1130 300a42 42 0 0 1 42 42"/>
+<path d="M430 475h42 M430 475v42 M430 475a42 42 0 0 0 42 42"/><path d="M1170 475h-42 M1170 475v42 M1170 475a42 42 0 0 1 -42 42"/><path d="M430 695h42 M430 695v42 M430 695a42 42 0 0 0 42 42"/><path d="M1170 695h-42 M1170 695v42 M1170 695a42 42 0 0 1 -42 42"/>
+<path d="M470 850v-42 M470 850h42 M470 850a42 42 0 0 0 42 -42"/><path d="M700 850v-42 M700 850h42 M700 850a42 42 0 0 0 42 -42"/><path d="M1130 850v-42 M1130 850h42 M1130 850a42 42 0 0 0 42 -42"/>
+<!-- Drzwi do łączników -->
+<path d="M325 300v38 M325 300h38 M325 300a38 38 0 0 1 38 38"/><path d="M325 420v-38 M325 420h38 M325 420a38 38 0 0 0 38 -38"/>
+<path d="M1275 300v38 M1275 300h38 M1275 300a38 38 0 0 1 38 38"/><path d="M1275 420v-38 M1275 420h38 M1275 420a38 38 0 0 0 38 -38"/>
+<path d="M325 780v-35 M325 780h35 M325 780a35 35 0 0 0 35 -35"/><path d="M325 850v-35 M325 850h35 M325 850a35 35 0 0 0 35 -35"/>
+<path d="M1275 780v-35 M1275 780h35 M1275 780a35 35 0 0 0 35 -35"/><path d="M1215 850v-35 M1215 850h35 M1215 850a35 35 0 0 0 35 -35"/>
 <path d="M1320 290v45 M1320 290h35 M1320 290a45 45 0 0 1 45 45"/>
 </g>
-
-<!-- Proponowana trasa obwodowa, z ominięciem klatki -->
-<path d="M500 350H920V500H1100V800H500V350" class="route"/>
-<path d="M500 350H430 M1100 500H1170 M500 800H430 M1100 800H1170"/>
+<!-- Trasa obwodowa -->
+<path d="M500 350H920V500H1100V800H500V350" class="route"/><path d="M500 350H430 M1100 500H1170 M500 800H430 M1100 800H1170"/>
 <text x="710" y="330" text-anchor="middle" class="xs" fill="#477c9a">trasa obwodowa — wyłącznie po galerii</text>
-
 <!-- Wymiarowanie orientacyjne -->
-<path d="M250 275V255 M400 275V255 M250 260H400" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/>
-<text x="325" y="248" text-anchor="middle" class="dimtxt">1,50 m</text>
-<path d="M145 300H125 M145 420H125 M132 300V420" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/>
-<text x="112" y="365" text-anchor="middle" class="dimtxt" transform="rotate(-90 112 365)">1,20 m — głębokość łącznika (schemat)</text>
-<path d="M950 520V560 M990 520V560 M950 550H990" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/>
-<text x="970" y="575" text-anchor="middle" class="dimtxt">0,90 m</text>
-<text x="970" y="592" text-anchor="middle" class="xs">światło drzwi — symbol</text>
-
-<!-- Legenda i uwagi -->
+<path d="M250 275V255 M400 275V255 M250 260H400" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="325" y="248" text-anchor="middle" class="dimtxt">1,50 m</text>
+<path d="M145 300H125 M145 420H125 M132 300V420" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="112" y="365" text-anchor="middle" class="dimtxt" transform="rotate(-90 112 365)">1,20 m — głębokość łącznika (schemat)</text>
+<path d="M950 520V560 M990 520V560 M950 550H990" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="970" y="575" text-anchor="middle" class="dimtxt">0,90 m</text><text x="970" y="592" text-anchor="middle" class="xs">światło drzwi — symbol</text>
+<!-- Legenda -->
 <rect x="170" y="1060" width="1260" height="175" rx="8" fill="#f1eadf" stroke="#c8b9a5" stroke-width="2"/>
 <text x="200" y="1093" class="rn">ZAŁOŻENIA I ZASTRZEŻENIA</text>
 <text x="200" y="1122" class="note">• Wymiary robocze: galerie i łączniki 1,50 m; drzwi do pokoi 0,90 m w świetle; bieg schodów 1,20 m; spocznik 1,50 m. Klatka pokazana schematycznie poza pasem galerii.</text>
-<text x="200" y="1148" class="note">• Cztery łączniki: 1–10, 3–4, 8–9, 5–6. Każdy pokój ma niezależne wejście z galerii lub korytarza.</text>
+<text x="200" y="1148" class="note">• Cztery łączniki: 1–10, 3–4, 8–9, 5–6; łączniki 3–4 i 5–6 mają układ łamany L. Każdy pokój ma niezależne wejście.</text>
 <text x="200" y="1174" class="note">• Schemat drzwi i schodów służy do dalszej koordynacji. Kierunki otwierania, liczba stopni, wysokości i wymiary klatki wymagają obliczenia.</text>
-<text x="200" y="1200" class="note">• Trasa obwodowa biegnie po pasie galerii; wejście do klatki prowadzi przez łącznik łamany. Wymiary i drzwi wymagają kontroli szczegółowej.</text>
+<text x="200" y="1200" class="note">• Trasa obwodowa biegnie po pasie galerii. Wymiary, połączenia i drzwi wymagają dalszej kontroli szczegółowej.</text>
 <text x="800" y="1260" text-anchor="middle" class="xs">WARIANT ROBOCZY — NIE JEST PROJEKTEM BUDOWLANYM ANI POTWIERDZENIEM ZGODNOŚCI Z PRZEPISAMI</text>
 </svg>
