@@ -188,3 +188,33 @@ Zaakceptowano koncepcję i jej przedstawienie na rysunkach, nie dokumentację te
 - [Program II piętra – Piętro Wielkich Pytań](program-ii-pietra.md) – zatwierdzony.
 - [Program III piętra – Człowiek i społeczeństwo](program-iii-pietra.md) – zatwierdzony.
 - [Program poddasza – Opowieści między snem a jawą](program-poddasza.md) – zatwierdzony.
+
+
+## 11. Koordynacja rysunków — rewizja koncepcyjna
+
+W ramach przeglądu spójności przygotowano skoordynowany zestaw rysunków SVG. Zastępuje on wcześniejsze, rozbieżne szkice jako aktualny punkt odniesienia do dalszych decyzji:
+
+- [Rzut parteru](rysunki/rzut-parteru.svg) — dziewięć pokoi tematycznych, hol wejściowy, jedyna Zielona Kawiarnia z wejściem od holu i galerii, Dziedziniec Myśli oraz schody.
+- [Rzut typowego piętra](rysunki/rzut-typowego-pietra.svg) — dziesięć pokoi w układzie 3–2–3–2, niezależne wejście z galerii do każdego pokoju oraz zaznaczone przejścia między sąsiadującymi pomieszczeniami.
+- [Rzut poddasza](rysunki/rzut-poddasza.svg) — dziesięć pokoi w tym samym układzie funkcjonalnym; skosy dachu pokazano orientacyjnie i wymagają dalszego rozrysowania.
+- [Przekrój pionowy](rysunki/przekroj-pionowy.svg) — pięć poziomów, otwarty dziedziniec, galerie oraz pion komunikacji schodowej.
+- [Elewacja frontowa](rysunki/elewacja-frontowa.svg) — koncepcyjna fasada kamienicy z drugiej połowy XIX wieku, bez adresu i nazwy ulicy, z niewielką burgundową markizą „Dom Cytatów”.
+
+### Zasady koordynacji przyjęte w rewizji
+
+1. Zachowujemy pięć poziomów: parter, I, II, III piętro i poddasze.
+2. Dziedziniec Myśli pozostaje prostokątny, centralny i otwarty ku niebu.
+3. Klatka schodowa pozostaje w prawym górnym narożniku dziedzińca (orientacja rzutów), przy dwóch ścianach; ma układ dwubiegowy ze spocznikami.
+4. Galerie tworzą obwodową komunikację wokół dziedzińca i zapewniają niezależny dostęp do pokoi.
+5. Na typowym piętrze zachowujemy dziesięć pokoi w układzie 3–2–3–2. Drzwi między pokojami mają umożliwiać przechodzenie między sąsiadującymi pomieszczeniami, ale nie zastępują wejść z galerii.
+6. Parter pozostaje wyjątkiem: dziewięć pokoi tematycznych, hol wejściowy i jedna Kawiarnia Literacka. Kawiarnia ma dwa wejścia — z holu i z galerii przy dziedzińcu.
+7. Poddasze zachowuje dziesięć pokoi i powiązanie komunikacyjne z pozostałymi poziomami. Ostateczne strefy użytkowe pod skosami oraz rozmieszczenie lukarn/okien dachowych wymagają dalszego dopracowania.
+8. Elewacja ma odpowiadać pięciu poziomom i formie dachu; markiza z napisem „Dom Cytatów” jest elementem wejścia, nie osobną tablicą adresową.
+
+### Status rewizji
+
+Zestaw SVG jest skoordynowaną koncepcją funkcjonalną i wizualną, a nie projektem budowlanym ani dokumentacją techniczną. Wymiary, proporcje, konstrukcja, szerokości przejść, parametry schodów, dostępność, ewakuacja i zgodność z przepisami nie zostały zweryfikowane technicznie.
+
+Starszy plik [przekroj-kamienicy.svg](rysunki/przekroj-kamienicy.svg) pozostaje szkicem historycznym/archiwalnym i nie jest równorzędnym źródłem aktualnych decyzji. Obowiązującym przekrojem koncepcyjnym jest [przekroj-pionowy.svg](rysunki/przekroj-pionowy.svg).
+
+Przed rozpoczęciem programowania należy jeszcze przeprowadzić końcową akceptację proporcji, dokładnej geometrii drzwi i galerii, dachu oraz wyglądu wnętrz. Niniejsza rewizja nie oznacza rozpoczęcia implementacji aplikacji.
