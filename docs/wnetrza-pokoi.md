@@ -83,6 +83,6 @@ Przykładowo pokój poświęcony miłości może mieć inną atmosferę niż pok
 - dokładny układ oraz wyposażenie stref w każdym pokoju;
 - sposób realizacji interakcji z książkami i biblioteczkami;
 - rozmieszczenie drabinek w konkretnych wnętrzach;
-- kwestia kominków — nie została jeszcze rozstrzygnięta.
+- kominki nie będą standardowym wyposażeniem wszystkich pokoi; przewiduje się je wyłącznie w wybranych, najbardziej reprezentacyjnych wnętrzach. Kawiarnia Literacka została wskazana jako jedno z takich miejsc; ewentualne kolejne pokoje zostaną wybrane osobno.
 
 Wszystkie powyższe ustalenia mają charakter koncepcyjny. Rzeczywiste wymiary, drogi przejścia, dostępność, bezpieczeństwo mebli i drabinek, instalacje oraz wymagania przeciwpożarowe będą wymagały weryfikacji na dalszym etapie.
