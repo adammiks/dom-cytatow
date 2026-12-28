@@ -444,3 +444,21 @@ Przyjęte rozwiązania:
 Rysunek: [elewacja frontowa](rysunki/elewacja-frontowa.svg).
 
 Jest to koncepcyjna koordynacja widoku frontowego z przekrojem, a nie projekt techniczny. Wymiary, proporcje, konstrukcja dachu, parametry lukarn, osie i rzeczywiste wielkości otworów okiennych wymagają dalszej weryfikacji. Otwarty Dziedziniec Myśli pozostaje rozwiązaniem pokazanym w przekroju; elewacja frontowa nie przedstawia zadaszenia dziedzińca.
+
+
+## 24. Zatwierdzenie uproszczonej koncepcji elewacji frontowej
+
+Użytkownik zaakceptował uproszczony wariant elewacji frontowej przedstawiony w pliku [elewacja-frontowa.svg](rysunki/elewacja-frontowa.svg).
+
+Przyjęte rozwiązania koncepcyjne:
+- prosty dach mansardowy, skoordynowany z zatwierdzonym przekrojem pionowym;
+- dwie symetrycznie rozmieszczone lukarny zamiast wcześniejszego wariantu z czterema;
+- regularny rytm wysokich, prostokątnych okien;
+- oszczędne gzymsy i ograniczona liczba detali dekoracyjnych;
+- jasny, lekko spatynowany tynk;
+- zachowanie wcześniej zaakceptowanego wejścia: skromna bordowa markiza z napisem „Dom Cytatów”, reprezentacyjna brama i czerwony dywan;
+- brak adresu, numeru budynku i nazwy ulicy.
+
+Zasada przewodnia brzmi: elewacja ma być prosta, elegancka i wiarygodna historycznie, bez nadmiaru ozdób. Uproszczenie nie zmienia zatwierdzonego charakteru wejścia ani ogólnej koordynacji z pięciopoziomową bryłą i mansardą.
+
+Akceptacja dotyczy koncepcji wizualnej i kompozycyjnej, nie projektu budowlanego ani wykonawczego. Rzeczywiste wymiary, proporcje, konstrukcja dachu, parametry i rozmieszczenie lukarn, osie okienne, materiały oraz zgodność z przepisami wymagają dalszej weryfikacji przez uprawnionego projektanta. Zmiany pozostają na gałęzi roboczej `draft/korytarze-i-klatka-schodowa` i nie oznaczają scalenia z `main` ani rozpoczęcia programowania aplikacji.
