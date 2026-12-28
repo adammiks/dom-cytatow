@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1280" viewBox="0 0 1600 1280" role="img" aria-labelledby="title desc">
 <title id="title">Dom Cytatów — wariant skoordynowanego rzutu poddasza</title>
-<desc id="desc">Wariant do oceny: dziesięć pokoi poddasza w układzie zgodnym z typowym piętrem, ciągła galeria, zwarty dziedziniec, wydzielona klatka schodowa i orientacyjne strefy skosów.</desc>
+<desc id="desc">Wariant do oceny: dziesięć pokoi poddasza w układzie zgodnym z typowym piętrem, ciągła galeria, zwarty dziedziniec, wydzielona klatka schodowa oraz kameralne strefy wypoczynkowe pod skosami.</desc>
 <style>
 text{font-family:Georgia,serif;fill:#302a24}.h{font-size:30px;font-weight:bold}.sub{font-size:17px;fill:#665b50}.room{fill:#f4eadb;stroke:#594b3b;stroke-width:4}.gallery{fill:#e9dfd0;stroke:#897762;stroke-width:3}.court{fill:#e1eadb;stroke:#53664f;stroke-width:3}.rn{font-size:19px;font-weight:bold}.sm{font-size:14px}.xs{font-size:12px}.stair{fill:#ddd1bf;stroke:#594b3b;stroke-width:4}.door{stroke:#986f4f;stroke-width:4;fill:none}.route{fill:none;stroke:#477c9a;stroke-width:5;stroke-dasharray:12 7}.slope{fill:none;stroke:#9b6b42;stroke-width:3;stroke-dasharray:9 7}.corr{fill:#f8f0df;stroke:#9b7958;stroke-width:3}
 </style>
 <rect width="1600" height="1280" fill="#faf7f0"/>
 <text x="800" y="42" text-anchor="middle" class="h">DOM CYTATÓW — RZUT PODDASZA</text>
-<text x="800" y="72" text-anchor="middle" class="sub">WARIANT DO OCENY • 10 pokoi • galeria obwodowa • skosy i lukarny do dalszego opracowania</text>
+<text x="800" y="72" text-anchor="middle" class="sub">WARIANT DO OCENY • 10 pokoi • galeria obwodowa • wypoczynek pod skosami</text>
 <rect x="150" y="120" width="1300" height="900" fill="#fffdf8" stroke="#382f27" stroke-width="9"/>
 
 <!-- Rear wing: rooms 1, 2, 3 -->
@@ -89,6 +89,33 @@ text{font-family:Georgia,serif;fill:#302a24}.h{font-size:30px;font-weight:bold}.
 <path d="M470 350H1130V800H470Z" class="route"/>
 <text x="800" y="330" text-anchor="middle" class="xs">ciągła trasa obwodowa — wyłącznie po galerii</text>
 
+
+<!-- Recessed relaxation nooks beneath the roof slopes; low furniture only -->
+<g fill="#e5eee4" stroke="#71866e" stroke-width="2">
+  <rect x="205" y="145" width="270" height="42" rx="5"/>
+  <rect x="555" y="145" width="270" height="42" rx="5"/>
+  <rect x="905" y="145" width="270" height="42" rx="5"/>
+  <rect x="188" y="445" width="48" height="125" rx="5"/>
+  <rect x="188" y="635" width="48" height="115" rx="5"/>
+  <rect x="1364" y="445" width="48" height="125" rx="5"/>
+  <rect x="1364" y="635" width="48" height="115" rx="5"/>
+  <rect x="205" y="940" width="270" height="42" rx="5"/>
+  <rect x="555" y="940" width="270" height="42" rx="5"/>
+  <rect x="905" y="940" width="270" height="42" rx="5"/>
+</g>
+<g fill="#40533e" font-size="12" font-weight="bold" text-anchor="middle">
+  <text x="340" y="171">KĄCIK WYPOCZYNKOWY</text>
+  <text x="690" y="171">KĄCIK WYPOCZYNKOWY</text>
+  <text x="1040" y="171">KĄCIK WYPOCZYNKOWY</text>
+  <text x="212" y="510" transform="rotate(-90 212 510)">WYPOCZYNEK</text>
+  <text x="212" y="692" transform="rotate(-90 212 692)">WYPOCZYNEK</text>
+  <text x="1388" y="510" transform="rotate(90 1388 510)">WYPOCZYNEK</text>
+  <text x="1388" y="692" transform="rotate(90 1388 692)">WYPOCZYNEK</text>
+  <text x="340" y="966">KĄCIK WYPOCZYNKOWY</text>
+  <text x="690" y="966">KĄCIK WYPOCZYNKOWY</text>
+  <text x="1040" y="966">KĄCIK WYPOCZYNKOWY</text>
+</g>
+
 <!-- Roof slope zones shown as schematic dashed bands inside rooms -->
 <g class="slope">
 <path d="M195 150L515 150 M545 150L865 150 M895 150L1215 150"/>
@@ -112,8 +139,10 @@ text{font-family:Georgia,serif;fill:#302a24}.h{font-size:30px;font-weight:bold}.
 <!-- Notes -->
 <rect x="170" y="1080" width="1260" height="145" rx="8" fill="#f1eadf" stroke="#c8b9a5" stroke-width="2"/>
 <text x="200" y="1112" class="rn">ZAŁOŻENIA WARIANTU</text>
-<text x="200" y="1140" class="sm">• Dziesięć pokoi w tym samym układzie skrzydeł co zatwierdzone typowe piętro: 3 z tyłu, 2 z lewej, 2 z prawej, 3 od frontu.</text>
+<text x="200" y="1140" class="sm">• Dziesięć pokoi w tym samym układzie skrzydeł co zatwierdzone typowe piętro: 3 z tyłu, 2 z lewej, 2 z prawej, 3 od frontu.
+• W każdym pokoju przy zewnętrznej krawędzi poddasza wydzielono orientacyjny kącik wypoczynkowy pod skosem; wyposażenie powinno być niskie, a główna strefa poruszania się pozostać w części o odpowiedniej wysokości.</text>
 <text x="200" y="1165" class="sm">• Galeria obwodowa, zwarty Dziedziniec Myśli i wydzielona klatka schodowa z dojściem z galerii. Cztery łączniki: 1–10, 3–4, 8–9 i 5–6; 3–4 oraz 5–6 w układzie L.</text>
-<text x="200" y="1190" class="sm">• Skosy i lukarny są oznaczone orientacyjnie; nie rozstrzygają wysokości użytkowej ani konstrukcji dachu.</text>
+<text x="200" y="1190" class="sm">• Pod skosami przewidziano kameralne kąciki wypoczynkowe we wszystkich pokojach; strefy te przeznaczone są na niskie, wygodne meble i spokojny odpoczynek, nie na główne ciągi komunikacyjne.
+• Skosy i lukarny są oznaczone orientacyjnie; rzeczywista wysokość użytkowa, ergonomia i konstrukcja dachu wymagają sprawdzenia na przekroju.</text>
 <text x="800" y="1250" text-anchor="middle" class="xs">WARIANT DO OCENY — NIE JEST PROJEKTEM BUDOWLANYM ANI POTWIERDZENIEM ZGODNOŚCI Z PRZEPISAMI</text>
 </svg>
