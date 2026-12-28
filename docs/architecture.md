@@ -54,7 +54,7 @@ Jednocześnie każdy pokój ma mieć także dostęp od strony galerii lub koryta
 - wejść bezpośrednio do wybranego pokoju z galerii lub korytarza;
 - opuścić trasę w dowolnym miejscu i nie musi przechodzić przez wszystkie pokoje.
 
-Przejścia wewnętrzne nie mogą być jedyną drogą dostępu ani powodować konieczności przechodzenia przez jeden pokój, aby dostać się do innego. Dokładne położenie drzwi i przebieg trasy zostaną ustalone na rzucie typowego piętra.
+Przejścia wewnętrzne nie mogą być jedyną drogą dostępu ani powodować konieczności przechodzenia przez jeden pokój, aby dostać się do innego. Dokładne położenie drzwi i przebieg trasy zostaną sprawdzone i zatwierdzone na kolejnym etapie rzutu.
 
 ## 5. Wstępny schemat organizacji rzutu
 
@@ -69,6 +69,12 @@ To schemat funkcjonalny, nie dokumentacja budowlana. Dokładne proporcje, wymiar
 - Typowe piętro ma dziesięć pokoi: trzy w skrzydle frontowym, trzy w tylnym oraz po dwa w każdym ze skrzydeł bocznych. Ten rozkład jest wstępną zasadą do sprawdzenia na rzucie.
 - Pokoje są połączone przejściami wewnętrznymi, tworząc obwodową trasę zwiedzania, a zarazem każdy ma niezależne wejście z galerii lub korytarza.
 - Kawiarnia Literacka znajduje się wyłącznie na parterze i ma dwa wejścia: od strony holu oraz od strony Dziedzińca Myśli.
+
+### Pierwszy schemat rzutu typowego piętra
+
+Utworzono wstępny rysunek SVG: docs/rysunki/rzut-typowego-pietra.svg. Pokazuje dziesięć pokoi w układzie 3–2–3–2, Dziedziniec Myśli, galerię obwodową, przykładowe przejścia między pokojami oraz dostęp z galerii.
+
+Rysunek jest materiałem do wspólnego sprawdzenia, a nie zatwierdzonym planem. W szczególności trzeba jeszcze zweryfikować, czy przejścia tworzą wygodną, ciągłą trasę, jak dokładnie połączyć galerię z klatką schodową oraz jak rozwiązać narożniki i drzwi.
 
 ## 6. Rysunki, które zatwierdzimy
 
