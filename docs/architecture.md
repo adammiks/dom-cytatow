@@ -203,7 +203,7 @@ W ramach przeglądu spójności przygotowano skoordynowany zestaw rysunków SVG.
 ### Zasady koordynacji przyjęte w rewizji
 
 1. Zachowujemy pięć poziomów: parter, I, II, III piętro i poddasze.
-2. Dziedziniec Myśli pozostaje prostokątny, centralny i otwarty ku niebu.
+2. Dziedziniec Myśli pozostaje centralny, zwarty, zbliżony do kwadratu i otwarty ku niebu.
 3. Klatka schodowa pozostaje w prawym górnym narożniku dziedzińca (orientacja rzutów), przy dwóch ścianach; ma układ dwubiegowy ze spocznikami.
 4. Galerie tworzą obwodową komunikację wokół dziedzińca i zapewniają niezależny dostęp do pokoi.
 5. Na typowym piętrze zachowujemy dziesięć pokoi w układzie 3–2–3–2. Drzwi między pokojami mają umożliwiać przechodzenie między sąsiadującymi pomieszczeniami, ale nie zastępują wejść z galerii.
@@ -281,3 +281,18 @@ Konsekwencje dla dalszego opracowania rzutu:
 - otwarty charakter galerii powinien być widoczny także na przekroju pionowym i rzutach pozostałych kondygnacji.
 
 Decyzja dotyczy koncepcji architektonicznej. Dokładna konstrukcja galerii, balustrad, odwodnienie, ochrona przed warunkami atmosferycznymi, wymiary i bezpieczeństwo wymagają odrębnego opracowania. Rzut wzorcowy pozostaje w trakcie dopracowania i nie jest jeszcze zatwierdzony jako całość.
+
+
+## 15. Zatwierdzona zasada proporcji i geometrii rzutu
+
+Użytkownik zatwierdził kierunek kompozycyjny, w którym **Dziedziniec Myśli jest zwarty i zbliżony do kwadratu**, natomiast pokoje, drzwi oraz pozostałe elementy architektoniczne i komunikacyjne mają formy prostokątne.
+
+Zasada obowiązuje przy dalszym dopracowywaniu rzutu typowego piętra:
+- dziedziniec ma być centralny, zwarty i zbliżony do kwadratu; nie należy go nadmiernie wydłużać;
+- pokoje mają zachować czytelne, prostokątne proporcje, z uwzględnieniem funkcji i naturalnego układu skrzydeł kamienicy;
+- drzwi i otwory przejściowe mają być prostokątne;
+- galerie, schody, spoczniki i pozostałe elementy rzutu mają być komponowane na bazie prostokątnych form;
+- cztery odcinki galerii mają tworzyć jeden ciągły obwód, z balustradą od strony dziedzińca i wejściami do pokoi od strony skrzydeł;
+- środek dziedzińca należy pozostawić wolny na klomb, ławki i trasę spacerową.
+
+To zatwierdzenie określa charakter geometrii, nie konkretne wymiary ani proporcje liczbowe. Kolejnym krokiem jest przygotowanie poprawionej propozycji rzutu i wspólna ocena relacji między wielkością dziedzińca, szerokością galerii oraz głębokością i szerokością pokoi. Nie oznacza to jeszcze zatwierdzenia aktualnego rysunku SVG ani rozpoczęcia programowania aplikacji.
