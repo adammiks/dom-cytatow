@@ -125,7 +125,7 @@ Punkty odniesienia obejmują między innymi „Lalkę”, „Emancypantki” i �
 
 - Dokładny kształt rzutu i proporcje dziedzińca.
 - Dokładne położenie bramy oraz szczegółowa geometria i szerokość klatki schodowej przy bocznej ścianie dziedzińca.
-- Czy galerie wokół dziedzińca są otwarte na każdej kondygnacji, czy częściowo osłonięte.
+- **Galerie wokół Dziedzińca Myśli: decyzja zatwierdzona — otwarte na dziedziniec, z widoczną balustradą.**
 - Szczegółowy układ drzwi i okien, w tym przejść pomiędzy pokojami.
 - Forma dachu i sposób doświetlenia poddasza.
 - Ostateczne nazwy i tematy pokoi na piętrach II oraz poddaszu. Programy parteru, I i III piętra są opisane w osobnych dokumentach.
@@ -266,3 +266,18 @@ Każdy pokój ma jedno wejście z galerii i dwa połączenia z sąsiednimi pokoj
 Schody pokazano w północno-wschodnim narożniku dziedzińca, przy dwóch bokach. Ich ostateczne rozwiązanie konstrukcyjne i wpływ na powierzchnię użytkową dziedzińca pozostają do weryfikacji na dalszym etapie.
 
 Rysunek nadal jest koncepcją funkcjonalną. Przed zatwierdzeniem architektury trzeba zweryfikować proporcje i wymiary pomieszczeń, grubości ścian, szerokości drzwi i galerii, kolizje skrzydeł drzwiowych, dostępność oraz drogi ewakuacyjne. Nie należy traktować symbolicznych łuków jako rozstrzygnięcia technicznego kierunku otwierania wszystkich drzwi.
+
+
+## 14. Zatwierdzony charakter galerii wokół Dziedzińca Myśli
+
+Użytkownik wybrał **otwarte galerie** jako docelowy kierunek architektoniczny. Galerie na kondygnacjach mają być otwarte na Dziedziniec Myśli, z widoczną balustradą od strony dziedzińca. Nie projektujemy ich jako zamkniętych, wewnętrznych korytarzy.
+
+Konsekwencje dla dalszego opracowania rzutu:
+- galeria jest ciągłym, obwodowym ciągiem komunikacyjnym wokół dziedzińca;
+- od strony dziedzińca oddziela ją balustrada, a nie pełna ściana;
+- wejścia do pokoi znajdują się po zewnętrznej stronie galerii, w ścianach skrzydeł kamienicy;
+- narożniki galerii muszą łączyć się bez przerw i zapewniać swobodny obchód całego dziedzińca;
+- schody w prawym górnym narożniku należy zintegrować z galerią, nie blokując głównego obiegu;
+- otwarty charakter galerii powinien być widoczny także na przekroju pionowym i rzutach pozostałych kondygnacji.
+
+Decyzja dotyczy koncepcji architektonicznej. Dokładna konstrukcja galerii, balustrad, odwodnienie, ochrona przed warunkami atmosferycznymi, wymiary i bezpieczeństwo wymagają odrębnego opracowania. Rzut wzorcowy pozostaje w trakcie dopracowania i nie jest jeszcze zatwierdzony jako całość.
