@@ -70,7 +70,7 @@ Nazwa „Zielona Kawiarnia” określa jej zaakceptowany motyw wystroju, nie zas
 - drewniane stoliki i wygodne krzesła;
 - miękkie, tapicerowane fotele;
 - regały z książkami i stojak z gazetami oraz czasopismami;
-- kominek lub stylowy piec kaflowy — do rozstrzygnięcia na etapie projektu wnętrza;
+- kominek jako element budujący ciepłą, kameralną atmosferę Zielonej Kawiarni;
 - ciepłe, przygaszone oświetlenie;
 - miękkie zasłony i materiały ograniczające pogłos;
 - przytulny kącik czytelniczy z fotelami i lampami stojącymi;
@@ -85,7 +85,7 @@ Nazwa „Zielona Kawiarnia” określa jej zaakceptowany motyw wystroju, nie zas
 
 Kawiarnia ma być miejscem odpoczynku, lektury, kameralnych rozmów i spotkań.
 
-Centralny rysunek wnętrza kawiarni pozostaje do przygotowania i zatwierdzenia.
+Centralny rysunek wnętrza kawiarni pozostaje do przygotowania i zatwierdzenia. Kominek w kawiarni został wybrany koncepcyjnie; jego forma, lokalizacja i rozwiązania techniczne zostaną określone na dalszym etapie.
 
 ## 3. Interaktywny przewodnik po Domu Cytatów
 
