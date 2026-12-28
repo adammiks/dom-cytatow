@@ -312,3 +312,17 @@ Użytkownik zaakceptował przedstawiony wariant rzutu typowego piętra jako doce
 Zatwierdzony rysunek koncepcyjny: [rzut-typowego-pietra.svg](rysunki/rzut-typowego-pietra.svg). Zastępuje on wcześniejszy wariant jako aktualny punkt odniesienia dla rzutu typowego piętra.
 
 Akceptacja dotyczy koncepcji architektonicznej i kompozycji rzutu. Nie stanowi potwierdzenia technicznej poprawności wszystkich otworów drzwiowych, połączeń między pokojami, geometrii schodów, szerokości przejść, konstrukcji, dostępności ani dróg ewakuacyjnych. Te elementy będą dopracowane w dalszym etapie bez zmiany zatwierdzonej zasady kompozycyjnej, chyba że użytkownik zdecyduje inaczej. Programowanie aplikacji nadal nie zostało rozpoczęte.
+
+## 17. Zatwierdzenie koncepcji komunikacji typowego piętra
+
+Użytkownik zatwierdził koncepcję komunikacji poziomej typowego piętra przedstawioną na rysunku [wariant-techniczno-koncepcyjny-komunikacji.svg](rysunki/wariant-techniczno-koncepcyjny-komunikacji.svg).
+
+Przyjęte rozwiązania koncepcyjne:
+- każdy z dziesięciu pokoi ma niezależne wejście z galerii lub korytarza;
+- pokoje są połączone czterema łącznikami: 1–10, 3–4, 8–9 oraz 5–6;
+- łączniki 3–4 i 5–6 mają analogiczny, łamany przebieg w kształcie litery L;
+- galeria tworzy ciągły obwód wokół Dziedzińca Myśli i umożliwia obejście piętra bez przechodzenia przez pokoje;
+- trasa obwodowa jest prowadzona wyłącznie w pasie galerii, z ominięciem dziedzińca;
+- klatka schodowa jest wydzielona, dostępna z galerii i nie wymaga przechodzenia przez pokój.
+
+Zatwierdzenie dotyczy układu funkcjonalnego i koncepcji komunikacji, a nie projektu budowlanego ani potwierdzenia zgodności z przepisami. Podane na rysunku wymiary są założeniami roboczymi. Rzeczywiste szerokości, prześwity, kierunki otwierania drzwi, geometria i parametry schodów, dostępność oraz drogi ewakuacyjne wymagają sprawdzenia i opracowania przez uprawnionego projektanta. Szczegóły techniczne mogą być dopracowane bez zmiany zatwierdzonej logiki układu, o ile nie będzie to wymagało ponownej decyzji użytkownika.
