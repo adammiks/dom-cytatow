@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1120" viewBox="0 0 1400 1120" role="img" aria-labelledby="title desc">
+<title id="title">Dom Cytatów — wariant roboczy korytarzy i wydzielonej klatki schodowej</title>
+<desc id="desc">Rysunek techniczno-koncepcyjny typowego piętra. Zachowuje układ dziesięciu pokoi, zwarty dziedziniec i galerię. Dodaje cztery łączniki korytarzowe oraz wydzieloną klatkę schodową.</desc>
+<style>
+text{font-family:Georgia,serif;fill:#2d2924}.heading{font-size:29px;font-weight:bold}.sub{font-size:16px;fill:#665b50}.room{fill:#f4eadb;stroke:#594b3b;stroke-width:4}.gallery{fill:#e9dfd0;stroke:#897762;stroke-width:3}.court{fill:#e1eadb;stroke:#53664f;stroke-width:3}.roomname{font-size:20px;font-weight:bold}.small{font-size:14px}.tiny{font-size:12px}.corridor{fill:#f7f0df;stroke:#9b7958;stroke-width:3}.stair{fill:#ddd1bf;stroke:#594b3b;stroke-width:3}.door{stroke:#986f4f;stroke-width:3;fill:none}.route{fill:none;stroke:#477c9a;stroke-width:5;stroke-dasharray:12 7}.rail{fill:none;stroke:#61775b;stroke-width:4;stroke-dasharray:3 7}
+</style>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0 0 L0 6 L8 3Z" fill="#477c9a"/></marker></defs>
+<rect width="1400" height="1120" fill="#faf7f0"/>
+<text x="700" y="42" text-anchor="middle" class="heading">DOM CYTATÓW — WARIANT KOMUNIKACJI TYPOWEGO PIĘTRA</text>
+<text x="700" y="70" text-anchor="middle" class="sub">cztery łączniki korytarzowe • zamknięta trasa galerii • wydzielona klatka schodowa</text>
+<rect x="150" y="105" width="980" height="790" fill="#fffdf8" stroke="#382f27" stroke-width="9"/>
+<!-- pokoje -->
+<rect x="180" y="115" width="300" height="155" class="room"/><rect x="480" y="115" width="300" height="155" class="room"/><rect x="780" y="115" width="320" height="155" class="room"/>
+<text x="330" y="190" text-anchor="middle" class="roomname">POKÓJ 1</text><text x="630" y="190" text-anchor="middle" class="roomname">POKÓJ 2</text><text x="940" y="190" text-anchor="middle" class="roomname">POKÓJ 3</text>
+<rect x="180" y="350" width="220" height="170" class="room"/><rect x="180" y="520" width="220" height="170" class="room"/>
+<text x="290" y="440" text-anchor="middle" class="roomname">POKÓJ 10</text><text x="290" y="610" text-anchor="middle" class="roomname">POKÓJ 9</text>
+<rect x="860" y="350" width="240" height="170" class="room"/><rect x="860" y="520" width="240" height="170" class="room"/>
+<text x="980" y="440" text-anchor="middle" class="roomname">POKÓJ 4</text><text x="980" y="610" text-anchor="middle" class="roomname">POKÓJ 5</text>
+<rect x="180" y="730" width="300" height="155" class="room"/><rect x="480" y="730" width="300" height="155" class="room"/><rect x="780" y="730" width="320" height="155" class="room"/>
+<text x="330" y="810" text-anchor="middle" class="roomname">POKÓJ 8</text><text x="630" y="810" text-anchor="middle" class="roomname">POKÓJ 7</text><text x="940" y="810" text-anchor="middle" class="roomname">POKÓJ 6</text>
+<!-- galeria i dziedziniec -->
+<rect x="400" y="270" width="460" height="460" class="gallery"/>
+<rect x="480" y="350" width="300" height="300" class="court"/>
+<text x="630" y="465" text-anchor="middle" class="heading">DZIEDZINIEC</text><text x="630" y="500" text-anchor="middle" class="heading">MYŚLI</text><text x="630" y="532" text-anchor="middle" class="small">klomb • ławki • spacer</text>
+<rect x="570" y="425" width="120" height="65" rx="8" fill="#b9c9a9" stroke="#637b5a" stroke-width="2"/>
+<circle cx="595" cy="450" r="12" fill="#6d8b60"/><circle cx="635" cy="463" r="16" fill="#78966b"/><circle cx="666" cy="443" r="11" fill="#66865a"/>
+<rect x="530" y="590" width="55" height="10" rx="4" fill="#9b7758"/><rect x="675" y="590" width="55" height="10" rx="4" fill="#9b7758"/>
+<path d="M480 350 H700 M780 350 V650 H480 V350" class="rail"/>
+<text x="590" y="338" text-anchor="middle" class="tiny">balustrada od strony dziedzińca</text>
+<!-- cztery korytarze łączące wskazane pary -->
+<rect x="220" y="270" width="140" height="80" rx="3" class="corridor"/>
+<text x="290" y="303" text-anchor="middle" class="small">KORYTARZ</text><text x="290" y="323" text-anchor="middle" class="tiny">1 ↔ 10</text>
+<rect x="880" y="270" width="160" height="80" rx="3" class="corridor"/>
+<text x="960" y="303" text-anchor="middle" class="small">KORYTARZ</text><text x="960" y="323" text-anchor="middle" class="tiny">3 ↔ 4</text>
+<rect x="220" y="690" width="140" height="40" rx="3" class="corridor"/>
+<text x="290" y="715" text-anchor="middle" class="tiny">KORYTARZ 8 ↔ 9</text>
+<rect x="900" y="690" width="160" height="40" rx="3" class="corridor"/>
+<text x="980" y="715" text-anchor="middle" class="tiny">KORYTARZ 5 ↔ 6</text>
+<!-- wydzielona klatka schodowa w narożniku galerii -->
+<rect x="700" y="270" width="160" height="150" rx="2" class="stair"/>
+<text x="780" y="292" text-anchor="middle" class="small">KLATKA</text><text x="780" y="310" text-anchor="middle" class="small">SCHODOWA</text>
+<path d="M716 390 L716 335 L770 335 L770 390 M790 390 L790 335 L844 335 L844 390" fill="none" stroke="#715b47" stroke-width="3"/>
+<path d="M720 380 H766 M720 370 H766 M720 360 H766 M720 350 H766 M794 380 H840 M794 370 H840 M794 360 H840 M794 350 H840" stroke="#715b47" stroke-width="2"/>
+<text x="780" y="410" text-anchor="middle" class="tiny">drzwi z galerii</text>
+<!-- drzwi pokoi na galerie i do korytarzy -->
+<g class="door">
+<path d="M440 270 V310 M630 270 V310 M940 270 V310 M400 425 H440 M400 595 H440 M860 445 H820 M860 615 H820 M330 730 V690 M630 730 V690 M940 730 V690"/>
+<path d="M290 270 V350 M960 270 V350 M290 690 V730 M980 690 V730"/>
+<path d="M700 350 H720"/>
+</g>
+<!-- kierunek obwodowej trasy galerii: omija wydzieloną klatkę i łączy się z łącznikami -->
+<path d="M430 315 H680 V435 H830 V690 H430 V315" class="route" marker-end="url(#arrow)"/>
+<path d="M430 315 H390 V310 H360 M830 315 H880 M430 690 H360 M830 690 H900" class="route"/>
+<text x="550" y="292" text-anchor="middle" class="tiny">trasa galerii — obejście klatki schodowej</text>
+<!-- legenda -->
+<rect x="175" y="930" width="1050" height="135" rx="8" fill="#f1eadf" stroke="#c8b9a5" stroke-width="2"/>
+<text x="205" y="963" class="roomname">ZAŁOŻENIA WARIANTU ROBOCZEGO</text>
+<text x="205" y="990" class="small">• Korytarze łączą bezpośrednio pary pokoi: 1–10, 3–4, 8–9 oraz 5–6.</text>
+<text x="205" y="1015" class="small">• Klatka schodowa jest wydzielona; wejście prowadzi z galerii, a nie przez pokój.</text>
+<text x="205" y="1040" class="small">• Niebieska linia oznacza proponowany ciąg przejścia; drzwi, szerokości i geometria wymagają dalszego sprawdzenia.</text>
+<text x="700" y="1090" text-anchor="middle" class="tiny">WARIANT DO OCENY — NIE JEST PROJEKTEM BUDOWLANYM ANI DOKUMENTACJĄ TECHNICZNĄ</text>
+</svg>
