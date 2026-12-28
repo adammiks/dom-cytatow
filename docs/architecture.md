@@ -251,3 +251,18 @@ Aktualny rysunek: [rzut-typowego-pietra.svg](rysunki/rzut-typowego-pietra.svg).
 - trasa galerii: ciągła, niezależna od przejść przez pokoje.
 
 To jest zatwierdzony kierunek funkcjonalny rzutu, ale nie dokumentacja wykonawcza. Geometria konstrukcyjna, szerokości drzwi i korytarzy, kierunki otwierania skrzydeł, dostępność oraz drogi ewakuacyjne wymagają osobnego sprawdzenia technicznego przed traktowaniem planu jako projektu budowlanego.
+
+
+## 13. Rzut wzorcowy typowego piętra — dopracowanie drzwi i czytelności
+
+W kolejnej rewizji rzutu pokazano symbolicznie rzeczywiste otwory drzwiowe, skrzydła i łuki otwierania. Rozróżniono:
+- drzwi z pokoi na galerię;
+- drzwi łączące kolejne pokoje;
+- balustradę od strony otwartego Dziedzińca Myśli;
+- wejście z galerii do schodów dwubiegowych ze spocznikiem.
+
+Każdy pokój ma jedno wejście z galerii i dwa połączenia z sąsiednimi pokojami. Numeracja i sąsiedztwo tworzą jeden zamknięty ciąg: 1–2–3–4–5–6–7–8–9–10–1. Galeria jest osobną, nieprzerwaną trasą wokół dziedzińca.
+
+Schody pokazano w północno-wschodnim narożniku dziedzińca, przy dwóch bokach. Ich ostateczne rozwiązanie konstrukcyjne i wpływ na powierzchnię użytkową dziedzińca pozostają do weryfikacji na dalszym etapie.
+
+Rysunek nadal jest koncepcją funkcjonalną. Przed zatwierdzeniem architektury trzeba zweryfikować proporcje i wymiary pomieszczeń, grubości ścian, szerokości drzwi i galerii, kolizje skrzydeł drzwiowych, dostępność oraz drogi ewakuacyjne. Nie należy traktować symbolicznych łuków jako rozstrzygnięcia technicznego kierunku otwierania wszystkich drzwi.
