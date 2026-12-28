@@ -1,60 +1,41 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="920" viewBox="0 0 1200 920" role="img" aria-labelledby="t d">
-<title id="t">DOM CYTATÓW — RZUT TYPOWEGO PIĘTRA</title><desc id="d">Schemat koncepcyjny: 10 pokoi wokół otwartego dziedzińca, z galerią obwodową.</desc>
+<title id="t">DOM CYTATÓW — RZUT TYPOWEGO PIĘTRA</title><desc id="d">10 pokoi • 3 w skrzydle tylnym, po 2 w bocznych, 3 w frontowym • galeria i schody w stałym położeniu</desc>
 <style>
-text{font-family:Georgia,serif;fill:#28231e}.small{font-size:17px}.label{font-size:21px;font-weight:bold}.room{fill:#f4eadb;stroke:#594b3b;stroke-width:3}.gallery{fill:#e9dfd0;stroke:#8b7964;stroke-width:2}.yard{fill:#e3eadc;stroke:#52634e;stroke-width:4}.core{fill:#ddd2c2;stroke:#594b3b;stroke-width:3}.title{font-size:32px;font-weight:bold}.sub{font-size:19px;fill:#65594d}
+text{font-family:Georgia,serif;fill:#28231e}.title{font-size:30px;font-weight:bold}.sub{font-size:17px;fill:#65594d}.label{font-size:18px;font-weight:bold}.small{font-size:14px}.tiny{font-size:12px}.room{fill:#f4eadb;stroke:#594b3b;stroke-width:3}.gallery{fill:#e9dfd0;stroke:#8b7964;stroke-width:3}.yard{fill:#e3eadc;stroke:#52634e;stroke-width:4}.core{fill:#ddd2c2;stroke:#594b3b;stroke-width:3}.cafe{fill:#dce7d7;stroke:#38513d;stroke-width:4}.hall{fill:#eee4d5;stroke:#594b3b;stroke-width:4}.door{stroke:#a24d43;stroke-width:9;stroke-linecap:round}.path{fill:none;stroke:#a24d43;stroke-width:4;stroke-dasharray:10 8}
 </style>
 <rect width="1200" height="920" fill="#faf7f0"/>
-<text x="600" y="48" text-anchor="middle" class="title">DOM CYTATÓW — RZUT TYPOWEGO PIĘTRA</text>
-<text x="600" y="78" text-anchor="middle" class="sub">Schemat koncepcyjny: 10 pokoi wokół otwartego dziedzińca, z galerią obwodową.</text>
-<rect x="100" y="120" width="1000" height="700" fill="#fffdf8" stroke="#382f27" stroke-width="9"/>
-<!-- central courtyard and surrounding galleries -->
-<rect x="355" y="330" width="490" height="280" class="yard"/>
-<text x="600" y="455" text-anchor="middle" class="title">DZIEDZINIEC</text><text x="600" y="490" text-anchor="middle" class="label">MYŚLI</text><text x="570" y="525" text-anchor="middle" class="small">otwarty od góry</text>
-<!-- Klatka schodowa w narożniku północno-wschodnim dziedzińca -->
-<rect x="700" y="345" width="135" height="165" rx="3" class="core"/>
-<g stroke="#6c5745" stroke-width="3" fill="none">
-<path d="M715 480 L755 430 L715 430 L755 380 M770 380 L810 430 L770 430 L810 480"/>
-<path d="M755 380 H810 M715 480 H810"/>
-</g>
-<text x="768" y="500" text-anchor="middle" class="small">SCHODY</text>
-<text x="768" y="520" text-anchor="middle" class="tiny">2 biegi + spoczniki</text>
-<path d="M805 330 V345" stroke="#a24d43" stroke-width="8" stroke-linecap="round"/>
-<text x="860" y="350" class="tiny">wejście z galerii</text>
-<rect x="285" y="260" width="630" height="420" fill="none" stroke="#9b8b77" stroke-width="34"/>
-<text x="600" y="296" text-anchor="middle" class="small">GALERIA / KORYTARZ OBWODOWY</text>
-<!-- Front wing rooms -->
-<rect x="120" y="135" width="250" height="110" class="room"/><text x="245" y="180" text-anchor="middle" class="label">POKÓJ 1</text>
-<rect x="375" y="135" width="250" height="110" class="room"/><text x="500" y="180" text-anchor="middle" class="label">POKÓJ 2</text>
-<rect x="630" y="135" width="250" height="110" class="room"/><text x="755" y="180" text-anchor="middle" class="label">POKÓJ 3</text>
-<!-- side wings -->
-<rect x="120" y="275" width="135" height="210" class="room"/><text x="187" y="375" text-anchor="middle" class="label">POKÓJ 6</text>
-<rect x="120" y="495" width="135" height="210" class="room"/><text x="187" y="595" text-anchor="middle" class="label">POKÓJ 7</text>
-<rect x="945" y="275" width="135" height="210" class="room"/><text x="1012" y="375" text-anchor="middle" class="label">POKÓJ 4</text>
-<rect x="945" y="495" width="135" height="210" class="room"/><text x="1012" y="595" text-anchor="middle" class="label">POKÓJ 5</text>
-<!-- rear wing -->
-<rect x="120" y="710" width="250" height="95" class="room"/><text x="245" y="768" text-anchor="middle" class="label">POKÓJ 8</text>
-<rect x="375" y="710" width="250" height="95" class="room"/><text x="500" y="768" text-anchor="middle" class="label">POKÓJ 9</text>
-<rect x="630" y="710" width="250" height="95" class="room"/><text x="755" y="768" text-anchor="middle" class="label">POKÓJ 10</text>
-<!-- circulation cores, schematic -->
+<text x="600" y="42" text-anchor="middle" class="title">DOM CYTATÓW — RZUT TYPOWEGO PIĘTRA</text>
+<text x="600" y="70" text-anchor="middle" class="sub">10 pokoi • 3 w skrzydle tylnym, po 2 w bocznych, 3 w frontowym • galeria i schody w stałym położeniu</text>
+<rect x="70" y="100" width="1060" height="735" fill="#fffdf8" stroke="#382f27" stroke-width="9"/>
+<!-- courtyard and four continuous gallery wings -->
+<rect x="285" y="260" width="630" height="420" class="gallery"/>
+<rect x="375" y="350" width="450" height="240" class="yard"/>
+<text x="600" y="455" text-anchor="middle" class="title">DZIEDZINIEC</text><text x="600" y="490" text-anchor="middle" class="title">MYŚLI</text>
+<text x="600" y="520" text-anchor="middle" class="small">otwarty ku niebu • klomb • ławki</text>
+<!-- Stair tower: corner of court, against two sides; not in central garden -->
+<rect x="720" y="355" width="95" height="135" class="core"/>
+<path d="M732 475 l35 -42 h-35 l35 -60 M777 373 l26 60 h-26 l26 42" fill="none" stroke="#6c5745" stroke-width="4"/>
+<text x="768" y="510" text-anchor="middle" class="small">SCHODY</text>
+<text x="768" y="527" text-anchor="middle" class="tiny">2 biegi + spoczniki</text>
+<text x="600" y="285" text-anchor="middle" class="small">GALERIA OBWODOWA — POŁĄCZONA W CZTERY SKRZYDŁA</text>
+<!-- three rooms in rear wing -->
+<rect x="110" y="115" width="300" height="125" class="room"/><text x="260" y="165" text-anchor="middle" class="label">POKÓJ 1</text>
+<rect x="450" y="115" width="300" height="125" class="room"/><text x="600" y="165" text-anchor="middle" class="label">POKÓJ 2</text>
+<rect x="790" y="115" width="300" height="125" class="room"/><text x="940" y="165" text-anchor="middle" class="label">POKÓJ 3</text>
+<!-- two rooms in side wings -->
+<rect x="105" y="275" width="155" height="180" class="room"/><text x="182" y="365" text-anchor="middle" class="label">POKÓJ 4</text>
+<rect x="105" y="485" width="155" height="180" class="room"/><text x="182" y="575" text-anchor="middle" class="label">POKÓJ 5</text>
+<rect x="940" y="275" width="155" height="180" class="room"/><text x="1017" y="365" text-anchor="middle" class="label">POKÓJ 6</text>
+<rect x="940" y="485" width="155" height="180" class="room"/><text x="1017" y="575" text-anchor="middle" class="label">POKÓJ 7</text>
+<!-- front wing: three rooms -->
+<rect x="110" y="700" width="300" height="115" class="room"/><text x="260" y="765" text-anchor="middle" class="label">POKÓJ 8</text>
+<rect x="450" y="700" width="300" height="115" class="room"/><text x="600" y="765" text-anchor="middle" class="label">POKÓJ 9</text>
+<rect x="790" y="700" width="300" height="115" class="room"/><text x="940" y="765" text-anchor="middle" class="label">POKÓJ 10</text>
+<g class="door"><path d="M260 240 V260 M600 240 V260 M940 240 V260 M260 365 H285 M260 575 H285 M915 365 H940 M915 575 H940 M260 680 V700 M600 680 V700 M940 680 V700"/>
+<path d="M410 170 H450 M750 170 H790 M182 455 V485 M1017 455 V485 M410 755 H450 M750 755 H790"/></g>
 
-<rect x="120" y="135" width="0" height="0" fill="none"/>
-
-<path d="M600 820 L600 855" stroke="#382f27" stroke-width="5"/><path d="M585 842 L600 860 L615 842" fill="none" stroke="#382f27" stroke-width="5"/>
-<text x="600" y="892" text-anchor="middle" class="small">STRONA ULICY / WEJŚCIE GŁÓWNE — UKŁAD DO DOPRACOWANIA</text>
-<!-- Drzwi z galerii do każdego pokoju: czerwone znaczniki progów -->
-<g stroke="#a24d43" stroke-width="8" stroke-linecap="round">
- <path d="M245 245 V260 M500 245 V260 M755 245 V260"/>
- <path d="M255 375 H285 M255 595 H285 M915 375 H945 M915 595 H945"/>
- <path d="M245 680 V710 M500 680 V710 M755 680 V710"/>
- <!-- Przejścia pomiędzy pokojami w obrębie skrzydeł -->
- <path d="M370 165 V205 M625 165 V205"/>
- <path d="M370 735 V780 M625 735 V780"/>
- <path d="M155 485 H215 M945 485 H1005"/>
-</g>
-<!-- Obwodowa trasa zwiedzania po galerii -->
-<path d="M310 275 H890 V665 H310 Z" fill="none" stroke="#a24d43" stroke-width="4" stroke-dasharray="12 9" opacity=".8"/>
-<path d="M870 265 l20 10 -20 10 M900 645 l-10 20 -10 -20 M330 675 l-20 -10 20 -10" fill="none" stroke="#a24d43" stroke-width="4"/>
-<text x="600" y="648" text-anchor="middle" class="small" fill="#8e4038">PRZYKŁADOWA TRASA PO GALERII</text>
-<text x="600" y="112" text-anchor="middle" class="small" fill="#8e4038">Czerwone znaczniki: przejścia między pokojami i wejścia z galerii</text>
+<path d="M310 275 H890 V665 H310 Z" class="path"/>
+<text x="600" y="650" text-anchor="middle" class="tiny">przykładowy obieg galerii — bez przechodzenia przez pokoje</text>
+<text x="600" y="915" text-anchor="middle" class="tiny">Czerwone znaczniki: drzwi do galerii i przejścia między sąsiednimi pokojami. Schemat koncepcyjny, nie techniczny.</text>
 </svg>
