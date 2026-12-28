@@ -48,8 +48,8 @@ text{font-family:Georgia,serif;fill:#2d2924}
 <text x="590" y="292" text-anchor="middle" class="tiny">ciąg galerii — przejście obwodowe</text>
 <!-- Drzwi pokój–galeria: umieszczone wyłącznie w częściach ścian przylegających do galerii -->
 <g class="door-gap">
-<path d="M440 270 V270 M630 270 V270 M820 270 V270 M440 730 V730 M630 730 V730 M820 730 V730"/>
-<path d="M400 425 H400 M400 595 H400 M860 425 H860 M860 595 H860"/>
+<path d="M422 270 H458 M612 270 H648 M802 270 H838 M422 730 H458 M612 730 H648 M802 730 H838"/>
+<path d="M400 407 V443 M400 577 V613 M860 407 V443 M860 577 V613"/>
 </g>
 <g class="door-leaf">
 <path d="M440 270 V305 M630 270 V305 M820 270 V305 M440 730 V695 M630 730 V695 M820 730 V695"/>
