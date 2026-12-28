@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1280" viewBox="0 0 1600 1280" role="img" aria-labelledby="title desc">
+<title id="title">Dom Cytatów — wariant skoordynowanego rzutu poddasza</title>
+<desc id="desc">Wariant do oceny: dziesięć pokoi poddasza w układzie zgodnym z typowym piętrem, ciągła galeria, zwarty dziedziniec, wydzielona klatka schodowa i orientacyjne strefy skosów.</desc>
+<style>
+text{font-family:Georgia,serif;fill:#302a24}.h{font-size:30px;font-weight:bold}.sub{font-size:17px;fill:#665b50}.room{fill:#f4eadb;stroke:#594b3b;stroke-width:4}.gallery{fill:#e9dfd0;stroke:#897762;stroke-width:3}.court{fill:#e1eadb;stroke:#53664f;stroke-width:3}.rn{font-size:19px;font-weight:bold}.sm{font-size:14px}.xs{font-size:12px}.stair{fill:#ddd1bf;stroke:#594b3b;stroke-width:4}.door{stroke:#986f4f;stroke-width:4;fill:none}.route{fill:none;stroke:#477c9a;stroke-width:5;stroke-dasharray:12 7}.slope{fill:none;stroke:#9b6b42;stroke-width:3;stroke-dasharray:9 7}.corr{fill:#f8f0df;stroke:#9b7958;stroke-width:3}
+</style>
+<rect width="1600" height="1280" fill="#faf7f0"/>
+<text x="800" y="42" text-anchor="middle" class="h">DOM CYTATÓW — RZUT PODDASZA</text>
+<text x="800" y="72" text-anchor="middle" class="sub">WARIANT DO OCENY • 10 pokoi • galeria obwodowa • skosy i lukarny do dalszego opracowania</text>
+<rect x="150" y="120" width="1300" height="900" fill="#fffdf8" stroke="#382f27" stroke-width="9"/>
+
+<!-- Rear wing: rooms 1, 2, 3 -->
+<rect x="180" y="130" width="350" height="170" class="room"/>
+<rect x="530" y="130" width="350" height="170" class="room"/>
+<rect x="880" y="130" width="350" height="170" class="room"/>
+<text x="355" y="205" text-anchor="middle" class="rn">POKÓJ 1</text><text x="355" y="232" text-anchor="middle" class="sm">SNY I MARZENIA</text>
+<text x="705" y="205" text-anchor="middle" class="rn">POKÓJ 2</text><text x="705" y="232" text-anchor="middle" class="sm">FANTAZJA I WYOBRAŹNIA</text>
+<text x="1055" y="205" text-anchor="middle" class="rn">POKÓJ 3</text><text x="1055" y="232" text-anchor="middle" class="sm">BAŚNIE, BAJKI I PRZYPOWIEŚCI</text>
+
+<!-- Side wings: left rooms 10 and 9; right rooms 4 and 5 -->
+<rect x="180" y="420" width="250" height="190" class="room"/>
+<rect x="180" y="610" width="250" height="170" class="room"/>
+<text x="305" y="510" text-anchor="middle" class="rn">POKÓJ 10</text><text x="305" y="538" text-anchor="middle" class="sm">MIĘDZY SNEM A JAWĄ</text>
+<text x="305" y="690" text-anchor="middle" class="rn">POKÓJ 9</text><text x="305" y="718" text-anchor="middle" class="sm">NIESKOŃCZONOŚĆ I KOSMOS</text>
+<rect x="1170" y="420" width="250" height="190" class="room"/>
+<rect x="1170" y="610" width="250" height="170" class="room"/>
+<text x="1295" y="510" text-anchor="middle" class="rn">POKÓJ 4</text><text x="1295" y="538" text-anchor="middle" class="sm">ZACZAROWANE ŚWIATY</text>
+<text x="1295" y="690" text-anchor="middle" class="rn">POKÓJ 5</text><text x="1295" y="718" text-anchor="middle" class="sm">TAJEMNICA I ZAGADKA</text>
+
+<!-- Front wing: rooms 8, 7, 6 -->
+<rect x="180" y="850" width="350" height="140" class="room"/>
+<rect x="530" y="850" width="350" height="140" class="room"/>
+<rect x="880" y="850" width="350" height="140" class="room"/>
+<text x="355" y="915" text-anchor="middle" class="rn">POKÓJ 8</text><text x="355" y="943" text-anchor="middle" class="sm">SYMBOL I METAFORA</text>
+<text x="705" y="915" text-anchor="middle" class="rn">POKÓJ 7</text><text x="705" y="943" text-anchor="middle" class="sm">SZTUKA I TWÓRCZOŚĆ</text>
+<text x="1055" y="915" text-anchor="middle" class="rn">POKÓJ 6</text><text x="1055" y="943" text-anchor="middle" class="sm">PIĘKNO I ZACHWYT</text>
+
+<!-- Continuous gallery ring and compact courtyard -->
+<rect x="430" y="300" width="740" height="550" class="gallery"/>
+<rect x="530" y="400" width="540" height="350" class="court"/>
+<text x="800" y="545" text-anchor="middle" class="h">DZIEDZINIEC MYŚLI</text>
+<text x="800" y="575" text-anchor="middle" class="sm">otwarty ku niebu • widok na niebo</text>
+<text x="800" y="605" text-anchor="middle" class="xs">na poddaszu — bez zmiany centralnej przestrzeni dziedzińca</text>
+<path d="M530 400H1070V750H530Z" fill="none" stroke="#61775b" stroke-width="4" stroke-dasharray="4 8"/>
+<text x="800" y="385" text-anchor="middle" class="xs">galeria obwodowa — otwarta na dziedziniec, z balustradą</text>
+
+<!-- Stair enclosure, outside the gallery circulation band, with access connector -->
+<rect x="1235" y="130" width="190" height="160" class="stair"/>
+<text x="1330" y="160" text-anchor="middle" class="sm">WYDZIELONA</text>
+<text x="1330" y="181" text-anchor="middle" class="sm">KLATKA SCHODOWA</text>
+<rect x="1250" y="198" width="70" height="65" fill="#eee5d8" stroke="#715b47" stroke-width="2"/>
+<rect x="1345" y="198" width="65" height="65" fill="#eee5d8" stroke="#715b47" stroke-width="2"/>
+<path d="M1258 252H1310V208 M1352 208H1402V252" fill="none" stroke="#715b47" stroke-width="3"/>
+<text x="1330" y="280" text-anchor="middle" class="xs">2 biegi + spocznik</text>
+<rect x="1170" y="300" width="65" height="55" class="corr"/>
+<text x="1202" y="323" text-anchor="middle" class="xs">dojście</text>
+<text x="1202" y="340" text-anchor="middle" class="xs">do schodów</text>
+<path d="M1170 327H1235V290" class="door"/>
+
+<!-- Direct room doors to gallery -->
+<g class="door">
+<path d="M355 300V342 M705 300V342 M1055 300V342"/>
+<path d="M430 515H472 M430 695H472 M1170 515H1128 M1170 695H1128"/>
+<path d="M355 850V808 M705 850V808 M1055 850V808"/>
+</g>
+
+<!-- Conceptual perimeter route strictly in gallery -->
+<path d="M470 350H1130V800H470Z" class="route"/>
+<text x="800" y="330" text-anchor="middle" class="xs">ciągła trasa obwodowa — wyłącznie po galerii</text>
+
+<!-- Roof slope zones shown as schematic dashed bands inside rooms -->
+<g class="slope">
+<path d="M195 150L515 150 M545 150L865 150 M895 150L1215 150"/>
+<path d="M195 970L515 970 M545 970L865 970 M895 970L1215 970"/>
+<path d="M200 435V595 M200 625V765 M1400 435V595 M1400 625V765"/>
+</g>
+<text x="700" y="112" text-anchor="middle" class="xs">strefy skosów dachu — przebieg orientacyjny, do weryfikacji na przekroju</text>
+<text x="700" y="1008" text-anchor="middle" class="xs">strefy przyokapowe / pod skosami — dokładny zasięg wymaga przekroju i projektu dachu</text>
+
+<!-- Dormer markers on outer roof edges -->
+<g fill="#e8d8c4" stroke="#8c6b4d" stroke-width="3">
+<path d="M330 130V105L355 88L380 105V130Z"/>
+<path d="M680 130V105L705 88L730 105V130Z"/>
+<path d="M1030 130V105L1055 88L1080 105V130Z"/>
+<path d="M330 990V1015L355 1032L380 1015V990Z"/>
+<path d="M680 990V1015L705 1032L730 1015V990Z"/>
+<path d="M1030 990V1015L1055 1032L1080 1015V990Z"/>
+</g>
+<text x="800" y="1060" text-anchor="middle" class="xs">lukarny zaznaczone symbolicznie — liczba, położenie i forma do decyzji na elewacji i przekroju</text>
+
+<!-- Notes -->
+<rect x="170" y="1080" width="1260" height="145" rx="8" fill="#f1eadf" stroke="#c8b9a5" stroke-width="2"/>
+<text x="200" y="1112" class="rn">ZAŁOŻENIA WARIANTU</text>
+<text x="200" y="1140" class="sm">• Dziesięć pokoi w tym samym układzie skrzydeł co zatwierdzone typowe piętro: 3 z tyłu, 2 z lewej, 2 z prawej, 3 od frontu.</text>
+<text x="200" y="1165" class="sm">• Galeria obwodowa, zwarty Dziedziniec Myśli i wydzielona klatka schodowa z dojściem z galerii.</text>
+<text x="200" y="1190" class="sm">• Skosy i lukarny są oznaczone orientacyjnie; nie rozstrzygają wysokości użytkowej ani konstrukcji dachu.</text>
+<text x="800" y="1250" text-anchor="middle" class="xs">WARIANT DO OCENY — NIE JEST PROJEKTEM BUDOWLANYM ANI POTWIERDZENIEM ZGODNOŚCI Z PRZEPISAMI</text>
+</svg>
