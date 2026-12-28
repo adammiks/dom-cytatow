@@ -102,3 +102,28 @@ Zaakceptowane założenia ekspozycji:
 Wstępny kierunek kolorystyczny salonu łączy subtelną romantyczność z nastrojową głębią: kość słoniowa i ciepły krem, przygaszony pudrowy róż, burgund, ciemny orzech oraz akcenty starego złota i mosiądzu. Jest to kierunek aranżacyjny do dalszego rozwinięcia, a nie zatwierdzony jeszcze kompletny projekt wnętrza.
 
 **Status:** wybór obrazu głównego i podstawowe zasady jego ekspozycji zostały zatwierdzone. Pozostałe elementy aranżacji salonu „Miłość” będą ustalane osobno.
+
+
+## 9. Salon „Miłość” — biblioteczka i kierunek kolekcji
+
+Dla salonu „Miłość” wybrano biblioteczkę zajmującą **całą ścianę**, zaprojektowaną jako dominujący element wnętrza, obok obrazu „Pocałunek” Francesca Hayeza.
+
+Zaakceptowane założenia aranżacyjne:
+- zabudowa od podłogi niemal do sufitu, na całej wyznaczonej ścianie;
+- ciemny orzech, z podziałami i detalami nawiązującymi do klasycznego art déco;
+- subtelne akcenty mosiężne;
+- dyskretne, ciepłe oświetlenie półek;
+- elegancka drewniana drabinka na prowadnicach, w stylistyce ciemnego orzecha i mosiądzu, zgodnie z ogólnymi ustaleniami dotyczącymi drabinek bibliotecznych.
+
+### Wstępny kierunek kolekcji literackiej
+
+Kolekcja ma obejmować literaturę polską i światową, w tym światową literaturę w polskich tłumaczeniach. Wskazani autorzy i obszary zbiorów:
+
+- **Polska klasyka:** Adam Mickiewicz, Juliusz Słowacki, Bolesław Prus, Maria Dąbrowska.
+- **Powieści światowe:** Jane Austen, Lew Tołstoj, Emily Brontë, Charlotte Brontë, Victor Hugo.
+- **Dramat:** William Shakespeare.
+- **Poezja miłosna polska i zagraniczna:** Wisława Szymborska, Maria Pawlikowska-Jasnorzewska oraz inni poeci i poetki, których utwory tematycznie pasują do kolekcji.
+
+Powyższe nazwiska wyznaczają zatwierdzony kierunek doboru zbiorów. Konkretne tytuły, wydania, przekłady i układ tematyczny półek zostaną opracowane w osobnym etapie. Kolekcja ma być rzeczywistym, merytorycznie dobranym księgozbiorem, a nie dekoracją z przypadkowych książek.
+
+**Status:** zatwierdzono koncepcję biblioteczki zajmującej całą ścianę oraz wskazany zestaw autorów i obszarów literackich. Szczegółowy katalog książek pozostaje do przygotowania.
