@@ -149,3 +149,15 @@ Książka zostaje przypisana do osobnego działu tematycznego **„Miłość poz
 
 **„Ptasiek”** jest wskazany jako konkretny tytuł otwierający ten dział. Kolejne książki można będzie dobierać później, kierując się tymi motywami.
 
+
+
+### Uzupełnienie kolekcji — klasyczne powieści o miłości
+
+Do księgozbioru salonu „Miłość” dodano dwa konkretne tytuły:
+
+- **„Lalka” — Bolesław Prus** — miłość, tęsknota, idealizacja ukochanej osoby, niespełnienie oraz napięcia między uczuciem a społecznymi konwenansami.
+- **„Anna Karenina” — Lew Tołstoj** — namiętność, miłość, małżeństwo, wierność, wybory osobiste i społeczne konsekwencje uczuć.
+
+Obie powieści należą do klasycznego trzonu kolekcji i pokazują miłość jako doświadczenie złożone, nie zawsze szczęśliwe i niepozbawione konfliktów.
+
+**Status:** wskazane tytuły zostały dodane do kolekcji salonu „Miłość”; szczegółowy katalog wydań i przekładów pozostaje do opracowania.
