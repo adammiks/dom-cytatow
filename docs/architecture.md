@@ -416,3 +416,14 @@ Rysunek jest przekrojem koordynacyjnym do oceny koncepcji, a nie projektem budow
 **Elewacja frontowa pozostaje do skoordynowania z tym przekrojem.** Jej obecny rysunek nie przedstawia jeszcze prawidłowej mansardy i lukarn; zostanie poprawiony po ocenie i zatwierdzeniu przekroju koordynacyjnego, tak aby nie kalibrować dwóch rysunków niezależnie.
 
 Aktualizacja pozostaje na gałęzi roboczej `draft/korytarze-i-klatka-schodowa`. Nie oznacza zatwierdzenia przekroju przez użytkownika, scalenia z `main` ani rozpoczęcia programowania aplikacji.
+
+
+## 23. Zatwierdzenie koncepcji przekroju koordynacyjnego
+
+Użytkownik zatwierdził koncepcję przekroju koordynacyjnego przedstawioną w pliku [przekroj-pionowy.svg](rysunki/przekroj-pionowy.svg).
+
+Zatwierdzenie obejmuje przyjęty układ pięciu poziomów, rozdzielenie dwóch połaci mansardowych nad skrzydłami od całkowicie otwartego Dziedzińca Myśli, koncepcyjne pokazanie klatki schodowej z naprzemiennymi biegami i spocznikami oraz rozróżnienie stref poddasza: niskich pod skosami, użytkowych i komunikacyjnych.
+
+Przekrój stanowi od tej chwili główny koncepcyjny punkt odniesienia do koordynacji elewacji frontowej i rzutów. Kolejne rysunki należy dopasowywać do wspólnego układu, a nie opracowywać niezależnie.
+
+Zatwierdzenie dotyczy koncepcji architektonicznej, nie projektu budowlanego ani wykonawczego. Wymiary, proporcje, konstrukcja, geometria schodów, wysokości użytkowe, dostępność i bezpieczeństwo wymagają dalszej weryfikacji przez uprawnionego projektanta. Decyzja pozostaje na gałęzi roboczej `draft/korytarze-i-klatka-schodowa`; nie oznacza scalenia z `main`.
