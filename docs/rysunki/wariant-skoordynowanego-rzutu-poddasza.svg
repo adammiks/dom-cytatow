@@ -99,7 +99,7 @@ text{font-family:Georgia,serif;fill:#302a24}.h{font-size:30px;font-weight:bold}.
   <rect x="188" y="635" width="48" height="115" rx="5"/>
   <rect x="1364" y="445" width="48" height="125" rx="5"/>
   <rect x="1364" y="635" width="48" height="115" rx="5"/>
-  <rect x="205" y="940" width="270" height="42" rx="5"/>
+  <rect x="205" y="860" width="270" height="42" rx="5"/>
   <rect x="555" y="940" width="270" height="42" rx="5"/>
   <rect x="905" y="940" width="270" height="42" rx="5"/>
 </g>
@@ -111,7 +111,7 @@ text{font-family:Georgia,serif;fill:#302a24}.h{font-size:30px;font-weight:bold}.
   <text x="212" y="692" transform="rotate(-90 212 692)">WYPOCZYNEK</text>
   <text x="1388" y="510" transform="rotate(90 1388 510)">WYPOCZYNEK</text>
   <text x="1388" y="692" transform="rotate(90 1388 692)">WYPOCZYNEK</text>
-  <text x="340" y="966">KĄCIK WYPOCZYNKOWY</text>
+  <text x="340" y="886">KĄCIK WYPOCZYNKOWY</text>
   <text x="690" y="966">KĄCIK WYPOCZYNKOWY</text>
   <text x="1040" y="966">KĄCIK WYPOCZYNKOWY</text>
 </g>
@@ -137,12 +137,12 @@ text{font-family:Georgia,serif;fill:#302a24}.h{font-size:30px;font-weight:bold}.
 <text x="800" y="1060" text-anchor="middle" class="xs">lukarny zaznaczone symbolicznie — liczba, położenie i forma do decyzji na elewacji i przekroju</text>
 
 <!-- Notes -->
-<rect x="170" y="1080" width="1260" height="145" rx="8" fill="#f1eadf" stroke="#c8b9a5" stroke-width="2"/>
-<text x="200" y="1112" class="rn">ZAŁOŻENIA WARIANTU</text>
-<text x="200" y="1140" class="sm">• Dziesięć pokoi w tym samym układzie skrzydeł co zatwierdzone typowe piętro: 3 z tyłu, 2 z lewej, 2 z prawej, 3 od frontu.
-• W każdym pokoju przy zewnętrznej krawędzi poddasza wydzielono orientacyjny kącik wypoczynkowy pod skosem; wyposażenie powinno być niskie, a główna strefa poruszania się pozostać w części o odpowiedniej wysokości.</text>
-<text x="200" y="1165" class="sm">• Galeria obwodowa, zwarty Dziedziniec Myśli i wydzielona klatka schodowa z dojściem z galerii. Cztery łączniki: 1–10, 3–4, 8–9 i 5–6; 3–4 oraz 5–6 w układzie L.</text>
-<text x="200" y="1190" class="sm">• Pod skosami przewidziano kameralne kąciki wypoczynkowe we wszystkich pokojach; strefy te przeznaczone są na niskie, wygodne meble i spokojny odpoczynek, nie na główne ciągi komunikacyjne.
-• Skosy i lukarny są oznaczone orientacyjnie; rzeczywista wysokość użytkowa, ergonomia i konstrukcja dachu wymagają sprawdzenia na przekroju.</text>
-<text x="800" y="1250" text-anchor="middle" class="xs">WARIANT DO OCENY — NIE JEST PROJEKTEM BUDOWLANYM ANI POTWIERDZENIEM ZGODNOŚCI Z PRZEPISAMI</text>
+<rect x="170" y="1070" width="1260" height="165" rx="8" fill="#f1eadf" stroke="#c8b9a5" stroke-width="2"/>
+<text x="200" y="1100" class="rn">ZAŁOŻENIA WARIANTU</text>
+<text x="200" y="1125" class="sm">• Dziesięć pokoi w układzie 3–2–2–3, zgodnym z zatwierdzonym układem typowego piętra.</text>
+<text x="200" y="1147" class="sm">• Każdy pokój ma kameralny kącik wypoczynkowy pod skosem, na niskie meble i spokojny odpoczynek.</text>
+<text x="200" y="1169" class="sm">• Główna strefa poruszania się i podstawowe wyposażenie pozostają w części o odpowiedniej wysokości.</text>
+<text x="200" y="1191" class="sm">• Galeria, dziedziniec, klatka schodowa i cztery łączniki zachowują przyjętą koncepcję komunikacji.</text>
+<text x="200" y="1213" class="sm">• Skosy i lukarny są orientacyjne; wysokość użytkowa, ergonomia i konstrukcja dachu wymagają sprawdzenia na przekroju.</text>
+<text x="800" y="1255" text-anchor="middle" class="xs">WARIANT DO OCENY — NIE JEST PROJEKTEM BUDOWLANYM ANI POTWIERDZENIEM ZGODNOŚCI Z PRZEPISAMI</text>
 </svg>
