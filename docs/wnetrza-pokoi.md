@@ -220,3 +220,14 @@ Wstępny podział kolekcji:
 Mitologia będzie sąsiadować z literaturą erotyczną i zmysłową, ale zachowa własną, czytelnie oznaczoną część biblioteczki. Konkretne zbiory mitów, autorzy, przekłady i tytuły zostaną wybrane podczas opracowywania katalogu.
 
 **Status:** włączenie mitologii do koncepcji Gabinetu Erosa zostało zaakceptowane. Szczegółowy dobór tradycji i książek pozostaje do opracowania.
+
+
+### Uzupełnienie Gabinetu Erosa — poezja Safony
+
+Do księgozbioru Gabinetu Erosa włączono **poezję Safony** — zachowane fragmenty jej twórczości oraz współczesne wydania i przekłady.
+
+Poezja Safony wnosi do kolekcji liryczny, osobisty wymiar miłości: pragnienie, tęsknotę, zachwyt nad pięknem, bliskość i intensywność uczuć. Będzie stanowić osobny punkt kolekcji, na styku poezji miłosnej, antyku i kultury zmysłowości.
+
+Przy wyborze wydań należy uwzględnić różne przekłady i opracowania, pamiętając, że twórczość Safony zachowała się w dużej mierze we fragmentach.
+
+**Status:** poezja Safony została wskazana do włączenia do kolekcji Gabinetu Erosa; konkretne wydania i przekłady zostaną wybrane przy opracowywaniu katalogu.
