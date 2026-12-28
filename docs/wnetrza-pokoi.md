@@ -1,0 +1,88 @@
+# Wnętrza pokoi tematycznych
+
+Dokument zapisuje zatwierdzone ustalenia dotyczące aranżacji pokoi tematycznych Domu Cytatów. Jest to koncepcja wnętrz i funkcji; nie stanowi projektu wykonawczego ani dokumentacji technicznej.
+
+## 1. Ogólna koncepcja
+
+Pokoje będą łączyć dwie formy:
+- eleganckie gabinety i salony literackie;
+- indywidualne, tematyczne wnętrza, których nastrój wynika z tematu danego pokoju.
+
+Wszystkie pokoje powinny zachować wspólną tożsamość architektoniczną Domu Cytatów, ale nie mogą wyglądać identycznie. Każdy ma mieć własną atmosferę, paletę barw, dekoracje i charakterystyczne wyposażenie.
+
+## 2. Przestronność i strefy funkcjonalne
+
+Pokoje powinny być raczej przestronne, z kilkoma strefami do czytania, odpoczynku i odkrywania literatury. Nie mają przypominać ciasnych, prywatnych gabinetów.
+
+Wstępnie przewiduje się następujące strefy:
+1. **Strefa główna** — kanapa, fotele i stolik, sprzyjające rozmowie oraz wspólnemu pobytowi.
+2. **Strefa czytelnicza** — wygodne fotele, lampy i dostęp do książek.
+3. **Strefa cytatów** — elegancka ekspozycja cytatów związanych z tematyką pokoju.
+4. **Strefa refleksji** — spokojniejsze miejsce do zatrzymania się i zapisania własnej myśli.
+5. **Strefa odkrywania** — elementy cyfrowe pozwalające poznawać cytaty, autorów, dzieła i kolekcje.
+
+Układ, liczba i proporcje stref mogą różnić się zależnie od tematu i rzeczywistych proporcji pokoju. Nie jest wymagane, aby każdy pokój miał identyczny zestaw lub rozmieszczenie mebli.
+
+## 3. Wspólny język stylistyczny
+
+Wnętrza mają nawiązywać do eleganckiego, klasycznego art déco przyjętego dla przestrzeni wspólnych kamienicy, z zachowaniem historycznego, mieszczańskiego charakteru budynku.
+
+Wspólne elementy aranżacyjne:
+- ciemne drewno, szczególnie orzech;
+- eleganckie detale i geometryczne akcenty art déco;
+- wygodne fotele, kanapy i stoliki;
+- stylowe lampy, kinkiety oraz ciepłe oświetlenie pośrednie;
+- biblioteczki i regały z książkami;
+- obrazy, grafiki lub fotografie dobrane do tematyki pokoju.
+
+Wspólny styl nie powinien odbierać pokojom indywidualności. Kolorystyka, dekoracje i szczegóły wyposażenia mają wynikać z tematu danego wnętrza.
+
+## 4. Wysokie biblioteczki i prawdziwe kolekcje literackie
+
+W pokojach mają znajdować się duże, efektowne biblioteczki z książkami, sięgające niemal sufitu. Biblioteczki są ważnym elementem charakteru Domu Cytatów, a nie jedynie dekoracją.
+
+Mają zawierać rzeczywiste, rozpoznawalne tytuły i nazwiska autorów, dobrane do tematyki konkretnego pokoju. Kolekcje powinny obejmować literaturę polską i światową, w tym światową literaturę dostępną w polskich tłumaczeniach.
+
+Dobór książek powinien być merytoryczny i tematyczny. Przykładowe nazwiska i tytuły omawiane podczas planowania mogą służyć jako inspiracje, ale ostateczne spisy biblioteczek zostaną opracowane osobno.
+
+Docelowo biblioteczki mogą łączyć funkcję aranżacyjną z literacką i cyfrową: wybór tytułu może prowadzić do informacji o autorze i dziele oraz do powiązanych cytatów. Szczegółowy zakres tej interakcji pozostaje do zaprojektowania.
+
+## 5. Drabinki biblioteczne
+
+Zaakceptowano eleganckie drewniane drabinki biblioteczne poruszające się po prowadnicach przy wysokich biblioteczkach.
+
+Ustalony kierunek stylistyczny:
+- drewno w kolorze ciemnego orzecha;
+- subtelne prowadnice i mocowania w kolorze mosiądzu;
+- klasyczna, lekko pochylona forma;
+- dopasowanie do wysokości i podziałów biblioteczek.
+
+Drabinki mają być stosowane tam, gdzie uzasadnia to aranżacja i przestrzeń. Ich rozmieszczenie nie może blokować przejść ani ograniczać dostępności. W cyfrowym odwzorowaniu można przewidzieć symboliczne przesuwanie drabinki i wybieranie książek z półek.
+
+Rzeczywiste drabinki, prowadnice i mocowania wymagają osobnego opracowania pod względem stabilności, bezpieczeństwa i ergonomii.
+
+## 6. Indywidualny charakter pokoi
+
+Każdy pokój otrzyma własny wystrój związany z jego tematyką. Wspólna architektura i materiały będą stanowiły ramę, natomiast kolorystyka, dekoracje, książki i nastrój będą różnicować poszczególne wnętrza.
+
+Przykładowo pokój poświęcony miłości może mieć inną atmosferę niż pokój poświęcony wojnie i pokojowi, samotności czy snom i marzeniom. Konkretne projekty aranżacji będą przygotowywane osobno, pokój po pokoju.
+
+## 7. Status ustaleń i kwestie otwarte
+
+**Zaakceptowane koncepcyjnie:**
+- połączenie eleganckich gabinetów literackich i indywidualnych salonów tematycznych;
+- przestronne pokoje z kilkoma strefami czytania i odpoczynku;
+- duże biblioteczki z książkami, sięgające niemal sufitu;
+- biblioteczki jako prawdziwe kolekcje literackie z rozpoznawalnymi tytułami i autorami;
+- eleganckie drewniane drabinki biblioteczne na prowadnicach, w stylistyce ciemnego drewna i mosiądzu;
+- wspólny język art déco przy zachowaniu indywidualności każdego pokoju.
+
+**Do dalszego opracowania:**
+- szczegółowe aranżacje poszczególnych pokoi;
+- ostateczne listy książek i zasady kuratorowania kolekcji;
+- dokładny układ oraz wyposażenie stref w każdym pokoju;
+- sposób realizacji interakcji z książkami i biblioteczkami;
+- rozmieszczenie drabinek w konkretnych wnętrzach;
+- kwestia kominków — nie została jeszcze rozstrzygnięta.
+
+Wszystkie powyższe ustalenia mają charakter koncepcyjny. Rzeczywiste wymiary, drogi przejścia, dostępność, bezpieczeństwo mebli i drabinek, instalacje oraz wymagania przeciwpożarowe będą wymagały weryfikacji na dalszym etapie.
