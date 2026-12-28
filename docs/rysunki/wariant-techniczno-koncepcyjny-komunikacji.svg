@@ -69,16 +69,16 @@ text{font-family:Georgia,serif;fill:#302a24}.h{font-size:30px;font-weight:bold}.
 <rect x="1170" y="790" width="30" height="45" fill="#e9dfd0" stroke="#897762" stroke-width="2"/>
 
 <!-- Wydzielona klatka schodowa w prawym górnym narożniku galerii -->
-<rect x="970" y="405" width="200" height="185" class="stair"/>
-<text x="1070" y="431" text-anchor="middle" class="sm">WYDZIELONA</text>
-<text x="1070" y="451" text-anchor="middle" class="sm">KLATKA SCHODOWA</text>
+<rect x="1235" y="130" width="190" height="160" class="stair"/>
+<text x="1330" y="158" text-anchor="middle" class="sm">WYDZIELONA</text>
+<text x="1330" y="178" text-anchor="middle" class="sm">KLATKA SCHODOWA</text>
 <!-- dwa biegi i spocznik -->
-<rect x="990" y="470" width="72" height="85" fill="#eee5d8" stroke="#715b47" stroke-width="2"/>
-<rect x="1078" y="470" width="72" height="85" fill="#eee5d8" stroke="#715b47" stroke-width="2"/>
-<rect x="1062" y="470" width="16" height="85" fill="#c8b9a5" stroke="#715b47" stroke-width="1"/>
+<rect x="1250" y="195" width="70" height="70" fill="#eee5d8" stroke="#715b47" stroke-width="2"/>
+<rect x="1345" y="195" width="70" height="70" fill="#eee5d8" stroke="#715b47" stroke-width="2"/>
+<rect x="1320" y="195" width="25" height="70" fill="#c8b9a5" stroke="#715b47" stroke-width="1"/>
 <path d="M996 440H1056 M996 430H1056 M996 420H1056 M996 410H1056 M996 400H1056 M996 390H1056 M996 380H1056
 M1084 440H1144 M1084 430H1144 M1084 420H1144 M1084 410H1144 M1084 400H1144 M1084 390H1144 M1084 380H1144" stroke="#715b47" stroke-width="2"/>
-<text x="1070" y="575" text-anchor="middle" class="xs">spocznik pośredni — schemat</text>
+<text x="1330" y="280" text-anchor="middle" class="xs">spocznik — schemat</text>
 
 <!-- Schematyczne drzwi: otwór, skrzydło i łuk; kierunki do potwierdzenia po sprawdzeniu ewakuacji -->
 <g class="door">
@@ -103,7 +103,7 @@ M1084 440H1144 M1084 430H1144 M1084 420H1144 M1084 410H1144 M1084 400H1144 M1084
 <path d="M1275 780v-35 M1275 780h35 M1275 780a35 35 0 0 0 35 -35"/>
 <path d="M1275 850v-35 M1275 850h35 M1275 850a35 35 0 0 0 35 -35"/>
 <!-- drzwi wejściowe do klatki -->
-<path d="M970 520h-42 M970 520v42 M970 520a42 42 0 0 0 -42 42"/>
+<path d="M1320 290v35 M1320 290h35 M1320 290a35 35 0 0 1 35 35"/>
 </g>
 
 <!-- Proponowana trasa obwodowa, z ominięciem klatki -->
@@ -123,9 +123,9 @@ M1084 440H1144 M1084 430H1144 M1084 420H1144 M1084 410H1144 M1084 400H1144 M1084
 <!-- Legenda i uwagi -->
 <rect x="170" y="1060" width="1260" height="175" rx="8" fill="#f1eadf" stroke="#c8b9a5" stroke-width="2"/>
 <text x="200" y="1093" class="rn">ZAŁOŻENIA I ZASTRZEŻENIA</text>
-<text x="200" y="1122" class="note">• Wymiary robocze: galerie i łączniki 1,50 m; drzwi do pokoi 0,90 m w świetle; bieg schodów 1,20 m; spocznik 1,50 m.</text>
+<text x="200" y="1122" class="note">• Wymiary robocze: galerie i łączniki 1,50 m; drzwi do pokoi 0,90 m w świetle; bieg schodów 1,20 m; spocznik 1,50 m. Klatka pokazana schematycznie poza pasem galerii.</text>
 <text x="200" y="1148" class="note">• Cztery łączniki: 1–10, 3–4, 8–9, 5–6. Każdy pokój ma niezależne wejście z galerii lub korytarza.</text>
 <text x="200" y="1174" class="note">• Schemat drzwi i schodów służy do dalszej koordynacji. Kierunki otwierania, liczba stopni, wysokości i wymiary klatki wymagają obliczenia.</text>
-<text x="200" y="1200" class="note">• Trasa obwodowa omija dziedziniec i klatkę; połączenia wymagają kontroli w rzucie szczegółowym.</text>
+<text x="200" y="1200" class="note">• Trasa obwodowa biegnie po pasie galerii; wejście do klatki prowadzi przez łącznik łamany. Wymiary i drzwi wymagają kontroli szczegółowej.</text>
 <text x="800" y="1260" text-anchor="middle" class="xs">WARIANT ROBOCZY — NIE JEST PROJEKTEM BUDOWLANYM ANI POTWIERDZENIEM ZGODNOŚCI Z PRZEPISAMI</text>
 </svg>
