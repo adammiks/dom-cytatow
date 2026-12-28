@@ -100,8 +100,8 @@ text{font-family:Georgia,serif;fill:#302a24}.h{font-size:30px;font-weight:bold}.
   <rect x="1364" y="445" width="48" height="125" rx="5"/>
   <rect x="1364" y="635" width="48" height="115" rx="5"/>
   <rect x="205" y="860" width="270" height="42" rx="5"/>
-  <rect x="555" y="940" width="270" height="42" rx="5"/>
-  <rect x="905" y="940" width="270" height="42" rx="5"/>
+  <rect x="555" y="860" width="270" height="42" rx="5"/>
+  <rect x="905" y="860" width="270" height="42" rx="5"/>
 </g>
 <g fill="#40533e" font-size="12" font-weight="bold" text-anchor="middle">
   <text x="340" y="171">KĄCIK WYPOCZYNKOWY</text>
@@ -112,8 +112,8 @@ text{font-family:Georgia,serif;fill:#302a24}.h{font-size:30px;font-weight:bold}.
   <text x="1388" y="510" transform="rotate(90 1388 510)">WYPOCZYNEK</text>
   <text x="1388" y="692" transform="rotate(90 1388 692)">WYPOCZYNEK</text>
   <text x="340" y="886">KĄCIK WYPOCZYNKOWY</text>
-  <text x="690" y="966">KĄCIK WYPOCZYNKOWY</text>
-  <text x="1040" y="966">KĄCIK WYPOCZYNKOWY</text>
+  <text x="690" y="886">KĄCIK WYPOCZYNKOWY</text>
+  <text x="1040" y="886">KĄCIK WYPOCZYNKOWY</text>
 </g>
 
 <!-- Roof slope zones shown as schematic dashed bands inside rooms -->
