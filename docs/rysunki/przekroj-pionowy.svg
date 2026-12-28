@@ -85,14 +85,17 @@ text{font-family:Georgia,serif;fill:#28231e}
 <rect x="890" y="360" width="55" height="80"/><rect x="1040" y="360" width="55" height="80"/>
 </g>
 
-<!-- Klatka schodowa w narożnej strefie Dziedzińca Myśli; schematyczne biegi przy bocznej ścianie -->
+<!-- Klatka schodowa w prawym górnym narożniku dziedzińca: dwa biegi ze spocznikami -->
 <g class="stair">
-<path d="M735 925 L785 875 L735 825 L785 775 L735 725 L785 675 L735 625 L785 575 L735 525 L785 475 L735 425 L785 375 L735 325 L785 275"/>
+<path d="M744 935 L802 865 L744 865 L802 790
+         M744 790 L802 712 L744 712 L802 635
+         M744 635 L802 557 L744 557 L802 480
+         M744 480 L802 402 L744 402 L802 325"/>
 </g>
-<g stroke="#6c5745" stroke-width="3" fill="none">
-<path d="M775 785 H820 M775 630 H820 M775 475 H820 M775 320 H820"/>
+<g stroke="#6c5745" stroke-width="4" fill="none">
+<path d="M802 790 H820 M802 635 H820 M802 480 H820 M802 325 H820"/>
 </g>
-<text x="765" y="600" class="tiny" text-anchor="middle" transform="rotate(-90 765 600)">KLATKA SCHODOWA</text>
+<text x="755" y="590" class="tiny" text-anchor="middle" transform="rotate(-90 755 590)">BIEGI I SPOCZNIKI</text>
 
 <!-- Dach mansardowy / miejski -->
 <path d="M135 250 L135 220 L315 95 L495 220 L495 250" class="roof"/>
@@ -121,5 +124,5 @@ text{font-family:Georgia,serif;fill:#28231e}
 <text x="1310" y="870" class="tiny" transform="rotate(-90 1310 870)">wysokość parteru — orientacyjna</text>
 
 <text x="700" y="1025" text-anchor="middle" class="small">Przekrój poglądowy: nie przedstawia jeszcze dokładnych wymiarów, konstrukcji ani finalnej geometrii dachu.</text>
-<text x="700" y="1052" text-anchor="middle" class="tiny">Schody umieszczono przy bocznej ścianie dziedzińca, z dala od centralnej strefy spacerowej; dokładne połączenia z galeriami wymagają dopracowania na rzutach kondygnacji.</text>
+<text x="700" y="1052" text-anchor="middle" class="tiny">Schody umieszczono w prawym górnym narożniku dziedzińca, przy dwóch ścianach; schemat pokazuje naprzemienne biegi i spoczniki na poziomach galerii.</text>
 </svg>
