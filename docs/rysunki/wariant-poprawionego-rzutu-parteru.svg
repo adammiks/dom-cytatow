@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="960" viewBox="0 0 1200 960" role="img" aria-labelledby="t d">
+<title id="t">DOM CYTATÓW — WARIANT POPRAWIONEGO RZUTU PARTERU</title>
+<desc id="d">Wariant koncepcyjny: dziewięć pokoi tematycznych, hol wejściowy, Zielona Kawiarnia z dwoma wejściami, Dziedziniec Myśli, ciągła galeria i wydzielona klatka schodowa.</desc>
+<style>
+text{font-family:Georgia,serif;fill:#28231e}.title{font-size:29px;font-weight:bold}.sub{font-size:16px;fill:#65594d}.label{font-size:17px;font-weight:bold}.small{font-size:13px}.tiny{font-size:11px}.room{fill:#f4eadb;stroke:#594b3b;stroke-width:3}.gallery{fill:#e9dfd0;stroke:#8b7964;stroke-width:3}.yard{fill:#e3eadc;stroke:#52634e;stroke-width:4}.core{fill:#ddd2c2;stroke:#594b3b;stroke-width:3}.cafe{fill:#dce7d7;stroke:#38513d;stroke-width:4}.hall{fill:#eee4d5;stroke:#594b3b;stroke-width:4}.door{stroke:#a24d43;stroke-width:9;stroke-linecap:round}.route{fill:none;stroke:#a24d43;stroke-width:4;stroke-dasharray:10 8}.stair{fill:none;stroke:#6c5745;stroke-width:3}
+</style>
+<rect width="1200" height="960" fill="#faf7f0"/>
+<text x="600" y="40" text-anchor="middle" class="title">DOM CYTATÓW — RZUT PARTERU</text>
+<text x="600" y="68" text-anchor="middle" class="sub">WARIANT DO OCENY • 9 pokoi • hol • Zielona Kawiarnia • Dziedziniec Myśli</text>
+<rect x="65" y="95" width="1070" height="770" fill="#fffdf8" stroke="#382f27" stroke-width="9"/>
+
+<!-- Continuous gallery ring -->
+<rect x="270" y="255" width="660" height="465" class="gallery"/>
+<rect x="385" y="370" width="430" height="235" class="yard"/>
+<text x="600" y="465" text-anchor="middle" class="title">DZIEDZINIEC</text>
+<text x="600" y="500" text-anchor="middle" class="title">MYŚLI</text>
+<text x="600" y="530" text-anchor="middle" class="small">otwarty ku niebu • klomb • ławki • zieleń</text>
+<text x="600" y="280" text-anchor="middle" class="small">GALERIA OBWODOWA — CIĄGŁA I OTWARTA NA DZIEDZINIEC</text>
+<text x="600" y="695" text-anchor="middle" class="small">GALERIA FRONTOWA — DOJŚCIE DO HOLU, KAWIARNI I POKOI</text>
+
+<!-- Rear wing: three thematic rooms -->
+<rect x="105" y="115" width="265" height="115" class="room"/>
+<text x="237" y="165" text-anchor="middle" class="label">POKÓJ 1</text><text x="237" y="190" text-anchor="middle" class="small">MIŁOŚĆ</text>
+<rect x="390" y="115" width="265" height="115" class="room"/>
+<text x="522" y="165" text-anchor="middle" class="label">POKÓJ 2</text><text x="522" y="190" text-anchor="middle" class="small">PRZYJAŹŃ I BLISKOŚĆ</text>
+<rect x="675" y="115" width="265" height="115" class="room"/>
+<text x="807" y="165" text-anchor="middle" class="label">POKÓJ 3</text><text x="807" y="190" text-anchor="middle" class="small">TĘSKNOTA I SAMOTNOŚĆ</text>
+
+<!-- Separate stair enclosure in rear-right service bay, entered from gallery -->
+<rect x="960" y="115" width="150" height="180" class="core"/>
+<text x="1035" y="145" text-anchor="middle" class="label">KLATKA</text>
+<text x="1035" y="168" text-anchor="middle" class="label">SCHODOWA</text>
+<path d="M980 260 l35 -45 h-35 l35 -45 M1030 170 l35 45 h-35 l35 45" class="stair"/>
+<text x="1035" y="282" text-anchor="middle" class="tiny">wydzielona</text>
+
+<!-- Side wings -->
+<rect x="95" y="275" width="155" height="180" class="room"/>
+<text x="172" y="355" text-anchor="middle" class="label">POKÓJ 4</text><text x="172" y="380" text-anchor="middle" class="small">SZCZĘŚCIE</text>
+<rect x="95" y="485" width="155" height="180" class="room"/>
+<text x="172" y="565" text-anchor="middle" class="label">POKÓJ 5</text><text x="172" y="590" text-anchor="middle" class="small">SMUTEK</text>
+<rect x="950" y="340" width="160" height="150" class="room"/>
+<text x="1030" y="405" text-anchor="middle" class="label">POKÓJ 6</text><text x="1030" y="430" text-anchor="middle" class="small">NADZIEJA</text>
+<rect x="950" y="515" width="160" height="150" class="room"/>
+<text x="1030" y="580" text-anchor="middle" class="label">POKÓJ 7</text><text x="1030" y="605" text-anchor="middle" class="small">DUSZA</text>
+
+<!-- Front wing: two rooms, entrance hall and cafe -->
+<rect x="95" y="745" width="205" height="95" class="room"/>
+<text x="197" y="785" text-anchor="middle" class="label">POKÓJ 8</text><text x="197" y="810" text-anchor="middle" class="small">ROZSTANIE I PRZEMIJANIE</text>
+<rect x="315" y="745" width="205" height="95" class="room"/>
+<text x="417" y="785" text-anchor="middle" class="label">POKÓJ 9</text><text x="417" y="810" text-anchor="middle" class="small">DOBROĆ I CZŁOWIECZEŃSTWO</text>
+<rect x="535" y="745" width="245" height="95" class="hall"/>
+<text x="657" y="785" text-anchor="middle" class="label">HOL WEJŚCIOWY</text><text x="657" y="810" text-anchor="middle" class="tiny">powitanie • plan • drogowskazy</text>
+<rect x="795" y="745" width="315" height="95" class="cafe"/>
+<text x="952" y="785" text-anchor="middle" class="label">ZIELONA KAWIARNIA</text><text x="952" y="810" text-anchor="middle" class="small">jedyna kawiarnia w kamienicy</text>
+
+<!-- Doors to gallery: visible wall gaps marked in red -->
+<g class="door">
+<path d="M237 230 V255 M522 230 V255 M807 230 V255"/>
+<path d="M250 365 H270 M250 575 H270 M930 415 H950 M930 590 H950"/>
+<path d="M197 720 V745 M417 720 V745 M657 720 V745 M952 720 V745"/>
+<!-- Cafe's second entrance from hall -->
+<path d="M780 792 H795"/>
+<!-- Stair entrance from gallery, not through a room -->
+<path d="M1035 295 V315"/>
+</g>
+
+<!-- Building entrance and clear threshold into hall -->
+<path d="M657 840 V895" stroke="#382f27" stroke-width="5"/>
+<path d="M642 880 l15 18 15 -18" fill="none" stroke="#382f27" stroke-width="4"/>
+<text x="657" y="925" text-anchor="middle" class="label">BRAMA • ULICA</text>
+
+<!-- Route on gallery only; not through courtyard, rooms or stair -->
+<path d="M285 300 H915 V680 H285 Z" class="route"/>
+<text x="600" y="665" text-anchor="middle" class="tiny">schemat obiegu wyłącznie w galerii</text>
+
+<!-- Cafe entry annotations -->
+<path d="M952 720 V700" stroke="#38513d" stroke-width="2"/>
+<text x="970" y="715" class="tiny">WEJŚCIE 1: od Dziedzińca Myśli</text>
+<text x="800" y="830" class="tiny">WEJŚCIE 2: z holu</text>
+<text x="1035" y="330" text-anchor="middle" class="tiny">wejście z galerii</text>
+
+<text x="600" y="950" text-anchor="middle" class="tiny">Rysunek koncepcyjny do oceny — nie jest projektem budowlanym ani potwierdzeniem zgodności z przepisami.</text>
+</svg>
