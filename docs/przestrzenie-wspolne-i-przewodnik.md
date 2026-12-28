@@ -125,3 +125,60 @@ Dom Cytatów ma być nie tylko miejscem odkrywania literatury i cytatów, ale ta
 - Interaktywny przewodnik — pomysł zaakceptowany do uwzględnienia w projekcie; szczegółowy przebieg i wygląd do zaprojektowania.
 
 Ustalenia dotyczą koncepcji wizualnej i atmosfery. Nie są projektem wykonawczym oświetlenia ani dokumentacją budowlaną; dobór opraw, natężenia, rozmieszczenie instalacji, wymagane poziomy oświetlenia i bezpieczeństwo wymagają późniejszego opracowania technicznego.
+
+## 6. Galerie, balustrady i oświetlenie — klasyczne art déco
+
+Dla galerii otaczających Dziedziniec Myśli przyjęto spójny kierunek **klasycznego, eleganckiego art déco**. Wystrój ma łączyć szlachetne materiały, geometryczną dekoracyjność i rozbudowane oświetlenie pośrednie. Nie może przytłaczać historycznej architektury kamienicy ani zmieniać zatwierdzonego układu komunikacji.
+
+### Galerie i materiały
+
+- galerie pozostają otwarte na Dziedziniec Myśli, z balustradami zamiast pełnych ścian;
+- posadzka z jasnego kamienia w ciepłym beżu lub odcieniu kości słoniowej;
+- przy posadzce subtelne, geometryczne obramowanie z ciemniejszego kamienia;
+- powierzchnia kamienia matowa lub satynowa, bez mocnego połysku;
+- ściany w ciepłym jasnym beżu lub kolorze kości słoniowej;
+- dolna część ścian wykończona niezbyt wysoką boazerią z ciemnego drewna, najlepiej orzechowego;
+- podziały boazerii regularne i symetryczne, z oszczędnymi geometrycznymi detalami;
+- drzwi do pokoi jako standard: ciemne drewno, geometryczne frezowania i mosiężne klamki;
+- przeszklenia w drzwiach mogą być rozważane indywidualnie w wybranych przestrzeniach wspólnych, nie stanowią standardu drzwi do pokoi.
+
+### Balustrady
+
+Wybrano wariant **geometrycznej dekoracyjności art déco**:
+- motywy wachlarzy, promieni i symetrycznych ornamentów;
+- metal w wykończeniu starego złota / mosiądzu;
+- powierzchnia satynowa lub lekko patynowana, nie lustrzana i nie jaskrawo błyszcząca;
+- ciemny drewniany pochwyt;
+- dekoracyjny wzór powtarzany rytmicznie w przęsłach;
+- ornamenty mają być eleganckie i czytelne, ale nie nadmiernie gęste;
+- ten sam język wzorniczy należy stosować na galeriach, schodach i spocznikach, aby wszystkie kondygnacje tworzyły spójną całość.
+
+Balustrady nie powinny optycznie zamykać dziedzińca ani zasłaniać widoku na jego zieleń.
+
+### Sufity
+
+- jasne sufity w kolorze kości słoniowej lub ciepłego beżu;
+- geometryczne, stopniowane obramowania i płytkie kasetony prostokątne lub kwadratowe;
+- oszczędne podziały, podporządkowane rytmowi galerii;
+- ukryte źródła światła w zagłębieniach i przy krawędziach obramowań;
+- mosiężne detale wyłącznie jako dyskretne akcenty.
+
+### Oświetlenie galerii
+
+Oświetlenie ma być rozbudowane, warstwowe, ciepłe i w dużej mierze ukryte. Jego zadaniem jest wydobywanie architektury i materiałów, a nie eksponowanie samych opraw.
+
+1. **Światło pośrednie przy sufitach** — ukryte w stopniowanych obramowaniach i płytkich wnękach, odbijane od jasnych powierzchni.
+2. **Światło przy posadzce** — dyskretne, pomagające orientować się w przestrzeni i rozpoznawać krawędzie oraz przejścia.
+3. **Światło architektoniczne** — delikatnie podkreślające fakturę boazerii, ścian, drzwi i detali balustrad.
+4. **Oprawy widoczne** — eleganckie kinkiety art déco z mosiężnymi akcentami, rozmieszczone w uporządkowanym rytmie; mają uzupełniać światło ukryte, a nie dominować.
+
+Preferowana barwa światła to ciepła biel, orientacyjnie 2200–2700 K, z możliwością regulacji natężenia i dostosowania scen świetlnych do pory dnia. Należy unikać widocznych punktów LED, ostrych kontrastów i efektu typowego dla przestrzeni komercyjnych. Nastrojowe światło nie może ograniczać bezpiecznego poruszania się ani odpowiedniego oświetlenia schodów, spoczników i przejść.
+
+### Zasada spójności
+
+Materiały i detale galerii — jasny kamień, ciemny orzech, stare złoto / mosiądz, ciepłe jasne ściany i geometryczne motywy — powinny tworzyć wspólny język wnętrz całej kamienicy. Wzór balustrad należy powtórzyć na schodach i spocznikach. Szczegółowe rozwiązania poszczególnych pokoi mogą być zróżnicowane, ale nie powinny zrywać z tym wspólnym charakterem.
+
+### Status i zastrzeżenia
+
+Powyższe ustalenia zapisują zaakceptowany kierunek stylistyczny galerii. Są koncepcją aranżacyjną, nie projektem wykonawczym. Wymiary i parametry balustrad, ich wysokość i prześwity, dobór materiałów, odporność i mocowania, a także rozmieszczenie opraw, instalacje, natężenie oświetlenia, olśnienie, oświetlenie awaryjne i wymagania bezpieczeństwa muszą zostać zweryfikowane i opracowane na dalszym etapie przez odpowiednich projektantów.
+
