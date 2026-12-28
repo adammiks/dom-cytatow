@@ -1,110 +1,154 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1180" viewBox="0 0 1600 1180" role="img" aria-labelledby="t d">
-<title id="t">Dom Cytatów — przekrój pionowy z dachem mansardowym</title>
-<desc id="d">Roboczy przekrój koordynacyjny pięciopoziomowej kamienicy. Dach mansardowy z lukarnami przykrywa skrzydła budynku, a Dziedziniec Myśli pozostaje otwarty ku niebu. Pokazano galerie i schematyczny pion schodów ze spocznikami.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1240" viewBox="0 0 1600 1240" role="img" aria-labelledby="t d">
+<title id="t">Dom Cytatów — przekrój koordynacyjny, rewizja</title>
+<desc id="d">Schematyczny przekrój pięciopoziomowej kamienicy. Dwie niezależne połacie mansardowe z lukarnami przykrywają skrzydła, a Dziedziniec Myśli pozostaje całkowicie otwarty. Pokazano galerie, naprzemienne biegi schodów ze spocznikami i strefy wysokościowe poddasza.</desc>
 <style>
-text{font-family:Georgia,serif;fill:#302820}.title{font-size:31px;font-weight:bold}.sub{font-size:16px;fill:#65594d}.level{font-size:19px;font-weight:bold}.label{font-size:15px}.small{font-size:13px}.tiny{font-size:11px}.wall{fill:#e7d9c6;stroke:#594b3b;stroke-width:4}.slab{stroke:#594b3b;stroke-width:9}.gallery{fill:#cdbba3;stroke:#6f5c48;stroke-width:2}.yard{fill:#e6eddf;stroke:#64765b;stroke-width:3}.roof{fill:#76665b;stroke:#382f27;stroke-width:6}.roofline{fill:none;stroke:#382f27;stroke-width:6}.stair{fill:none;stroke:#705840;stroke-width:5}.landing{fill:#cdbba3;stroke:#594b3b;stroke-width:2}.dormer{fill:#e7d9c6;stroke:#382f27;stroke-width:4}.window{fill:#d7e2df;stroke:#594b3b;stroke-width:2}.guide{stroke:#9b8b78;stroke-width:1.5;stroke-dasharray:6 6}.green{fill:#e3eadc;stroke:#61775b;stroke-width:2}
+text{font-family:Georgia,serif;fill:#302820}.title{font-size:30px;font-weight:bold}.sub{font-size:16px;fill:#65594d}.level{font-size:18px;font-weight:bold}.label{font-size:14px}.small{font-size:12px}.tiny{font-size:10px}.wall{fill:#e7d9c6;stroke:#594b3b;stroke-width:4}.slab{stroke:#594b3b;stroke-width:8}.gallery{fill:#cdbba3;stroke:#6f5c48;stroke-width:2}.yard{fill:#f4f7ef;stroke:#64765b;stroke-width:3}.roof{fill:#76665b;stroke:#382f27;stroke-width:5}.stair{fill:none;stroke:#705840;stroke-width:3;stroke-linejoin:round}.landing{fill:#cdbba3;stroke:#594b3b;stroke-width:2}.dormer{fill:#e7d9c6;stroke:#382f27;stroke-width:3}.window{fill:#d7e2df;stroke:#594b3b;stroke-width:2}.guide{stroke:#9b8b78;stroke-width:1.3;stroke-dasharray:6 6}.low{fill:#e8e4d7;stroke:#8a795f;stroke-width:1.5}.usable{fill:#e3eadc;stroke:#61775b;stroke-width:1.5}.route{stroke:#8b5747;stroke-width:3;fill:none;stroke-dasharray:7 5}.dim{stroke:#8c8173;stroke-width:1.2;fill:none}
 </style>
-<rect width="1600" height="1180" fill="#faf7f0"/>
-<text x="800" y="42" text-anchor="middle" class="title">DOM CYTATÓW — PRZEKRÓJ PIONOWY</text>
-<text x="800" y="72" text-anchor="middle" class="sub">WARIANT KOORDYNACYJNY • pięć poziomów • dach mansardowy • otwarty Dziedziniec Myśli</text>
+<rect width="1600" height="1240" fill="#faf7f0"/>
+<text x="800" y="38" text-anchor="middle" class="title">DOM CYTATÓW — PRZEKRÓJ KOORDYNACYJNY</text>
+<text x="800" y="66" text-anchor="middle" class="sub">REWIZJA KONCEPCYJNA • pięć poziomów • dach mansardowy • otwarty Dziedziniec Myśli</text>
 
-<!-- Building mass and floor bands -->
-<rect x="150" y="250" width="1300" height="700" class="wall"/>
-<rect x="590" y="250" width="420" height="700" class="yard"/>
-<text x="800" y="525" text-anchor="middle" class="level">DZIEDZINIEC MYŚLI</text>
-<text x="800" y="553" text-anchor="middle" class="label">otwarty ku niebu — bez zadaszenia</text>
-<path d="M590 235V115 M1010 235V115" class="guide"/>
-<text x="800" y="105" text-anchor="middle" class="label">OTWARTA PRZESTRZEŃ NAD DZIEDZIŃCEM</text>
+<!-- Main building section: wings flank an entirely open court -->
+<rect x="150" y="300" width="440" height="650" class="wall"/>
+<rect x="1010" y="300" width="440" height="650" class="wall"/>
+<rect x="590" y="90" width="420" height="860" class="yard"/>
+<text x="800" y="495" text-anchor="middle" class="level">DZIEDZINIEC MYŚLI</text>
+<text x="800" y="522" text-anchor="middle" class="label">całkowicie otwarty ku niebu</text>
+<path d="M590 285V105 M1010 285V105" class="guide"/>
+<text x="800" y="91" text-anchor="middle" class="small">NIEZADASZONA PRZESTRZEŃ — BRAK POŁACI NAD DZIEDZIŃCEM</text>
 
-<!-- floor slabs, deliberately interrupted across courtyard -->
+<!-- Floor slabs; interrupted across the courtyard -->
 <g class="slab">
+<path d="M150 950H590 M1010 950H1450"/>
 <path d="M150 790H590 M1010 790H1450"/>
 <path d="M150 630H590 M1010 630H1450"/>
 <path d="M150 470H590 M1010 470H1450"/>
 <path d="M150 310H590 M1010 310H1450"/>
-<path d="M150 950H1450"/>
 </g>
 
-<!-- Galleries at each level -->
+<!-- Galleries at all five levels -->
 <g class="gallery">
-<rect x="540" y="778" width="90" height="12"/><rect x="970" y="778" width="90" height="12"/>
-<rect x="540" y="618" width="90" height="12"/><rect x="970" y="618" width="90" height="12"/>
-<rect x="540" y="458" width="90" height="12"/><rect x="970" y="458" width="90" height="12"/>
-<rect x="540" y="298" width="90" height="12"/><rect x="970" y="298" width="90" height="12"/>
+<rect x="535" y="938" width="95" height="12"/><rect x="970" y="938" width="95" height="12"/>
+<rect x="535" y="778" width="95" height="12"/><rect x="970" y="778" width="95" height="12"/>
+<rect x="535" y="618" width="95" height="12"/><rect x="970" y="618" width="95" height="12"/>
+<rect x="535" y="458" width="95" height="12"/><rect x="970" y="458" width="95" height="12"/>
+<rect x="535" y="298" width="95" height="12"/><rect x="970" y="298" width="95" height="12"/>
 </g>
-<g stroke="#594b3b" stroke-width="3">
-<path d="M540 778v-22 M630 778v-22 M970 778v-22 M1060 778v-22"/>
-<path d="M540 618v-22 M630 618v-22 M970 618v-22 M1060 618v-22"/>
-<path d="M540 458v-22 M630 458v-22 M970 458v-22 M1060 458v-22"/>
-<path d="M540 298v-22 M630 298v-22 M970 298v-22 M1060 298v-22"/>
+<g stroke="#594b3b" stroke-width="2.5">
+<path d="M535 938v-19 M630 938v-19 M970 938v-19 M1065 938v-19"/>
+<path d="M535 778v-19 M630 778v-19 M970 778v-19 M1065 778v-19"/>
+<path d="M535 618v-19 M630 618v-19 M970 618v-19 M1065 618v-19"/>
+<path d="M535 458v-19 M630 458v-19 M970 458v-19 M1065 458v-19"/>
+<path d="M535 298v-19 M630 298v-19 M970 298v-19 M1065 298v-19"/>
 </g>
-<g class="small">
-<text x="585" y="765" text-anchor="middle">GALERIA</text><text x="1015" y="765" text-anchor="middle">GALERIA</text>
-<text x="585" y="605" text-anchor="middle">GALERIA</text><text x="1015" y="605" text-anchor="middle">GALERIA</text>
-<text x="585" y="445" text-anchor="middle">GALERIA</text><text x="1015" y="445" text-anchor="middle">GALERIA</text>
-<text x="585" y="285" text-anchor="middle">GALERIA</text><text x="1015" y="285" text-anchor="middle">GALERIA</text>
+<g class="tiny">
+<text x="582" y="927" text-anchor="middle">GALERIA</text><text x="1018" y="927" text-anchor="middle">GALERIA</text>
+<text x="582" y="767" text-anchor="middle">GALERIA</text><text x="1018" y="767" text-anchor="middle">GALERIA</text>
+<text x="582" y="607" text-anchor="middle">GALERIA</text><text x="1018" y="607" text-anchor="middle">GALERIA</text>
+<text x="582" y="447" text-anchor="middle">GALERIA</text><text x="1018" y="447" text-anchor="middle">GALERIA</text>
+<text x="582" y="287" text-anchor="middle">GALERIA</text><text x="1018" y="287" text-anchor="middle">GALERIA</text>
 </g>
 
-<!-- conceptual stair core alongside the court, landings aligned with galleries -->
-<rect x="1015" y="300" width="120" height="650" fill="#eee5d8" stroke="#705840" stroke-width="3"/>
+<!-- Stair core on the right-hand corner side; each storey has two flights and an intermediate landing -->
+<rect x="1065" y="300" width="245" height="650" fill="#f1e9dd" stroke="#705840" stroke-width="2.5"/>
 <g class="stair">
-<path d="M1030 940l80 -75h-80l80 -85h-80l80 -75h-80l80 -85h-80l80 -75h-80l80 -85h-80l80 -75"/>
+<!-- Ground to first floor -->
+<path d="M1075 938h18v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10"/>
+<!-- First intermediate landing -->
+<path d="M1195 778h90" class="stair"/>
+<!-- first-floor to second-floor return flight -->
+<path d="M1285 778h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10"/>
+<!-- Second intermediate landing -->
+<path d="M1075 618h90" class="stair"/>
+<!-- second to third -->
+<path d="M1075 618h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10v-8h10"/>
+<path d="M1195 458h90" class="stair"/>
+<!-- third to attic return -->
+<path d="M1285 458h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10v-8h-10"/>
+<path d="M1075 298h90" class="stair"/>
 </g>
 <g class="landing">
-<rect x="1020" y="778" width="105" height="12"/><rect x="1020" y="618" width="105" height="12"/><rect x="1020" y="458" width="105" height="12"/><rect x="1020" y="298" width="105" height="12"/>
+<rect x="1065" y="938" width="80" height="12"/><rect x="1195" y="778" width="90" height="12"/>
+<rect x="1065" y="778" width="80" height="12"/><rect x="1065" y="618" width="90" height="12"/>
+<rect x="1195" y="458" width="90" height="12"/><rect x="1065" y="458" width="80" height="12"/>
+<rect x="1065" y="298" width="90" height="12"/>
 </g>
-<text x="1100" y="610" class="small" text-anchor="middle" transform="rotate(-90 1100 610)">WYDZIELONA KLATKA SCHODOWA • BIEGI I SPOCZNIKI</text>
-<path d="M1010 784H1020 M1010 624H1020 M1010 464H1020 M1010 304H1020" stroke="#8b5747" stroke-width="5"/>
+<g fill="#8b5747" stroke="none">
+<path d="M1130 856l-9 12h18z"/><path d="M1215 696l-9 12h18z"/><path d="M1130 536l-9 12h18z"/><path d="M1215 376l-9 12h18z"/>
+</g>
+<text x="1185" y="595" text-anchor="middle" class="small" transform="rotate(-90 1185 595)">KLATKA SCHODOWA • DWA NAPRZEMIENNE BIEGI</text>
+<text x="1180" y="965" text-anchor="middle" class="tiny">WEJŚCIE Z GALERII</text>
+<path d="M1010 944H1065 M1010 784H1065 M1010 624H1065 M1010 464H1065 M1010 304H1065" class="route"/>
 
-<!-- Mansard roof: separate roof volumes on both wings, leaving courtyard fully open -->
-<path d="M150 250 L255 130 L470 72 L590 72 L590 250 Z" class="roof"/>
-<path d="M1010 250 L1010 72 L1130 72 L1345 130 L1450 250 Z" class="roof"/>
-<path d="M150 250L255 130L470 72L590 72 M1010 72L1130 72L1345 130L1450 250" class="roofline"/>
-<path d="M255 130L470 72 M1130 72L1345 130" stroke="#9b8c7b" stroke-width="3" fill="none"/>
-<text x="365" y="105" text-anchor="middle" fill="#fff7eb" style="font-size:15px">POŁAĆ MANSARDOWA</text>
-<text x="1235" y="105" text-anchor="middle" fill="#fff7eb" style="font-size:15px">POŁAĆ MANSARDOWA</text>
+<!-- Mansard roofs: separate masses over the two wings; the court gap remains completely clear -->
+<path d="M150 300 L150 260 L235 150 L445 90 L590 90 L590 300 Z" class="roof"/>
+<path d="M1010 90 L1155 90 L1365 150 L1450 260 L1450 300 Z" class="roof"/>
+<path d="M150 260L235 150L445 90H590 M1010 90H1155L1365 150L1450 260" fill="none" stroke="#382f27" stroke-width="5"/>
+<path d="M235 150L445 90 M1155 90L1365 150" fill="none" stroke="#a99a88" stroke-width="2"/>
+<text x="360" y="120" text-anchor="middle" fill="#fff7eb" style="font-size:14px">MANSARDA</text>
+<text x="1240" y="120" text-anchor="middle" fill="#fff7eb" style="font-size:14px">MANSARDA</text>
 
-<!-- Dormers on the mansard slopes -->
+<!-- Dormers on both wings -->
 <g class="dormer">
-<path d="M255 190L282 145L309 190Z"/><rect x="265" y="190" width="34" height="47" class="window"/>
-<path d="M395 150L422 105L449 150Z"/><rect x="405" y="150" width="34" height="54" class="window"/>
-<path d="M1151 190L1178 145L1205 190Z"/><rect x="1161" y="190" width="34" height="47" class="window"/>
-<path d="M1291 150L1318 105L1345 150Z"/><rect x="1301" y="150" width="34" height="54" class="window"/>
+<path d="M245 190L275 145L305 190Z"/><rect x="255" y="190" width="40" height="58" class="window"/>
+<path d="M390 145L420 100L450 145Z"/><rect x="400" y="145" width="40" height="60" class="window"/>
+<path d="M1150 145L1180 100L1210 145Z"/><rect x="1160" y="145" width="40" height="60" class="window"/>
+<path d="M1295 190L1325 145L1355 190Z"/><rect x="1305" y="190" width="40" height="58" class="window"/>
 </g>
-<g class="small">
-<text x="350" y="225" text-anchor="middle">LUKARNA</text><text x="1245" y="225" text-anchor="middle">LUKARNA</text>
+<g class="tiny"><text x="275" y="265" text-anchor="middle">LUKARNA</text><text x="1325" y="265" text-anchor="middle">LUKARNA</text></g>
+
+<!-- Attic height/use zones -->
+<path d="M165 305L235 170L280 185L225 305Z" class="low"/>
+<path d="M280 305L445 112L570 112L570 305Z" class="usable"/>
+<path d="M1030 112L1155 112L1320 305L1030 305Z" class="usable"/>
+<path d="M1320 305L1375 185L1420 170L1435 305Z" class="low"/>
+<text x="205" y="285" text-anchor="middle" class="tiny">STREFA NISKA</text>
+<text x="420" y="250" text-anchor="middle" class="small">POWIERZCHNIA UŻYTKOWA</text>
+<text x="420" y="270" text-anchor="middle" class="tiny">wysokość odpowiednia do funkcji stojących</text>
+<text x="1190" y="250" text-anchor="middle" class="small">POWIERZCHNIA UŻYTKOWA</text>
+<text x="1190" y="270" text-anchor="middle" class="tiny">wysokość odpowiednia do funkcji stojących</text>
+<text x="1390" y="285" text-anchor="middle" class="tiny">STREFA NISKA</text>
+<!-- low furniture in eaves zones -->
+<g stroke="#705840" stroke-width="2" fill="#c6b69f">
+<rect x="175" y="286" width="52" height="13" rx="3"/><path d="M180 299v7 M220 299v7"/>
+<rect x="1372" y="286" width="52" height="13" rx="3"/><path d="M1377 299v7 M1417 299v7"/>
 </g>
+<!-- clear circulation zone -->
+<rect x="485" y="282" width="80" height="18" fill="#f7f3e9" stroke="#8b5747" stroke-width="1.5"/>
+<text x="525" y="276" text-anchor="middle" class="tiny">KOMUNIKACJA</text>
+<rect x="1040" y="282" width="80" height="18" fill="#f7f3e9" stroke="#8b5747" stroke-width="1.5"/>
+<text x="1080" y="276" text-anchor="middle" class="tiny">KOMUNIKACJA</text>
 
-<!-- attic use zones under slopes -->
-<rect x="170" y="265" width="340" height="38" class="green"/>
-<rect x="1090" y="265" width="340" height="38" class="green"/>
-<text x="340" y="291" text-anchor="middle" class="small">STREFA POD SKOSEM • NISKIE WYPOSAŻENIE</text>
-<text x="1260" y="291" text-anchor="middle" class="small">STREFA POD SKOSEM • NISKIE WYPOSAŻENIE</text>
-<text x="800" y="275" text-anchor="middle" class="tiny">PODDASZE — GŁÓWNA STREFA UŻYTKOWA POZA NAJNIŻSZYMI SKOSAMI</text>
-
-<!-- floor labels -->
+<!-- Level labels and common datum -->
 <g class="level">
-<text x="205" y="900">PARTER</text>
-<text x="205" y="740">I PIĘTRO</text>
-<text x="205" y="580">II PIĘTRO</text>
-<text x="205" y="420">III PIĘTRO</text>
-<text x="205" y="260">PODDASZE</text>
+<text x="205" y="920">PARTER</text>
+<text x="205" y="760">I PIĘTRO</text>
+<text x="205" y="600">II PIĘTRO</text>
+<text x="205" y="440">III PIĘTRO</text>
+<text x="205" y="280">PODDASZE</text>
 </g>
 <g class="guide">
-<path d="M140 950H1460 M140 790H1460 M140 630H1460 M140 470H1460 M140 310H1460"/>
+<path d="M135 950H1465 M135 790H1465 M135 630H1465 M135 470H1465 M135 310H1465"/>
 </g>
-
-<!-- ground and courtyard garden -->
+<g class="small">
+<text x="1470" y="955">±0.00</text><text x="1470" y="795">+ orient.</text><text x="1470" y="635">+ orient.</text><text x="1470" y="475">+ orient.</text><text x="1470" y="315">+ orient.</text>
+</g>
 <path d="M90 950H1510" stroke="#382f27" stroke-width="7"/>
-<ellipse cx="800" cy="925" rx="100" ry="18" fill="#b7c9a9" stroke="#61775b" stroke-width="2"/>
-<circle cx="760" cy="914" r="13" fill="#6f8a60"/><circle cx="800" cy="906" r="17" fill="#78966b"/><circle cx="840" cy="914" r="13" fill="#66865a"/>
-<text x="800" y="985" text-anchor="middle" class="small">poziom terenu / posadzka parteru</text>
+<ellipse cx="800" cy="930" rx="100" ry="15" fill="#b7c9a9" stroke="#61775b" stroke-width="2"/>
+<circle cx="760" cy="921" r="11" fill="#6f8a60"/><circle cx="800" cy="914" r="15" fill="#78966b"/><circle cx="840" cy="921" r="11" fill="#66865a"/>
+<text x="800" y="982" text-anchor="middle" class="small">poziom terenu / posadzka parteru</text>
 
-<!-- explanatory callouts -->
-<rect x="120" y="1020" width="1360" height="115" rx="7" fill="#f0e9de" stroke="#c8b9a5" stroke-width="2"/>
-<text x="150" y="1050" class="label" font-weight="bold">ZAŁOŻENIA PRZEKROJU</text>
-<text x="150" y="1076" class="small">• Dach mansardowy przykrywa skrzydła kamienicy; lukarny doświetlają poddasze. Dziedziniec pozostaje otwarty ku niebu.</text>
-<text x="150" y="1099" class="small">• Galerie i stropy są pokazane na pięciu poziomach; pion schodów ze spocznikami ma łączyć galerie kolejnych kondygnacji.</text>
-<text x="150" y="1122" class="small">• Skosy i strefy niskiego wyposażenia są orientacyjne. Wysokości, konstrukcja, geometria schodów, wymiary i zgodność z przepisami wymagają weryfikacji projektowej.</text>
+<!-- Schematic height reference -->
+<path d="M85 950V310 M78 950h14 M78 790h14 M78 630h14 M78 470h14 M78 310h14" class="dim"/>
+<text x="60" y="635" text-anchor="middle" class="tiny" transform="rotate(-90 60 635)">WSPÓLNY PIONOWY UKŁAD ODNIESIENIA • WYSOKOŚCI ORIENTACYJNE</text>
+
+<!-- Notes -->
+<rect x="105" y="1010" width="1390" height="190" rx="7" fill="#f0e9de" stroke="#c8b9a5" stroke-width="2"/>
+<text x="135" y="1040" class="label" font-weight="bold">ZASADY KOORDYNACJI</text>
+<text x="135" y="1067" class="small">1. Dach tworzą dwie niezależne połacie mansardowe nad skrzydłami. Nad Dziedzińcem Myśli nie ma dachu ani zadaszenia.</text>
+<text x="135" y="1092" class="small">2. Klatka w narożnej strefie przy dziedzińcu: naprzemienne biegi, spoczniki i dojścia z galerii na kolejnych poziomach pokazano schematycznie.</text>
+<text x="135" y="1117" class="small">3. Poddasze rozdziela strefy niskie pod skosami, powierzchnie użytkowe oraz pas komunikacji; niskie meble/kąciki pozostają poza głównym przejściem.</text>
+<text x="135" y="1142" class="small">4. Kondygnacje odniesiono do jednego pionowego układu poziomów. Wymiary i proporcje są orientacyjne, nie stanowią skali wykonawczej.</text>
+<text x="135" y="1170" class="small">Do dalszej koordynacji: rzeczywiste rzuty, przekrój konstrukcyjny, wysokości użytkowe, geometria schodów, dostępność, ewakuacja i przepisy — weryfikacja przez uprawnionego projektanta.</text>
 </svg>
