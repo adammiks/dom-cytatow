@@ -326,3 +326,21 @@ Przyjęte rozwiązania koncepcyjne:
 - klatka schodowa jest wydzielona, dostępna z galerii i nie wymaga przechodzenia przez pokój.
 
 Zatwierdzenie dotyczy układu funkcjonalnego i koncepcji komunikacji, a nie projektu budowlanego ani potwierdzenia zgodności z przepisami. Podane na rysunku wymiary są założeniami roboczymi. Rzeczywiste szerokości, prześwity, kierunki otwierania drzwi, geometria i parametry schodów, dostępność oraz drogi ewakuacyjne wymagają sprawdzenia i opracowania przez uprawnionego projektanta. Szczegóły techniczne mogą być dopracowane bez zmiany zatwierdzonej logiki układu, o ile nie będzie to wymagało ponownej decyzji użytkownika.
+
+
+## 18. Zatwierdzenie koncepcji rzutu parteru
+
+Użytkownik zatwierdził wariant koncepcyjny rzutu parteru przedstawiony na rysunku [wariant-poprawionego-rzutu-parteru.svg](rysunki/wariant-poprawionego-rzutu-parteru.svg).
+
+Zatwierdzenie obejmuje następujące założenia funkcjonalne:
+- zachowanie wszystkich dziewięciu zatwierdzonych pokoi tematycznych parteru;
+- zachowanie holu wejściowego przy bramie, z funkcją powitania i orientacji odwiedzających;
+- jedyną w budynku Zieloną Kawiarnię Literacką z dokładnie dwoma wejściami: z holu wejściowego oraz od strony Dziedzińca Myśli przez galerię;
+- ciągłą galerię obwodową, umożliwiającą obejście dziedzińca bez przechodzenia przez pokoje;
+- niezależny dostęp z galerii lub korytarza do każdego z dziewięciu pokoi;
+- wydzieloną klatkę schodową z dostępem z galerii, poza główną trasą obiegu;
+- zachowanie wolnej centralnej przestrzeni Dziedzińca Myśli.
+
+Rysunek jest zatwierdzoną koncepcją funkcjonalną i wizualną parteru. Nie stanowi projektu budowlanego ani potwierdzenia zgodności z przepisami. Dokładne wymiary, proporcje, grubości ścian, otwory i kierunki otwierania drzwi, geometria schodów, dostępność, konstrukcja oraz drogi ewakuacyjne wymagają dalszego sprawdzenia technicznego przez uprawnionego projektanta. Ewentualne korekty techniczne nie powinny zmieniać zatwierdzonego programu i logiki funkcjonalnej bez ponownej konsultacji z użytkownikiem.
+
+Akceptacja dotyczy wariantu koncepcyjnego na gałęzi roboczej `draft/korytarze-i-klatka-schodowa`. Nie oznacza scalenia zmian z gałęzią `main` ani rozpoczęcia programowania aplikacji.
