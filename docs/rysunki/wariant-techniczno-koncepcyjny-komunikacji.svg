@@ -55,7 +55,7 @@ text{font-family:Georgia,serif;fill:#302a24}.h{font-size:30px;font-weight:bold}.
 <!-- Cztery korytarze łączące wskazane pary pokoi; każdy ma 1,50 m szerokości w założeniu -->
 <rect x="250" y="300" width="150" height="120" class="corr"/>
 <text x="325" y="350" text-anchor="middle" class="sm">ŁĄCZNIK</text><text x="325" y="372" text-anchor="middle" class="sm">1 ↔ 10</text>
-<path d="M1080 300 H1350 V420 H1200 V360 H1080 Z" class="corr"/>
+<path d="M1080 290 H1350 V420 H1200 V360 H1080 Z" class="corr"/>
 <text x="1260" y="330" text-anchor="middle" class="sm">ŁĄCZNIK ŁAMANY</text><text x="1260" y="352" text-anchor="middle" class="sm">3 ↔ 4</text>
 <rect x="250" y="780" width="150" height="70" class="corr"/>
 <text x="325" y="822" text-anchor="middle" class="sm">8 ↔ 9</text>
@@ -101,9 +101,9 @@ M1084 440H1144 M1084 430H1144 M1084 420H1144 M1084 410H1144 M1084 400H1144 M1084
 <path d="M325 780v-35 M325 780h35 M325 780a35 35 0 0 0 35 -35"/>
 <path d="M325 850v-35 M325 850h35 M325 850a35 35 0 0 0 35 -35"/>
 <path d="M1275 780v-35 M1275 780h35 M1275 780a35 35 0 0 0 35 -35"/>
-<path d="M1275 850v-35 M1275 850h35 M1275 850a35 35 0 0 0 35 -35"/>
+<path d="M1215 850v-35 M1215 850h35 M1215 850a35 35 0 0 0 35 -35"/>
 <!-- drzwi wejściowe do klatki -->
-<path d="M1320 290v35 M1320 290h35 M1320 290a35 35 0 0 1 35 35"/>
+<path d="M1320 290v45 M1320 290h35 M1320 290a45 45 0 0 1 45 45"/>
 </g>
 
 <!-- Proponowana trasa obwodowa, z ominięciem klatki -->
