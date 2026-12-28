@@ -57,6 +57,8 @@ text{font-family:Georgia,serif;fill:#28231e}.title{font-size:30px;font-weight:bo
 <path d="M242 250 V285 M512 250 V285 M782 250 V285"/>
 <path d="M295 370 H320 M295 560 H320 M880 370 H905 M880 560 H905"/>
 <path d="M242 685 V700 M512 685 V700"/>
+<!-- przejścia między sąsiednimi pokojami -->
+<path d="M370 165 H385 M640 165 H655 M205 460 V475 M995 460 V475 M370 770 H385"/>
 <path d="M750 685 V700 M845 770 H860 M972 685 V700 M750 845 V865"/>
 </g>
 <path d="M340 300 H860 V670 H340 Z" class="path"/>
