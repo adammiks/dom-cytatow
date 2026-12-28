@@ -218,3 +218,36 @@ Zestaw SVG jest skoordynowaną koncepcją funkcjonalną i wizualną, a nie proje
 Starszy plik [przekroj-kamienicy.svg](rysunki/przekroj-kamienicy.svg) pozostaje szkicem historycznym/archiwalnym i nie jest równorzędnym źródłem aktualnych decyzji. Obowiązującym przekrojem koncepcyjnym jest [przekroj-pionowy.svg](rysunki/przekroj-pionowy.svg).
 
 Przed rozpoczęciem programowania należy jeszcze przeprowadzić końcową akceptację proporcji, dokładnej geometrii drzwi i galerii, dachu oraz wyglądu wnętrz. Niniejsza rewizja nie oznacza rozpoczęcia implementacji aplikacji.
+
+
+## 12. Rzut typowego piętra — rewizja funkcjonalna
+
+Rzut typowego piętra został ponownie opracowany w celu jednoznacznego pokazania dwóch niezależnych systemów komunikacji:
+
+- **Dostęp do galerii:** każdy z dziesięciu pokoi ma własne, bezpośrednie wejście z galerii obwodowej.
+- **Przejścia wewnętrzne:** pokoje są połączone drzwiami z sąsiadami, tworząc zamknięty ciąg przechodni.
+
+Przyjęta kolejność sąsiedztwa:
+**1 → 2 → 3 → 4 → 5 → 6 → 7 → 8 → 9 → 10 → 1.**
+
+Rozmieszczenie:
+- skrzydło tylne: pokoje 1, 2, 3;
+- skrzydło prawe: pokoje 4, 5;
+- skrzydło frontowe: pokoje 6, 7, 8;
+- skrzydło lewe: pokoje 9, 10.
+
+Galeria tworzy nieprzerwany obwód wokół prostokątnego Dziedzińca Myśli. Można nią obejść całe piętro bez wchodzenia do pokoi. Jednocześnie każdy pokój jest dostępny bezpośrednio z galerii, więc zwiedzający nie muszą przechodzić przez inne pomieszczenia.
+
+Schody pozostają w prawym górnym narożniku dziedzińca, przy dwóch ścianach. Ich wejście jest powiązane z galerią. Środek dziedzińca pozostaje w większości wolny dla klombu, ławek i ruchu pieszych.
+
+Aktualny rysunek: [rzut-typowego-pietra.svg](rysunki/rzut-typowego-pietra.svg).
+
+### Kontrola logiczna połączeń
+
+- liczba pokoi: 10;
+- niezależne wejścia z galerii: 10;
+- przejścia między sąsiadującymi pokojami: 10;
+- zamknięty ciąg sąsiedztwa: 1–2–3–4–5–6–7–8–9–10–1;
+- trasa galerii: ciągła, niezależna od przejść przez pokoje.
+
+To jest zatwierdzony kierunek funkcjonalny rzutu, ale nie dokumentacja wykonawcza. Geometria konstrukcyjna, szerokości drzwi i korytarzy, kierunki otwierania skrzydeł, dostępność oraz drogi ewakuacyjne wymagają osobnego sprawdzenia technicznego przed traktowaniem planu jako projektu budowlanego.
