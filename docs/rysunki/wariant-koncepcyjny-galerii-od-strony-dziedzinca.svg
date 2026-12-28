@@ -162,11 +162,11 @@
 
   <!-- floor labels -->
   <g font-family="Arial,sans-serif" font-size="16" fill="#5b4735" letter-spacing="1">
-    <text x="72" y="325" text-anchor="end">III PIĘTRO</text>
-    <text x="72" y="495" text-anchor="end">II PIĘTRO</text>
-    <text x="72" y="665" text-anchor="end">I PIĘTRO</text>
-    <text x="72" y="835" text-anchor="end">PARTER</text>
-    <text x="72" y="985" text-anchor="end">POZIOM WEJŚCIA</text>
+    <text x="72" y="325" text-anchor="end">PODDASZE</text>
+    <text x="72" y="495" text-anchor="end">III PIĘTRO</text>
+    <text x="72" y="665" text-anchor="end">II PIĘTRO</text>
+    <text x="72" y="835" text-anchor="end">I PIĘTRO</text>
+    <text x="72" y="985" text-anchor="end">PARTER</text>
   </g>
 
   <!-- lower foreground: courtyard planting silhouette and stone paving -->
