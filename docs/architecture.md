@@ -137,7 +137,7 @@ Punkty odniesienia obejmują między innymi „Lalkę”, „Emancypantki” i �
 
 Utworzono wstępny rysunek SVG: [docs/rysunki/przekroj-pionowy.svg](rysunki/przekroj-pionowy.svg). Pokazuje pięć poziomów użytkowych — parter, trzy piętra i poddasze — oraz otwarty ku niebu Dziedziniec Myśli, galerie obwodowe, klatkę schodową przeniesioną do narożnej strefy dziedzińca przy bocznej ścianie i dach nad skrzydłami kamienicy.
 
-Rysunek ma charakter koncepcyjny. Wysokości kondygnacji, proporcje, konstrukcja stropów, dokładna geometria dachu oraz przebieg klatki schodowej nie są jeszcze ustalone technicznie. Schemat służy do sprawdzenia ogólnej spójności pionowej budynku i wymaga wspólnego omówienia przed zatwierdzeniem.
+Rysunek ma charakter koncepcyjny i został zaakceptowany jako kierunek architektoniczny. Pokazany układ pięciu poziomów, otwarty dziedziniec, galerie oraz lokalizacja klatki schodowej w prawym górnym narożniku dziedzińca są przyjęte. Wysokości kondygnacji, proporcje, konstrukcja stropów, dokładna geometria dachu i techniczne parametry schodów pozostają do ustalenia na dalszym etapie.
 
 
 ### Zaakceptowana zasada lokalizacji klatki schodowej
@@ -159,3 +159,10 @@ Zaktualizowane rysunki:
 - [Rzut parteru](rysunki/rzut-parteru.svg) — powtarza lokalizację klatki i zachowuje wolny środek Dziedzińca Myśli.
 
 To nadal rozwiązanie koncepcyjne, nie projekt budowlany. Na dalszym etapie trzeba sprawdzić rzeczywiste szerokości przejść, geometrię stopni, wysokości kondygnacji, bezpieczeństwo ewakuacji oraz dokładne połączenie spoczników z galeriami. Przedstawione schematy ustalają przede wszystkim wspólne położenie klatki w pionie i w planie.
+
+
+### Status przekroju i komunikacji pionowej
+
+Użytkownik zaakceptował koncepcyjny przekrój kamienicy oraz skoordynowany z nim układ klatki schodowej na rzutach parteru i typowego piętra. Za przyjęte uznaje się: pięć poziomów użytkowych, otwarty ku niebu Dziedziniec Myśli, galerie wokół dziedzińca oraz klatkę schodową w prawym górnym narożniku dziedzińca, przy dwóch ścianach, w układzie dwubiegowym ze spocznikami i dostępem z galerii każdej kondygnacji.
+
+Akceptacja dotyczy koncepcji i wzajemnej organizacji przestrzeni. Nie oznacza zatwierdzenia wymiarów technicznych ani projektu budowlanego.
