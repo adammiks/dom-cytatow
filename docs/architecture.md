@@ -280,7 +280,7 @@ Konsekwencje dla dalszego opracowania rzutu:
 - schody w prawym górnym narożniku należy zintegrować z galerią, nie blokując głównego obiegu;
 - otwarty charakter galerii powinien być widoczny także na przekroju pionowym i rzutach pozostałych kondygnacji.
 
-Decyzja dotyczy koncepcji architektonicznej. Dokładna konstrukcja galerii, balustrad, odwodnienie, ochrona przed warunkami atmosferycznymi, wymiary i bezpieczeństwo wymagają odrębnego opracowania. Rzut wzorcowy pozostaje w trakcie dopracowania i nie jest jeszcze zatwierdzony jako całość.
+Decyzja dotyczy koncepcji architektonicznej. Dokładna konstrukcja galerii, balustrad, odwodnienie, ochrona przed warunkami atmosferycznymi, wymiary i bezpieczeństwo wymagają odrębnego opracowania. Rzut wzorcowy został następnie zaakceptowany koncepcyjnie; szczegóły techniczne i wykonawcze nadal wymagają dopracowania.
 
 
 ## 15. Zatwierdzona zasada proporcji i geometrii rzutu
@@ -295,4 +295,20 @@ Zasada obowiązuje przy dalszym dopracowywaniu rzutu typowego piętra:
 - cztery odcinki galerii mają tworzyć jeden ciągły obwód, z balustradą od strony dziedzińca i wejściami do pokoi od strony skrzydeł;
 - środek dziedzińca należy pozostawić wolny na klomb, ławki i trasę spacerową.
 
-To zatwierdzenie określa charakter geometrii, nie konkretne wymiary ani proporcje liczbowe. Kolejnym krokiem jest przygotowanie poprawionej propozycji rzutu i wspólna ocena relacji między wielkością dziedzińca, szerokością galerii oraz głębokością i szerokością pokoi. Nie oznacza to jeszcze zatwierdzenia aktualnego rysunku SVG ani rozpoczęcia programowania aplikacji.
+To zatwierdzenie określa charakter geometrii, nie konkretne wymiary ani proporcje liczbowe. Kolejnym krokiem jest przygotowanie poprawionej propozycji rzutu i wspólna ocena relacji między wielkością dziedzińca, szerokością galerii oraz głębokością i szerokością pokoi. Nie oznacza to rozpoczęcia programowania aplikacji.
+
+
+## 16. Zatwierdzenie koncepcji rzutu typowego piętra
+
+Użytkownik zaakceptował przedstawiony wariant rzutu typowego piętra jako docelowy kierunek kompozycyjny: „tak ma być”. Zatwierdzenie obejmuje ogólną geometrię i proporcje pokazane w rysunku, w szczególności:
+- zwarty, niemal kwadratowy Dziedziniec Myśli;
+- prostokątne pokoje rozmieszczone w czterech skrzydłach w układzie 3–2–3–2;
+- prostokątne formy pozostałych elementów rzutu;
+- cztery odcinki galerii tworzące obwodowy ciąg otwarty na dziedziniec, z balustradą od strony wewnętrznej;
+- dostęp do pokoi od zewnętrznej strony galerii;
+- klatkę schodową w prawym górnym narożniku dziedzińca;
+- wolną centralną przestrzeń dziedzińca przeznaczoną na klomb, ławki i trasę spacerową.
+
+Zatwierdzony rysunek koncepcyjny: [rzut-typowego-pietra.svg](rysunki/rzut-typowego-pietra.svg). Zastępuje on wcześniejszy wariant jako aktualny punkt odniesienia dla rzutu typowego piętra.
+
+Akceptacja dotyczy koncepcji architektonicznej i kompozycji rzutu. Nie stanowi potwierdzenia technicznej poprawności wszystkich otworów drzwiowych, połączeń między pokojami, geometrii schodów, szerokości przejść, konstrukcji, dostępności ani dróg ewakuacyjnych. Te elementy będą dopracowane w dalszym etapie bez zmiany zatwierdzonej zasady kompozycyjnej, chyba że użytkownik zdecyduje inaczej. Programowanie aplikacji nadal nie zostało rozpoczęte.
