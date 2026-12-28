@@ -397,3 +397,22 @@ Zaktualizowany rysunek [przekroju pionowego](rysunki/przekroj-pionowy.svg) pokaz
 Na rysunku wysokości kondygnacji, grubości i konstrukcja stropów, geometria schodów, kształt i parametry lukarn, przebieg skosów, wysokości użytkowe, wentylacja, odwodnienie, dostępność oraz drogi ewakuacyjne są orientacyjne i wymagają weryfikacji przez uprawnionego projektanta. Decyzja o mansardzie ustala kierunek architektoniczny, nie zatwierdza jeszcze szczegółowego projektu dachu.
 
 Aktualizacja pozostaje na gałęzi roboczej `draft/korytarze-i-klatka-schodowa`. Nie oznacza scalenia zmian z `main` ani rozpoczęcia programowania aplikacji.
+
+
+## 22. Rewizja przekroju koordynacyjnego — rozdzielenie dachu, dziedzińca i komunikacji
+
+Na podstawie uwag użytkownika przygotowano nową rewizję rysunku [przekroju koordynacyjnego](rysunki/przekroj-pionowy.svg). Zastępuje ona poprzedni wariant jako aktualny materiał do oceny spójności pionowej kamienicy.
+
+Wprowadzono następujące rozstrzygnięcia koncepcyjne i graficzne:
+
+- dach przedstawiono jako dwie niezależne połacie mansardowe nad skrzydłami kamienicy; pomiędzy nimi pozostaje wyraźna, niezadaszona przestrzeń nad Dziedzińcem Myśli;
+- lukarny pokazano na połaciach obu skrzydeł;
+- klatkę schodową przedstawiono jako wydzieloną strefę przy narożniku dziedzińca, z naprzemiennymi biegami i spocznikami; schemat wskazuje powiązanie z galeriami na kolejnych poziomach;
+- poddasze podzielono graficznie na niskie strefy pod skosami, właściwe powierzchnie użytkowe oraz pas komunikacji; niskie wyposażenie pokazano poza głównym przejściem;
+- pięć poziomów odniesiono do wspólnego pionowego układu odniesienia, z zastrzeżeniem, że wysokości i proporcje pozostają orientacyjne.
+
+Rysunek jest przekrojem koordynacyjnym do oceny koncepcji, a nie projektem budowlanym ani dokumentacją wykonawczą. Schemat schodów nie rozstrzyga jeszcze rzeczywistej geometrii biegów, szerokości, wysokości stopni, konstrukcji, prześwitów ani zgodności z wymaganiami dostępności i ewakuacji. Podobnie podział stref poddasza wymaga sprawdzenia na rzeczywistych wysokościach i przekrojach konstrukcyjnych.
+
+**Elewacja frontowa pozostaje do skoordynowania z tym przekrojem.** Jej obecny rysunek nie przedstawia jeszcze prawidłowej mansardy i lukarn; zostanie poprawiony po ocenie i zatwierdzeniu przekroju koordynacyjnego, tak aby nie kalibrować dwóch rysunków niezależnie.
+
+Aktualizacja pozostaje na gałęzi roboczej `draft/korytarze-i-klatka-schodowa`. Nie oznacza zatwierdzenia przekroju przez użytkownika, scalenia z `main` ani rozpoczęcia programowania aplikacji.
