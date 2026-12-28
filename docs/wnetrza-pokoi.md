@@ -182,6 +182,25 @@ Utwór zostaje przypisany do proponowanego działu **„Miłość, która nie da
 Dział ten może skupiać utwory o miłości niespełnionej, trudnej i tragicznej. „Łagodna” jest pierwszym zapisanym tu tytułem; kolejne pozycje będą dobierane osobno.
 
 
+### Uzupełnienie kolekcji — współczesne romanse i popularne nowości
+
+Kolekcję salonu „Miłość” poszerzono o współczesną literaturę obyczajową, wzruszające powieści miłosne oraz popularne tytuły polskie i zagraniczne. Ten nurt ma pokazywać, jak temat miłości, bliskości, tęsknoty i relacji jest podejmowany we współczesnej prozie.
+
+**Wzruszające i obyczajowe:**
+- **Nicholas Sparks** — wybór powieści autora, w tym **„Pamiętnik”**; opowieści o miłości, pamięci, wierności, stracie i próbach, jakie stawia przed ludźmi życie.
+- **„Cały ten błękit” — Melissa Da Costa** — współczesna powieść obyczajowa podejmująca temat relacji, przemiany i poszukiwania sensu.
+- **„Jeden dzień w grudniu” — Josie Silver** — historia miłosna związana z przypadkiem, tęsknotą, czasem i ponownymi spotkaniami.
+
+**Polskie i zagraniczne nowości oraz popularne tytuły:**
+- **„White Shirt. Scars on Ice” — Julia Popiel** — współczesna polska powieść z nurtu romansu.
+- **„Haunting Adeline” — H.D. Carlton** — tytuł z nurtu dark romance.
+- **Cykle z pogranicza romansu i dark romance** — wybór popularnych serii polskich i zagranicznych, uzupełniany w miarę rozwoju kolekcji.
+
+Nowości i popularne tytuły będą stanowiły żywą, aktualizowaną część biblioteczki, uzupełniając klasykę i literaturę o trwałej wartości. Przy doborze wydań należy sprawdzać dostępność polskich przekładów oraz aktualne dane bibliograficzne. W przypadku dark romance i innych utworów podejmujących trudne lub intensywne tematy kolekcja powinna zawierać rzetelne oznaczenia treści i informacje o zalecanej dojrzałości czytelnika. Umieszczenie książki w zbiorze ma charakter literacki i informacyjny, nie oznacza aprobaty dla przedstawionych w niej zachowań.
+
+**Status:** wskazane tytuły, autorzy i kierunki zostały dodane do koncepcji kolekcji salonu „Miłość”. Szczegółowy katalog wydań, przekładów i kolejnych popularnych serii będzie rozwijany osobno.
+
+
 ## 10. Wydzielony gabinet literatury erotycznej w Salonie „Miłość”
 
 Zaakceptowano koncepcję stworzenia **„pokoju w pokoju”** — kameralnej, wyraźnie wydzielonej przestrzeni poświęconej literaturze erotycznej, zmysłowości i cielesnemu wymiarowi miłości. Robocza nazwa tej przestrzeni to **„Gabinet Erosa”**; nazwa może zostać jeszcze potwierdzona na dalszym etapie.
