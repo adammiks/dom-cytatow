@@ -182,3 +182,20 @@ Materiały i detale galerii — jasny kamień, ciemny orzech, stare złoto / mos
 
 Powyższe ustalenia zapisują zaakceptowany kierunek stylistyczny galerii. Są koncepcją aranżacyjną, nie projektem wykonawczym. Wymiary i parametry balustrad, ich wysokość i prześwity, dobór materiałów, odporność i mocowania, a także rozmieszczenie opraw, instalacje, natężenie oświetlenia, olśnienie, oświetlenie awaryjne i wymagania bezpieczeństwa muszą zostać zweryfikowane i opracowane na dalszym etapie przez odpowiednich projektantów.
 
+### Rysunek koncepcyjny galerii od strony Dziedzińca Myśli
+
+Przygotowano roboczy widok wewnętrznej elewacji galerii, pokazujący wspólny język materiałów i detali na pięciu poziomach kamienicy. Rysunek przedstawia:
+- galerie otwarte na dziedziniec;
+- balustrady z motywami wachlarzy i promieni w wykończeniu starego złota;
+- ciemne drewniane pochwyty;
+- jasne kamienne pasy posadzek z delikatnym geometrycznym rysunkiem;
+- jasne ściany z boazerią z ciemnego orzecha;
+- ciemne drzwi z geometrycznymi frezowaniami;
+- stopniowane, geometryczne sufity;
+- ukryte, ciepłe oświetlenie pośrednie oraz dyskretne kinkiety;
+- nastrojową, wieczorną atmosferę Dziedzińca Myśli.
+
+Plik: [wariant-koncepcyjny-galerii-od-strony-dziedzinca.svg](rysunki/wariant-koncepcyjny-galerii-od-strony-dziedzinca.svg).
+
+Rysunek ma charakter poglądowy. Nie określa rzeczywistych wymiarów, przekrojów, konstrukcji ani parametrów balustrad i oświetlenia. Nie jest jeszcze zatwierdzonym projektem wykonawczym.
+
