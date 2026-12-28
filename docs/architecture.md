@@ -65,7 +65,7 @@ To schemat funkcjonalny, nie dokumentacja budowlana. Dokładne proporcje, wymiar
 - Dziedziniec znajduje się w środku kwartału zabudowy.
 - Pokoje rozmieszczone są wokół dziedzińca w obwodowym układzie skrzydeł.
 - Galerie i korytarze zapewniają dostęp do każdego pokoju i łączą się z główną klatką schodową.
-- Klatka schodowa ma stałe położenie na wszystkich kondygnacjach.
+- Klatka schodowa ma stałe położenie na wszystkich kondygnacjach; zgodnie z zaakceptowaną decyzją koncepcyjną znajduje się w narożnej strefie Dziedzińca Myśli, przy jego bocznej ścianie. Nie może zajmować centralnej części dziedzińca ani przecinać głównej trasy spacerowej.
 - Typowe piętro ma dziesięć pokoi: trzy w skrzydle frontowym, trzy w tylnym oraz po dwa w każdym ze skrzydeł bocznych. Ten rozkład jest wstępną zasadą do sprawdzenia na rzucie.
 - Pokoje są połączone przejściami wewnętrznymi, tworząc obwodową trasę zwiedzania, a zarazem każdy ma niezależne wejście z galerii lub korytarza.
 - Kawiarnia Literacka znajduje się wyłącznie na parterze i ma dwa wejścia: od strony holu oraz od strony Dziedzińca Myśli.
@@ -124,7 +124,7 @@ Punkty odniesienia obejmują między innymi „Lalkę”, „Emancypantki” i �
 ## 9. Decyzje nadal otwarte
 
 - Dokładny kształt rzutu i proporcje dziedzińca.
-- Dokładne położenie bramy i klatki schodowej.
+- Dokładne położenie bramy oraz szczegółowa geometria i szerokość klatki schodowej przy bocznej ścianie dziedzińca.
 - Czy galerie wokół dziedzińca są otwarte na każdej kondygnacji, czy częściowo osłonięte.
 - Szczegółowy układ drzwi i okien, w tym przejść pomiędzy pokojami.
 - Forma dachu i sposób doświetlenia poddasza.
@@ -135,6 +135,13 @@ Punkty odniesienia obejmują między innymi „Lalkę”, „Emancypantki” i �
 
 ### Pierwszy schemat przekroju pionowego
 
-Utworzono wstępny rysunek SVG: [docs/rysunki/przekroj-pionowy.svg](rysunki/przekroj-pionowy.svg). Pokazuje pięć poziomów użytkowych — parter, trzy piętra i poddasze — oraz otwarty ku niebu Dziedziniec Myśli, galerie obwodowe, przykładowy przebieg klatki schodowej i dach nad skrzydłami kamienicy.
+Utworzono wstępny rysunek SVG: [docs/rysunki/przekroj-pionowy.svg](rysunki/przekroj-pionowy.svg). Pokazuje pięć poziomów użytkowych — parter, trzy piętra i poddasze — oraz otwarty ku niebu Dziedziniec Myśli, galerie obwodowe, klatkę schodową przeniesioną do narożnej strefy dziedzińca przy bocznej ścianie i dach nad skrzydłami kamienicy.
 
 Rysunek ma charakter koncepcyjny. Wysokości kondygnacji, proporcje, konstrukcja stropów, dokładna geometria dachu oraz przebieg klatki schodowej nie są jeszcze ustalone technicznie. Schemat służy do sprawdzenia ogólnej spójności pionowej budynku i wymaga wspólnego omówienia przed zatwierdzeniem.
+
+
+### Zaakceptowana zasada lokalizacji klatki schodowej
+
+Klatka schodowa zostaje umieszczona wewnątrz Dziedzińca Myśli, przy jednej z jego bocznych ścian, w strefie narożnej. Ma być dyskretnym elementem komunikacji pionowej, a nie przeszkodą w korzystaniu z dziedzińca. Centralny klomb, ławki i główna trasa spacerowa pozostają wolne; schody nie mogą dominować nad widokiem ani utrudniać swobodnego zwiedzania. Z podestów należy zapewnić czytelne połączenia z galeriami poszczególnych kondygnacji.
+
+Ta zasada lokalizacji jest zaakceptowana koncepcyjnie. Dokładny narożnik, wymiary, kierunek biegów i rozwiązanie balustrad pozostają do dopracowania na rzutach.
