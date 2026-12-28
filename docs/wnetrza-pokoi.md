@@ -120,6 +120,7 @@ Zaakceptowane założenia aranżacyjne:
 Kolekcja ma obejmować literaturę polską i światową, w tym światową literaturę w polskich tłumaczeniach. Wskazani autorzy i obszary zbiorów:
 
 - **Polska klasyka:** Adam Mickiewicz, Juliusz Słowacki, Bolesław Prus, Maria Dąbrowska.
+  - W dorobku Bolesława Prusa szczególnie uwzględnia się także **„Emancypantki”** — powieść o niezależności kobiet, edukacji, pracy, relacjach uczuciowych, małżeństwie i społecznych oczekiwaniach wobec kobiet.
 - **Powieści światowe:** Jane Austen, Lew Tołstoj, Emily Brontë, Charlotte Brontë, Victor Hugo.
 - **Dramat:** William Shakespeare.
 - **Poezja miłosna polska i zagraniczna:** Wisława Szymborska, Maria Pawlikowska-Jasnorzewska oraz inni poeci i poetki, których utwory tematycznie pasują do kolekcji.
