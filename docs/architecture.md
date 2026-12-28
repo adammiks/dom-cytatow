@@ -166,3 +166,16 @@ To nadal rozwiązanie koncepcyjne, nie projekt budowlany. Na dalszym etapie trze
 Użytkownik zaakceptował koncepcyjny przekrój kamienicy oraz skoordynowany z nim układ klatki schodowej na rzutach parteru i typowego piętra. Za przyjęte uznaje się: pięć poziomów użytkowych, otwarty ku niebu Dziedziniec Myśli, galerie wokół dziedzińca oraz klatkę schodową w prawym górnym narożniku dziedzińca, przy dwóch ścianach, w układzie dwubiegowym ze spocznikami i dostępem z galerii każdej kondygnacji.
 
 Akceptacja dotyczy koncepcji i wzajemnej organizacji przestrzeni. Nie oznacza zatwierdzenia wymiarów technicznych ani projektu budowlanego.
+
+
+## 10. Zatwierdzenie koncepcji przekroju i klatki schodowej
+
+Użytkownik zaakceptował koncepcyjny układ przekroju pionowego oraz skoordynowane położenie klatki schodowej na rysunkach. Przyjęte decyzje:
+- kamienica ma pięć poziomów użytkowych: parter, I, II i III piętro oraz poddasze;
+- Dziedziniec Myśli pozostaje otwarty ku niebu;
+- klatka schodowa znajduje się w prawym górnym narożniku dziedzińca, według orientacji rzutów;
+- schody mają koncepcyjnie dwa biegi ze spocznikami;
+- dostęp do klatki i wyjście na kolejne kondygnacje odbywają się z galerii;
+- środek dziedzińca, klomb, ławki i główna trasa spacerowa pozostają wolne.
+
+Zaakceptowano koncepcję i jej przedstawienie na rysunkach, nie dokumentację techniczną. Wymiary, konstrukcja, szerokości, geometria stopni, balustrady, zgodność z przepisami i bezpieczeństwo ewakuacji wymagają osobnego sprawdzenia na dalszym etapie.
