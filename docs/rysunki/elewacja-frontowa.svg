@@ -7,7 +7,7 @@ text{font-family:Georgia,serif;fill:#302820}.title{font-size:29px;font-weight:bo
 </style>
 <rect width="1200" height="900" fill="#faf7f0"/>
 <text x="600" y="42" text-anchor="middle" class="title">DOM CYTATÓW — ELEWACJA FRONTOWA</text>
-<text x="600" y="68" text-anchor="middle" class="small">WARIANT UPROSZCZONY • DWA LUKARNY • OSZCZĘDNA DEKORACJA</text>
+<text x="600" y="68" text-anchor="middle" class="small">WARIANT UPROSZCZONY • DWIE LUKARNY • OSZCZĘDNA DEKORACJA</text>
 
 <!-- Mansard roof: steep lower slopes and shallow upper roof; the attic is lit by dormers -->
 <path d="M145 220 L225 105 L355 72 L845 72 L975 105 L1055 220 Z" class="roof"/>
