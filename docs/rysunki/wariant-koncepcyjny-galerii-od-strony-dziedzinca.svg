@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Dom Cytatów — koncepcyjny widok galerii od strony Dziedzińca Myśli</title>
+  <desc id="desc">Wizualizacja wewnętrznej elewacji pięciopoziomowej kamienicy. Galerie w stylu klasycznego art déco, mosiężne balustrady z motywem wachlarzy, jasny kamień, ciemna boazeria, geometryczne sufity i ciepłe ukryte oświetlenie. Dziedziniec pozostaje otwarty ku niebu.</desc>
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#eee5d5"/><stop offset="1" stop-color="#d8cbb7"/></linearGradient>
+    <linearGradient id="wood" x2="0" y2="1"><stop stop-color="#634532"/><stop offset="1" stop-color="#38271f"/></linearGradient>
+    <linearGradient id="brass" x2="0" y2="1"><stop stop-color="#e2c58a"/><stop offset=".45" stop-color="#b58a4c"/><stop offset="1" stop-color="#806036"/></linearGradient>
+    <linearGradient id="stone" x2="0" y2="1"><stop stop-color="#e7ddca"/><stop offset="1" stop-color="#bfb096"/></linearGradient>
+    <linearGradient id="night" x2="0" y2="1"><stop stop-color="#27313a"/><stop offset="1" stop-color="#46504e"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="13"/></filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="5"/></filter>
+    <pattern id="floorPattern" width="54" height="54" patternUnits="userSpaceOnUse"><path d="M27 3 L51 27 L27 51 L3 27 Z" fill="none" stroke="#8c795d" stroke-width="1.5" opacity=".55"/><circle cx="27" cy="27" r="3" fill="#9b835f" opacity=".6"/></pattern>
+    <g id="fan" fill="none" stroke="url(#brass)" stroke-width="4" stroke-linecap="round">
+      <path d="M0 0 V-62 M0 0 L-29 -48 M0 0 L29 -48 M0 0 L-49 -29 M0 0 L49 -29 M0 0 L-58 0 M0 0 L58 0"/>
+      <path d="M-58 0 Q0 -93 58 0" stroke-width="5"/>
+      <path d="M-29 -48 Q0 -70 29 -48" stroke-width="3"/>
+      <circle cy="-4" r="7" fill="#c6a267" stroke="none"/>
+    </g>
+    <g id="sconce">
+      <ellipse cx="0" cy="0" rx="26" ry="33" fill="#e8bd70" opacity=".24" filter="url(#glow)"/>
+      <path d="M0 -18 V-5 M-12 -4 Q0 -20 12 -4 L9 12 Q0 20 -9 12 Z" fill="url(#brass)" stroke="#785b35" stroke-width="2"/>
+      <path d="M0 11 V24" stroke="#785b35" stroke-width="3"/>
+    </g>
+    <g id="door">
+      <rect x="0" y="0" width="112" height="176" rx="2" fill="url(#wood)" stroke="#2e211b" stroke-width="5"/>
+      <rect x="12" y="12" width="88" height="152" fill="none" stroke="#b48b52" stroke-width="2"/>
+      <rect x="22" y="24" width="68" height="54" fill="none" stroke="#9b7444" stroke-width="2"/>
+      <rect x="22" y="88" width="68" height="64" fill="none" stroke="#9b7444" stroke-width="2"/>
+      <path d="M56 30 V72 M56 94 V145" stroke="#b18b55" stroke-width="1.5" opacity=".8"/>
+      <circle cx="91" cy="91" r="4" fill="#d2ad6c"/>
+    </g>
+  </defs>
+
+  <rect width="1600" height="1200" fill="#f3eee5"/>
+  <rect x="0" y="0" width="1600" height="1200" fill="url(#night)" opacity=".96"/>
+  <path d="M0 0 H1600 V120 H0 Z" fill="#202a33"/>
+  <text x="800" y="54" text-anchor="middle" fill="#e9ddc9" font-family="Georgia,serif" font-size="27" letter-spacing="3">DOM CYTATÓW</text>
+  <text x="800" y="91" text-anchor="middle" fill="#c9b58e" font-family="Georgia,serif" font-size="17" letter-spacing="4">DZIEDZINIEC MYŚLI · WIDOK GALERII</text>
+
+  <!-- Open sky above the courtyard -->
+  <path d="M80 145 H1520" stroke="#a98b5b" stroke-width="2" opacity=".65"/>
+  <text x="800" y="132" text-anchor="middle" fill="#d5c6ad" font-family="Arial,sans-serif" font-size="15" letter-spacing="2">OTWARTY DZIEDZINIEC — BEZ ZADASZENIA</text>
+
+  <!-- Main inner elevation -->
+  <rect x="110" y="168" width="1380" height="850" fill="url(#wall)" stroke="#8e7c63" stroke-width="5"/>
+  <rect x="110" y="168" width="1380" height="850" fill="url(#floorPattern)" opacity=".16"/>
+
+  <!-- side pilasters and corner framing -->
+  <g fill="#c9b99f" stroke="#9c896d" stroke-width="2">
+    <rect x="110" y="168" width="42" height="850"/><rect x="1448" y="168" width="42" height="850"/>
+    <rect x="152" y="168" width="16" height="850" opacity=".7"/><rect x="1432" y="168" width="16" height="850" opacity=".7"/>
+  </g>
+
+  <!-- top cornice / mansard edge -->
+  <path d="M95 185 H1505 L1488 168 H112 Z" fill="#8a6e4b"/>
+  <path d="M110 197 H1490" stroke="#f2e7d4" stroke-width="7"/>
+  <path d="M110 210 H1490" stroke="#9a7b51" stroke-width="3"/>
+
+  <!-- five storey bands -->
+  <g>
+    <rect x="152" y="220" width="1296" height="148" fill="#e9dfcf"/>
+    <rect x="152" y="390" width="1296" height="148" fill="#e4d9c8"/>
+    <rect x="152" y="560" width="1296" height="148" fill="#e9dfcf"/>
+    <rect x="152" y="730" width="1296" height="148" fill="#e4d9c8"/>
+    <rect x="152" y="900" width="1296" height="118" fill="#e9dfcf"/>
+  </g>
+
+  <!-- ceilings: stepped art deco profiles with concealed warm light -->
+  <g fill="none" stroke-linejoin="round">
+    <g stroke="#b58d56" stroke-width="5">
+      <path d="M170 220 H1430 V238 H170 Z M190 390 H1410 V408 H190 Z M170 560 H1430 V578 H170 Z M190 730 H1410 V748 H190 Z M170 900 H1430 V918 H170 Z"/>
+    </g>
+    <g stroke="#f2d59a" stroke-width="5" opacity=".95" filter="url(#soft)">
+      <path d="M185 233 H1415 M205 403 H1395 M185 573 H1415 M205 743 H1395 M185 913 H1415"/>
+    </g>
+    <g stroke="#c3a16b" stroke-width="2" opacity=".8">
+      <path d="M205 250 H1395 M225 420 H1375 M205 590 H1395 M225 760 H1375 M205 930 H1395"/>
+    </g>
+  </g>
+
+  <!-- wall paneling and room doors on each gallery -->
+  <g>
+    
+  </g>
+  <g>
+    <use href="#door" x="250" y="245"/><use href="#door" x="620" y="245"/><use href="#door" x="990" y="245"/><use href="#door" x="1360" y="245" transform="translate(-112 0)"/>
+    <use href="#door" x="250" y="415"/><use href="#door" x="620" y="415"/><use href="#door" x="990" y="415"/><use href="#door" x="1248" y="415"/>
+    <use href="#door" x="250" y="585"/><use href="#door" x="620" y="585"/><use href="#door" x="990" y="585"/><use href="#door" x="1248" y="585"/>
+    <use href="#door" x="250" y="755"/><use href="#door" x="620" y="755"/><use href="#door" x="990" y="755"/><use href="#door" x="1248" y="755"/>
+    <use href="#door" x="250" y="925"/><use href="#door" x="620" y="925"/><use href="#door" x="990" y="925"/><use href="#door" x="1248" y="925"/>
+  </g>
+
+  <!-- wainscoting -->
+  <g fill="url(#wood)" stroke="#2e211b" stroke-width="2">
+    <rect x="168" y="338" width="1264" height="20"/><rect x="168" y="508" width="1264" height="20"/><rect x="168" y="678" width="1264" height="20"/><rect x="168" y="848" width="1264" height="20"/><rect x="168" y="996" width="1264" height="20"/>
+  </g>
+  <g stroke="#a77f4b" stroke-width="2" opacity=".85">
+    <path d="M168 337 H1432 M168 357 H1432"/><path d="M168 507 H1432 M168 527 H1432"/><path d="M168 677 H1432 M168 697 H1432"/><path d="M168 847 H1432 M168 867 H1432"/><path d="M168 995 H1432 M168 1015 H1432"/>
+  </g>
+
+  <!-- floor slab and pale stone floor edge -->
+  <g>
+    <rect x="110" y="368" width="1380" height="20" fill="url(#stone)" stroke="#9c896d" stroke-width="2"/><rect x="110" y="538" width="1380" height="20" fill="url(#stone)" stroke="#9c896d" stroke-width="2"/><rect x="110" y="708" width="1380" height="20" fill="url(#stone)" stroke="#9c896d" stroke-width="2"/><rect x="110" y="878" width="1380" height="20" fill="url(#stone)" stroke="#9c896d" stroke-width="2"/><rect x="110" y="1018" width="1380" height="20" fill="url(#stone)" stroke="#9c896d" stroke-width="2"/>
+    <path d="M130 376 H1470" stroke="#8f7958" stroke-width="2" stroke-dasharray="14 12" opacity=".7"/><path d="M130 546 H1470" stroke="#8f7958" stroke-width="2" stroke-dasharray="14 12" opacity=".7"/><path d="M130 716 H1470" stroke="#8f7958" stroke-width="2" stroke-dasharray="14 12" opacity=".7"/><path d="M130 886 H1470" stroke="#8f7958" stroke-width="2" stroke-dasharray="14 12" opacity=".7"/><path d="M130 1026 H1470" stroke="#8f7958" stroke-width="2" stroke-dasharray="14 12" opacity=".7"/>
+  </g>
+
+  <!-- repeated gallery rails: brass posts, handrail and sunburst panels -->
+  
+    <g transform="translate(0 345)">
+      <rect x="132" y="0" width="1336" height="9" rx="3" fill="url(#brass)" stroke="#75572f" stroke-width="2"/>
+      <rect x="132" y="9" width="1336" height="7" fill="#694b32"/>
+      <rect x="132" y="16" width="1336" height="4" fill="url(#brass)"/>
+      <g transform="translate(220 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g><g transform="translate(385 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g><g transform="translate(550 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g><g transform="translate(715 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g><g transform="translate(880 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g><g transform="translate(1045 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g><g transform="translate(1210 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g><g transform="translate(1375 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g>
+      <path d="M155 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M235 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M315 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M395 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M475 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M555 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M635 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M715 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M795 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M875 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M955 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M1035 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M1115 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M1195 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M1275 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M1355 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M1435 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/>
+      <rect x="132" y="-55" width="1336" height="5" fill="#a77d45"/>
+    </g>
+    <g transform="translate(0 515)">
+      <rect x="132" y="0" width="1336" height="9" rx="3" fill="url(#brass)" stroke="#75572f" stroke-width="2"/>
+      <rect x="132" y="9" width="1336" height="7" fill="#694b32"/>
+      <rect x="132" y="16" width="1336" height="4" fill="url(#brass)"/>
+      <g transform="translate(220 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g><g transform="translate(385 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g><g transform="translate(550 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g><g transform="translate(715 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g><g transform="translate(880 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g><g transform="translate(1045 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g><g transform="translate(1210 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g><g transform="translate(1375 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g>
+      <path d="M155 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M235 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M315 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M395 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M475 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M555 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M635 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M715 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M795 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M875 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M955 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M1035 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M1115 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M1195 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M1275 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M1355 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M1435 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/>
+      <rect x="132" y="-55" width="1336" height="5" fill="#a77d45"/>
+    </g>
+    <g transform="translate(0 685)">
+      <rect x="132" y="0" width="1336" height="9" rx="3" fill="url(#brass)" stroke="#75572f" stroke-width="2"/>
+      <rect x="132" y="9" width="1336" height="7" fill="#694b32"/>
+      <rect x="132" y="16" width="1336" height="4" fill="url(#brass)"/>
+      <g transform="translate(220 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g><g transform="translate(385 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g><g transform="translate(550 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g><g transform="translate(715 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g><g transform="translate(880 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g><g transform="translate(1045 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g><g transform="translate(1210 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g><g transform="translate(1375 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g>
+      <path d="M155 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M235 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M315 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M395 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M475 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M555 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M635 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M715 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M795 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M875 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M955 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M1035 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M1115 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M1195 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M1275 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M1355 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M1435 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/>
+      <rect x="132" y="-55" width="1336" height="5" fill="#a77d45"/>
+    </g>
+    <g transform="translate(0 855)">
+      <rect x="132" y="0" width="1336" height="9" rx="3" fill="url(#brass)" stroke="#75572f" stroke-width="2"/>
+      <rect x="132" y="9" width="1336" height="7" fill="#694b32"/>
+      <rect x="132" y="16" width="1336" height="4" fill="url(#brass)"/>
+      <g transform="translate(220 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g><g transform="translate(385 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g><g transform="translate(550 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g><g transform="translate(715 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g><g transform="translate(880 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g><g transform="translate(1045 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g><g transform="translate(1210 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g><g transform="translate(1375 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g>
+      <path d="M155 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M235 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M315 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M395 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M475 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M555 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M635 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M715 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M795 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M875 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M955 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M1035 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M1115 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M1195 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M1275 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M1355 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M1435 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/>
+      <rect x="132" y="-55" width="1336" height="5" fill="#a77d45"/>
+    </g>
+    <g transform="translate(0 995)">
+      <rect x="132" y="0" width="1336" height="9" rx="3" fill="url(#brass)" stroke="#75572f" stroke-width="2"/>
+      <rect x="132" y="9" width="1336" height="7" fill="#694b32"/>
+      <rect x="132" y="16" width="1336" height="4" fill="url(#brass)"/>
+      <g transform="translate(220 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g><g transform="translate(385 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g><g transform="translate(550 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g><g transform="translate(715 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g><g transform="translate(880 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g><g transform="translate(1045 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g><g transform="translate(1210 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g><g transform="translate(1375 0)"><path d="M-75 0 V-48 M75 0 V-48" stroke="url(#brass)" stroke-width="5"/><use href="#fan" transform="translate(0 -3) scale(.66)"/></g>
+      <path d="M155 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M235 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M315 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M395 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M475 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M555 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M635 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M715 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M795 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M875 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M955 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M1035 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M1115 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M1195 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M1275 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M1355 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/><path d="M1435 0 V-47" stroke="#b28b53" stroke-width="3" opacity=".9"/>
+      <rect x="132" y="-55" width="1336" height="5" fill="#a77d45"/>
+    </g>
+
+  <!-- sconces on piers between doors -->
+  <use href="#sconce" x="490" y="282"/><use href="#sconce" x="860" y="282"/><use href="#sconce" x="1225" y="282"/><use href="#sconce" x="490" y="452"/><use href="#sconce" x="860" y="452"/><use href="#sconce" x="1225" y="452"/><use href="#sconce" x="490" y="622"/><use href="#sconce" x="860" y="622"/><use href="#sconce" x="1225" y="622"/><use href="#sconce" x="490" y="792"/><use href="#sconce" x="860" y="792"/><use href="#sconce" x="1225" y="792"/><use href="#sconce" x="490" y="950"/><use href="#sconce" x="860" y="950"/><use href="#sconce" x="1225" y="950"/>
+
+  <!-- concealed lighting under rail / along gallery soffits -->
+  <g fill="none" stroke="#f2ca7e" stroke-width="7" opacity=".65" filter="url(#glow)">
+    <path d="M145 350 H1455"/><path d="M145 520 H1455"/><path d="M145 690 H1455"/><path d="M145 860 H1455"/><path d="M145 1000 H1455"/>
+    <path d="M180 238 H1420"/><path d="M180 408 H1420"/><path d="M180 578 H1420"/><path d="M180 748 H1420"/><path d="M180 918 H1420"/>
+  </g>
+  <g fill="none" stroke="#f4d99e" stroke-width="2" opacity=".8">
+    <path d="M145 350 H1455"/><path d="M145 520 H1455"/><path d="M145 690 H1455"/><path d="M145 860 H1455"/><path d="M145 1000 H1455"/>
+  </g>
+
+  <!-- floor labels -->
+  <g font-family="Arial,sans-serif" font-size="16" fill="#5b4735" letter-spacing="1">
+    <text x="72" y="325" text-anchor="end">III PIĘTRO</text>
+    <text x="72" y="495" text-anchor="end">II PIĘTRO</text>
+    <text x="72" y="665" text-anchor="end">I PIĘTRO</text>
+    <text x="72" y="835" text-anchor="end">PARTER</text>
+    <text x="72" y="985" text-anchor="end">POZIOM WEJŚCIA</text>
+  </g>
+
+  <!-- lower foreground: courtyard planting silhouette and stone paving -->
+  <rect x="0" y="1040" width="1600" height="160" fill="#252c2a"/>
+  <path d="M0 1060 H1600" stroke="#9d8055" stroke-width="3"/>
+  <g opacity=".95">
+    <path d="M170 1190 Q190 1090 250 1110 Q270 1050 310 1095 Q360 1030 390 1110 Q450 1070 470 1190 Z" fill="#30483b"/>
+    <path d="M1120 1190 Q1140 1090 1200 1110 Q1220 1050 1260 1095 Q1310 1030 1340 1110 Q1400 1070 1420 1190 Z" fill="#30483b"/>
+    <path d="M205 1188 Q260 1120 315 1170 M1160 1188 Q1220 1120 1275 1170" stroke="#8b9b72" stroke-width="4" fill="none"/>
+  </g>
+  <g fill="#c3a16b" opacity=".8">
+    <circle cx="280" cy="1118" r="4"/><circle cx="355" cy="1140" r="4"/><circle cx="1225" cy="1118" r="4"/><circle cx="1300" cy="1140" r="4"/>
+  </g>
+  <path d="M500 1200 L570 1040 H1030 L1100 1200" fill="url(#stone)" opacity=".35"/>
+  <path d="M570 1040 H1030" stroke="#b79a6c" stroke-width="2" opacity=".65"/>
+
+  <!-- small annotation strip -->
+  <rect x="190" y="1065" width="1220" height="96" rx="8" fill="#1e2528" stroke="#92764d" stroke-width="1.5" opacity=".94"/>
+  <g font-family="Arial,sans-serif" fill="#e6d9c2">
+    <text x="225" y="1098" font-size="17" letter-spacing="2">MATERIAŁY I DETAL</text>
+    <text x="225" y="1132" font-size="15">jasny kamień · boazeria z ciemnego orzecha · satynowy mosiądz · geometryczne motywy wachlarzy</text>
+    <text x="225" y="1155" font-size="15" fill="#d3b77f">ukryte, ciepłe światło · kameralny półmrok · widoczne kinkiety jako światło uzupełniające</text>
+  </g>
+
+  <text x="800" y="1186" text-anchor="middle" fill="#c6b28d" font-family="Georgia,serif" font-size="13" letter-spacing="2">RYSUNEK KONCEPCYJNY · NIE JEST PROJEKTEM WYKONAWCZYM</text>
+</svg>
