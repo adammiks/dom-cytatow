@@ -11,9 +11,41 @@ Dziedziniec Myśli jest spokojnym, zielonym miejscem spotkań, w którym rozmowa
 - ławki rozmieszczone wokół klombu;
 - dużo roślinności: krzewy, kwiaty, pnącza i rośliny w donicach;
 - brukowana nawierzchnia;
-- galerie i balkony otaczające prostokątny dziedziniec, otwarty od góry;
+- galerie i balkony otaczające zwarty, zbliżony do kwadratu dziedziniec, otwarty od góry;
 - stylowe latarnie z ciepłym, przygaszonym światłem;
 - subtelne oświetlenie klombu, ławek i galerii — bez jaskrawych lamp.
+
+### Styl architektoniczny i wykończenie — art déco
+
+Dla Dziedzińca Myśli przyjęto kierunek **klasycznego i eleganckiego art déco**. Ma on nadać przestrzeni szlachetność i spójny charakter, nie prowadząc do przepychu ani nadmiernego zdobnictwa.
+
+- ciemne drewno w elementach wyposażenia i wykończenia;
+- mosiężne detale stosowane oszczędnie;
+- kamień i ciepłe, stonowane powierzchnie elewacyjne;
+- symetria i uporządkowane podziały architektoniczne;
+- subtelne, geometryczne ornamenty;
+- balustrady z ciemnego metalu, o geometrycznym rysunku i dyskretnych mosiężnych akcentach;
+- wysokie, symetrycznie rozmieszczone okna, z ciemniejszą stolarką;
+- ławki łączące ciemne drewno z metalowymi detalami;
+- geometryczny wzór posadzki może być użyty delikatnie, bez konkurowania z zielenią.
+
+Art déco jest językiem detalu i wystroju dziedzińca. Nie zmienia zatwierdzonego układu kamienicy, zwartego kształtu dziedzińca, otwarcia go od góry ani położenia klatki schodowej.
+
+### Nocne oświetlenie — nastrojowy półmrok
+
+Wybrano wariant **nastrojowego półmroku**, zamiast mocnego, złotego rozświetlenia całej przestrzeni. Dziedziniec ma być kameralny i spokojny, zachęcać do odpoczynku, czytania i rozmów.
+
+- dużo ukrytego, ciepłego światła, którego źródła pozostają w dużej mierze niewidoczne;
+- pośrednie podświetlenie gzymsów i galerii;
+- delikatne światło przy posadzce i w dolnych partiach ścian;
+- subtelne podświetlenie balustrad — bez efektu świecących obwódek;
+- punktowe, oszczędne oświetlenie klombu, roślin i kwiatów;
+- dyskretne doświetlenie ławek, bez ostrych lamp świecących bezpośrednio nad głowami;
+- mosiężne detale mogą łagodnie odbijać światło;
+- widoczne kinkiety i latarnie uzupełniają oświetlenie ukryte, ale nie dominują;
+- oświetlenie powinno umożliwiać regulację natężenia zależnie od pory dnia i potrzeb użytkowników.
+
+Światło ma być odczuwalne, lecz jego źródło w dużej mierze niewidoczne. Nastrojowy półmrok nie może jednak ograniczać bezpiecznego poruszania się ani czytelności stopni, przejść i krawędzi.
 
 Najważniejsza atmosfera: wyciszenie, odpoczynek, swoboda i życzliwe spotkania.
 
@@ -88,5 +120,8 @@ Dom Cytatów ma być nie tylko miejscem odkrywania literatury i cytatów, ale ta
 ## 5. Status
 
 - Dziedziniec Myśli — koncepcja wizualna i atmosfera zaakceptowane; szczegółowy rzut nadal do opracowania.
+- Styl Dziedzińca Myśli — klasyczne i eleganckie art déco; nocą nastrojowy półmrok i rozbudowane, ciepłe oświetlenie ukryte — kierunek zaakceptowany koncepcyjnie.
 - Kawiarnia Literacka / Zielona Kawiarnia — kierunek wystroju i wyposażenie koncepcyjnie zaakceptowane; centralny rysunek wnętrza do przygotowania.
 - Interaktywny przewodnik — pomysł zaakceptowany do uwzględnienia w projekcie; szczegółowy przebieg i wygląd do zaprojektowania.
+
+Ustalenia dotyczą koncepcji wizualnej i atmosfery. Nie są projektem wykonawczym oświetlenia ani dokumentacją budowlaną; dobór opraw, natężenia, rozmieszczenie instalacji, wymagane poziomy oświetlenia i bezpieczeństwo wymagają późniejszego opracowania technicznego.
