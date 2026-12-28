@@ -120,6 +120,7 @@ Zaakceptowane założenia aranżacyjne:
 Kolekcja ma obejmować literaturę polską i światową, w tym światową literaturę w polskich tłumaczeniach. Wskazani autorzy i obszary zbiorów:
 
 - **Polska klasyka:** Adam Mickiewicz, Juliusz Słowacki, Bolesław Prus, Maria Dąbrowska.
+  - **„Nad Niemnem” — Eliza Orzeszkowa** — miłość, pamięć, tęsknota, wierność, więzi międzypokoleniowe oraz uczucie wyrastające ze wspólnych wartości i doświadczeń.
   - **„Chłopi” — Władysław Stanisław Reymont** — miłość i namiętność, małżeństwo, zazdrość, pożądanie, konflikty rodzinne oraz napięcie między osobistymi uczuciami a obyczajem i presją społeczności.
   - W dorobku Bolesława Prusa szczególnie uwzględnia się także **„Emancypantki”** — powieść o niezależności kobiet, edukacji, pracy, relacjach uczuciowych, małżeństwie i społecznych oczekiwaniach wobec kobiet.
 - **Powieści światowe:** Jane Austen, Lew Tołstoj, Emily Brontë, Charlotte Brontë, Victor Hugo.
