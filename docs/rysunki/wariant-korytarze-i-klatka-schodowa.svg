@@ -28,36 +28,31 @@ text{font-family:Georgia,serif;fill:#2d2924}.heading{font-size:29px;font-weight:
 <rect x="530" y="590" width="55" height="10" rx="4" fill="#9b7758"/><rect x="675" y="590" width="55" height="10" rx="4" fill="#9b7758"/>
 <path d="M480 350 H700 M780 350 V650 H480 V350" class="rail"/>
 <text x="590" y="338" text-anchor="middle" class="tiny">balustrada od strony dziedzińca</text>
-<!-- cztery korytarze łączące wskazane pary -->
-<rect x="220" y="270" width="140" height="80" rx="3" class="corridor"/>
-<text x="290" y="303" text-anchor="middle" class="small">KORYTARZ</text><text x="290" y="323" text-anchor="middle" class="tiny">1 ↔ 10</text>
-<rect x="880" y="270" width="160" height="80" rx="3" class="corridor"/>
-<text x="960" y="303" text-anchor="middle" class="small">KORYTARZ</text><text x="960" y="323" text-anchor="middle" class="tiny">3 ↔ 4</text>
-<rect x="220" y="690" width="140" height="40" rx="3" class="corridor"/>
-<text x="290" y="715" text-anchor="middle" class="tiny">KORYTARZ 8 ↔ 9</text>
-<rect x="900" y="690" width="160" height="40" rx="3" class="corridor"/>
-<text x="980" y="715" text-anchor="middle" class="tiny">KORYTARZ 5 ↔ 6</text>
-<!-- wydzielona klatka schodowa w narożniku galerii -->
+<!-- cztery korytarze pomiędzy pokojami -->
+<rect x="220" y="270" width="140" height="80" rx="3" class="corridor"/><text x="290" y="303" text-anchor="middle" class="small">KORYTARZ</text><text x="290" y="323" text-anchor="middle" class="tiny">1 ↔ 10</text>
+<rect x="880" y="270" width="160" height="80" rx="3" class="corridor"/><text x="960" y="303" text-anchor="middle" class="small">KORYTARZ</text><text x="960" y="323" text-anchor="middle" class="tiny">3 ↔ 4</text>
+<rect x="220" y="690" width="140" height="40" rx="3" class="corridor"/><text x="290" y="715" text-anchor="middle" class="tiny">KORYTARZ 8 ↔ 9</text>
+<rect x="900" y="690" width="160" height="40" rx="3" class="corridor"/><text x="980" y="715" text-anchor="middle" class="tiny">KORYTARZ 5 ↔ 6</text>
+<!-- krótkie łączniki pomiędzy narożnymi korytarzami a galerią -->
+<rect x="360" y="300" width="40" height="30" class="corridor"/><rect x="860" y="300" width="20" height="30" class="corridor"/>
+<rect x="360" y="700" width="40" height="20" class="corridor"/><rect x="860" y="700" width="40" height="20" class="corridor"/>
+<!-- wydzielona klatka schodowa -->
 <rect x="700" y="270" width="160" height="150" rx="2" class="stair"/>
 <text x="780" y="292" text-anchor="middle" class="small">KLATKA</text><text x="780" y="310" text-anchor="middle" class="small">SCHODOWA</text>
 <path d="M716 390 L716 335 L770 335 L770 390 M790 390 L790 335 L844 335 L844 390" fill="none" stroke="#715b47" stroke-width="3"/>
 <path d="M720 380 H766 M720 370 H766 M720 360 H766 M720 350 H766 M794 380 H840 M794 370 H840 M794 360 H840 M794 350 H840" stroke="#715b47" stroke-width="2"/>
-<text x="780" y="410" text-anchor="middle" class="tiny">drzwi z galerii</text>
-<!-- drzwi pokoi na galerie i do korytarzy -->
-<g class="door">
-<path d="M440 270 V310 M630 270 V310 M940 270 V310 M400 425 H440 M400 595 H440 M860 445 H820 M860 615 H820 M330 730 V690 M630 730 V690 M940 730 V690"/>
-<path d="M290 270 V350 M960 270 V350 M290 690 V730 M980 690 V730"/>
-<path d="M700 350 H720"/>
-</g>
-<!-- kierunek obwodowej trasy galerii: omija wydzieloną klatkę i łączy się z łącznikami -->
+<text x="780" y="410" text-anchor="middle" class="tiny">wejście z galerii</text>
+<!-- drzwi -->
+<g class="door"><path d="M440 270 V310 M630 270 V310 M940 270 V310 M400 425 H440 M400 595 H440 M860 445 H820 M860 615 H820 M330 730 V690 M630 730 V690 M940 730 V690 M290 270 V350 M960 270 V350 M290 690 V730 M980 690 V730 M700 350 H720"/></g>
+<!-- obwodowa trasa z obejściem klatki schodowej -->
 <path d="M430 315 H680 V435 H830 V690 H430 V315" class="route" marker-end="url(#arrow)"/>
-<path d="M430 315 H390 V310 H360 M830 315 H880 M430 690 H360 M830 690 H900" class="route"/>
-<text x="550" y="292" text-anchor="middle" class="tiny">trasa galerii — obejście klatki schodowej</text>
+<path d="M430 315 H390 V315 H360 M830 315 H870 M430 710 H360 M830 710 H900" class="route"/>
+<text x="550" y="292" text-anchor="middle" class="tiny">galeria — obejście klatki schodowej</text>
 <!-- legenda -->
 <rect x="175" y="930" width="1050" height="135" rx="8" fill="#f1eadf" stroke="#c8b9a5" stroke-width="2"/>
 <text x="205" y="963" class="roomname">ZAŁOŻENIA WARIANTU ROBOCZEGO</text>
-<text x="205" y="990" class="small">• Korytarze łączą bezpośrednio pary pokoi: 1–10, 3–4, 8–9 oraz 5–6.</text>
+<text x="205" y="990" class="small">• Korytarze łączą pary pokoi: 1–10, 3–4, 8–9 oraz 5–6; krótkie łączniki wiążą je z galerią.</text>
 <text x="205" y="1015" class="small">• Klatka schodowa jest wydzielona; wejście prowadzi z galerii, a nie przez pokój.</text>
-<text x="205" y="1040" class="small">• Niebieska linia oznacza proponowany ciąg przejścia; drzwi, szerokości i geometria wymagają dalszego sprawdzenia.</text>
+<text x="205" y="1040" class="small">• Niebieska linia pokazuje proponowany ciąg przejścia; szerokości, drzwi i geometria wymagają dalszej weryfikacji.</text>
 <text x="700" y="1090" text-anchor="middle" class="tiny">WARIANT DO OCENY — NIE JEST PROJEKTEM BUDOWLANYM ANI DOKUMENTACJĄ TECHNICZNĄ</text>
 </svg>
