@@ -142,6 +142,20 @@ Rysunek ma charakter koncepcyjny. Wysokości kondygnacji, proporcje, konstrukcja
 
 ### Zaakceptowana zasada lokalizacji klatki schodowej
 
-Klatka schodowa zostaje umieszczona wewnątrz Dziedzińca Myśli, przy jednej z jego bocznych ścian, w strefie narożnej. Ma być dyskretnym elementem komunikacji pionowej, a nie przeszkodą w korzystaniu z dziedzińca. Centralny klomb, ławki i główna trasa spacerowa pozostają wolne; schody nie mogą dominować nad widokiem ani utrudniać swobodnego zwiedzania. Z podestów należy zapewnić czytelne połączenia z galeriami poszczególnych kondygnacji.
+Klatka schodowa zostaje umieszczona wewnątrz Dziedzińca Myśli, w jego prawym górnym narożniku (według orientacji przyjętej na rzutach), przy dwóch ścianach dziedzińca. Ma być dyskretnym elementem komunikacji pionowej, a nie przeszkodą w korzystaniu z dziedzińca. Centralny klomb, ławki i główna trasa spacerowa pozostają wolne; schody nie mogą dominować nad widokiem ani utrudniać swobodnego zwiedzania. Z podestów należy zapewnić czytelne połączenia z galeriami poszczególnych kondygnacji.
 
-Ta zasada lokalizacji jest zaakceptowana koncepcyjnie. Dokładny narożnik, wymiary, kierunek biegów i rozwiązanie balustrad pozostają do dopracowania na rzutach.
+Ta zasada lokalizacji jest zaakceptowana koncepcyjnie. Przyjęto koncepcyjnie układ dwubiegowy ze spocznikami, z wejściem z galerii i wyjściem na galerię kolejnej kondygnacji. Dokładne wymiary, konstrukcja, szerokość biegów, kierunek wejścia oraz rozwiązanie balustrad pozostają do późniejszego dopracowania.
+
+
+### Doprecyzowanie klatki schodowej — wariant roboczy
+
+Na rzutach parteru i typowego piętra klatkę schodową przeniesiono do prawego górnego narożnika Dziedzińca Myśli (zgodnie z orientacją rysunków). Zajmuje narożną strefę przy dwóch ścianach, pozostawiając środek dziedzińca i główną trasę spacerową wolne.
+
+Przyjęto schemat dwubiegowy ze spocznikami. Na każdej kondygnacji wejście prowadzi z galerii do klatki, a podest na poziomie następnej kondygnacji łączy ją z galerią piętra wyżej. Ten sam pion komunikacyjny powtarza się na parterze, I, II i III piętrze oraz przy dojściu na poddasze.
+
+Zaktualizowane rysunki:
+- [Przekrój pionowy](rysunki/przekroj-pionowy.svg) — pokazuje naprzemienne biegi i spoczniki w narożnej strefie dziedzińca.
+- [Rzut typowego piętra](rysunki/rzut-typowego-pietra.svg) — klatka znajduje się w tym samym narożniku i ma dostęp z galerii.
+- [Rzut parteru](rysunki/rzut-parteru.svg) — powtarza lokalizację klatki i zachowuje wolny środek Dziedzińca Myśli.
+
+To nadal rozwiązanie koncepcyjne, nie projekt budowlany. Na dalszym etapie trzeba sprawdzić rzeczywiste szerokości przejść, geometrię stopni, wysokości kondygnacji, bezpieczeństwo ewakuacji oraz dokładne połączenie spoczników z galeriami. Przedstawione schematy ustalają przede wszystkim wspólne położenie klatki w pionie i w planie.
