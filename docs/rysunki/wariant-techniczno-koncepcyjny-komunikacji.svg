@@ -52,7 +52,7 @@ text{font-family:Georgia,serif;fill:#302a24}.h{font-size:30px;font-weight:bold}.
 <path d="M1320 290v45 M1320 290h35 M1320 290a45 45 0 0 1 45 45"/>
 </g>
 <!-- Trasa obwodowa -->
-<path d="M500 350H920V500H1100V800H500V350" class="route"/><path d="M500 350H430 M1100 500H1170 M500 800H430 M1100 800H1170"/>
+<path d="M470 350H1130V800H470Z" class="route"/>
 <text x="710" y="330" text-anchor="middle" class="xs" fill="#477c9a">trasa obwodowa — wyłącznie po galerii</text>
 <!-- Wymiarowanie orientacyjne -->
 <path d="M250 275V255 M400 275V255 M250 260H400" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="325" y="248" text-anchor="middle" class="dimtxt">1,50 m</text>
@@ -65,5 +65,5 @@ text{font-family:Georgia,serif;fill:#302a24}.h{font-size:30px;font-weight:bold}.
 <text x="200" y="1148" class="note">• Cztery łączniki: 1–10, 3–4, 8–9, 5–6; łączniki 3–4 i 5–6 mają układ łamany L. Każdy pokój ma niezależne wejście.</text>
 <text x="200" y="1174" class="note">• Schemat drzwi i schodów służy do dalszej koordynacji. Kierunki otwierania, liczba stopni, wysokości i wymiary klatki wymagają obliczenia.</text>
 <text x="200" y="1200" class="note">• Trasa obwodowa biegnie po pasie galerii. Wymiary, połączenia i drzwi wymagają dalszej kontroli szczegółowej.</text>
-<text x="800" y="1260" text-anchor="middle" class="xs">WARIANT ROBOCZY — NIE JEST PROJEKTEM BUDOWLANYM ANI POTWIERDZENIEM ZGODNOŚCI Z PRZEPISAMI</text>
+<text x="800" y="1260" text-anchor="middle" class="xs">KONCEPCJA KOMUNIKACJI ZATWIERDZONA — NIE JEST PROJEKTEM BUDOWLANYM ANI POTWIERDZENIEM ZGODNOŚCI Z PRZEPISAMI</text>
 </svg>
