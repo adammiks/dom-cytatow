@@ -32,4 +32,19 @@ text{font-family:Georgia,serif;fill:#28231e}.small{font-size:17px}.label{font-si
 <rect x="895" y="710" width="185" height="95" class="core"/><text x="987" y="752" text-anchor="middle" class="small">ZAPLECZE /</text><text x="987" y="775" text-anchor="middle" class="small">KOMUNIKACJA</text>
 <path d="M600 820 L600 855" stroke="#382f27" stroke-width="5"/><path d="M585 842 L600 860 L615 842" fill="none" stroke="#382f27" stroke-width="5"/>
 <text x="600" y="892" text-anchor="middle" class="small">STRONA ULICY / WEJŚCIE GŁÓWNE — UKŁAD DO DOPRACOWANIA</text>
+<!-- Drzwi z galerii do każdego pokoju: czerwone znaczniki progów -->
+<g stroke="#a24d43" stroke-width="8" stroke-linecap="round">
+ <path d="M245 245 V260 M500 245 V260 M755 245 V260"/>
+ <path d="M255 375 H285 M255 595 H285 M915 375 H945 M915 595 H945"/>
+ <path d="M245 680 V710 M500 680 V710 M755 680 V710"/>
+ <!-- Przejścia pomiędzy pokojami w obrębie skrzydeł -->
+ <path d="M370 165 V205 M625 165 V205"/>
+ <path d="M370 735 V780 M625 735 V780"/>
+ <path d="M155 485 H215 M945 485 H1005"/>
+</g>
+<!-- Obwodowa trasa zwiedzania po galerii -->
+<path d="M310 275 H890 V665 H310 Z" fill="none" stroke="#a24d43" stroke-width="4" stroke-dasharray="12 9" opacity=".8"/>
+<path d="M870 265 l20 10 -20 10 M900 645 l-10 20 -10 -20 M330 675 l-20 -10 20 -10" fill="none" stroke="#a24d43" stroke-width="4"/>
+<text x="600" y="648" text-anchor="middle" class="small" fill="#8e4038">PRZYKŁADOWA TRASA PO GALERII</text>
+<text x="600" y="112" text-anchor="middle" class="small" fill="#8e4038">Czerwone znaczniki: przejścia między pokojami i wejścia z galerii</text>
 </svg>
