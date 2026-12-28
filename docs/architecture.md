@@ -427,3 +427,20 @@ Zatwierdzenie obejmuje przyjęty układ pięciu poziomów, rozdzielenie dwóch p
 Przekrój stanowi od tej chwili główny koncepcyjny punkt odniesienia do koordynacji elewacji frontowej i rzutów. Kolejne rysunki należy dopasowywać do wspólnego układu, a nie opracowywać niezależnie.
 
 Zatwierdzenie dotyczy koncepcji architektonicznej, nie projektu budowlanego ani wykonawczego. Wymiary, proporcje, konstrukcja, geometria schodów, wysokości użytkowe, dostępność i bezpieczeństwo wymagają dalszej weryfikacji przez uprawnionego projektanta. Decyzja pozostaje na gałęzi roboczej `draft/korytarze-i-klatka-schodowa`; nie oznacza scalenia z `main`.
+
+
+## 22. Koordynacja elewacji frontowej z zatwierdzonym przekrojem
+
+Po zatwierdzeniu koncepcji przekroju pionowego zaktualizowano elewację frontową, aby przedstawić tę samą zasadę bryły i podziału wysokościowego.
+
+Przyjęte rozwiązania:
+- dach mansardowy z wyraźnie zaznaczonymi dolnymi, stromymi połaciami i górną, łagodniejszą częścią;
+- lukarny doświetlające użytkowe poddasze;
+- pięć poziomów czytelnych w elewacji: parter, I, II i III piętro oraz poddasze;
+- powtarzalny rytm wysokich okien na kondygnacjach mieszkalnych;
+- zachowanie wcześniej zaakceptowanego charakteru fasady: spatynowany tynk, klasyczne detale, skromna bordowa markiza z napisem „Dom Cytatów”, reprezentacyjna brama i czerwony dywan;
+- brak adresu, numeru budynku i nazwy ulicy.
+
+Rysunek: [elewacja frontowa](rysunki/elewacja-frontowa.svg).
+
+Jest to koncepcyjna koordynacja widoku frontowego z przekrojem, a nie projekt techniczny. Wymiary, proporcje, konstrukcja dachu, parametry lukarn, osie i rzeczywiste wielkości otworów okiennych wymagają dalszej weryfikacji. Otwarty Dziedziniec Myśli pozostaje rozwiązaniem pokazanym w przekroju; elewacja frontowa nie przedstawia zadaszenia dziedzińca.
