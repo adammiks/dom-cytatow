@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1280" viewBox="0 0 1600 1280" role="img" aria-labelledby="title desc">
 <title id="title">Dom Cytatów — wariant skoordynowanego rzutu poddasza</title>
-<desc id="desc">Wariant do oceny: dziesięć pokoi poddasza w układzie zgodnym z typowym piętrem, ciągła galeria, zwarty dziedziniec, wydzielona klatka schodowa oraz osobno wydzielone kąciki wypoczynkowe pod skosami.</desc>
+<desc id="desc">Zatwierdzona koncepcja: dziesięć pokoi poddasza w układzie zgodnym z typowym piętrem, ciągła galeria, zwarty dziedziniec, wydzielona klatka schodowa oraz osobno wydzielone kąciki wypoczynkowe pod skosami.</desc>
 <style>
 text{font-family:Georgia,serif;fill:#302a24}.h{font-size:30px;font-weight:bold}.sub{font-size:17px;fill:#665b50}.room{fill:#f4eadb;stroke:#594b3b;stroke-width:4}.gallery{fill:#e9dfd0;stroke:#897762;stroke-width:3}.court{fill:#e1eadb;stroke:#53664f;stroke-width:3}.rn{font-size:19px;font-weight:bold}.sm{font-size:14px}.xs{font-size:12px}.stair{fill:#ddd1bf;stroke:#594b3b;stroke-width:4}.door{stroke:#986f4f;stroke-width:4;fill:none}.route{fill:none;stroke:#477c9a;stroke-width:5;stroke-dasharray:12 7}.slope{fill:none;stroke:#9b6b42;stroke-width:3;stroke-dasharray:9 7}.corr{fill:#f8f0df;stroke:#9b7958;stroke-width:3}
 </style>
 <rect width="1600" height="1280" fill="#faf7f0"/>
 <text x="800" y="42" text-anchor="middle" class="h">DOM CYTATÓW — RZUT PODDASZA</text>
-<text x="800" y="72" text-anchor="middle" class="sub">WARIANT DO OCENY • 10 pokoi • galeria obwodowa • wypoczynek pod skosami</text>
+<text x="800" y="72" text-anchor="middle" class="sub">ZATWIERDZONA KONCEPCJA • 10 pokoi • galeria obwodowa • wypoczynek pod skosami</text>
 <rect x="150" y="120" width="1300" height="900" fill="#fffdf8" stroke="#382f27" stroke-width="9"/>
 
 <!-- Rear wing: rooms 1, 2, 3 -->
@@ -163,5 +163,5 @@ text{font-family:Georgia,serif;fill:#302a24}.h{font-size:30px;font-weight:bold}.
 <text x="200" y="1169" class="sm">• Kąciki odróżniają się od reszty pokoju niskimi regałami/ażurowymi przegrodami, kolorystyką i dekoracją; parawany tylko tam, gdzie nie ograniczą przejść.</text>
 <text x="200" y="1191" class="sm">• Galeria, dziedziniec, klatka schodowa i cztery łączniki zachowują przyjętą koncepcję komunikacji.</text>
 <text x="200" y="1213" class="sm">• Skosy i lukarny są orientacyjne; wysokość użytkowa, ergonomia i konstrukcja dachu wymagają sprawdzenia na przekroju.</text>
-<text x="800" y="1255" text-anchor="middle" class="xs">WARIANT DO OCENY — NIE JEST PROJEKTEM BUDOWLANYM ANI POTWIERDZENIEM ZGODNOŚCI Z PRZEPISAMI</text>
+<text x="800" y="1255" text-anchor="middle" class="xs">ZATWIERDZONA KONCEPCJA — NIE JEST PROJEKTEM BUDOWLANYM ANI POTWIERDZENIEM ZGODNOŚCI Z PRZEPISAMI</text>
 </svg>
