@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1280" viewBox="0 0 1600 1280" role="img" aria-labelledby="title desc">
 <title id="title">Dom Cytatów — wariant skoordynowanego rzutu poddasza</title>
-<desc id="desc">Wariant do oceny: dziesięć pokoi poddasza w układzie zgodnym z typowym piętrem, ciągła galeria, zwarty dziedziniec, wydzielona klatka schodowa oraz kameralne strefy wypoczynkowe pod skosami.</desc>
+<desc id="desc">Wariant do oceny: dziesięć pokoi poddasza w układzie zgodnym z typowym piętrem, ciągła galeria, zwarty dziedziniec, wydzielona klatka schodowa oraz osobno wydzielone kąciki wypoczynkowe pod skosami.</desc>
 <style>
 text{font-family:Georgia,serif;fill:#302a24}.h{font-size:30px;font-weight:bold}.sub{font-size:17px;fill:#665b50}.room{fill:#f4eadb;stroke:#594b3b;stroke-width:4}.gallery{fill:#e9dfd0;stroke:#897762;stroke-width:3}.court{fill:#e1eadb;stroke:#53664f;stroke-width:3}.rn{font-size:19px;font-weight:bold}.sm{font-size:14px}.xs{font-size:12px}.stair{fill:#ddd1bf;stroke:#594b3b;stroke-width:4}.door{stroke:#986f4f;stroke-width:4;fill:none}.route{fill:none;stroke:#477c9a;stroke-width:5;stroke-dasharray:12 7}.slope{fill:none;stroke:#9b6b42;stroke-width:3;stroke-dasharray:9 7}.corr{fill:#f8f0df;stroke:#9b7958;stroke-width:3}
 </style>
@@ -92,16 +92,16 @@ text{font-family:Georgia,serif;fill:#302a24}.h{font-size:30px;font-weight:bold}.
 
 <!-- Recessed relaxation nooks beneath the roof slopes; low furniture only -->
 <g fill="#e5eee4" stroke="#71866e" stroke-width="2">
-  <rect x="205" y="145" width="270" height="42" rx="5"/>
-  <rect x="555" y="145" width="270" height="42" rx="5"/>
-  <rect x="905" y="145" width="270" height="42" rx="5"/>
+  <rect x="205" y="145" width="270" height="62" rx="5"/>
+  <rect x="555" y="145" width="270" height="62" rx="5"/>
+  <rect x="905" y="145" width="270" height="62" rx="5"/>
   <rect x="188" y="445" width="48" height="125" rx="5"/>
   <rect x="188" y="635" width="48" height="115" rx="5"/>
   <rect x="1364" y="445" width="48" height="125" rx="5"/>
   <rect x="1364" y="635" width="48" height="115" rx="5"/>
-  <rect x="205" y="860" width="270" height="42" rx="5"/>
-  <rect x="555" y="860" width="270" height="42" rx="5"/>
-  <rect x="905" y="860" width="270" height="42" rx="5"/>
+  <rect x="205" y="860" width="270" height="62" rx="5"/>
+  <rect x="555" y="860" width="270" height="62" rx="5"/>
+  <rect x="905" y="860" width="270" height="62" rx="5"/>
 </g>
 <g fill="#40533e" font-size="12" font-weight="bold" text-anchor="middle">
   <text x="340" y="171">KĄCIK WYPOCZYNKOWY</text>
@@ -114,6 +114,25 @@ text{font-family:Georgia,serif;fill:#302a24}.h{font-size:30px;font-weight:bold}.
   <text x="340" y="886">KĄCIK WYPOCZYNKOWY</text>
   <text x="690" y="886">KĄCIK WYPOCZYNKOWY</text>
   <text x="1040" y="886">KĄCIK WYPOCZYNKOWY</text>
+</g>
+
+<!-- Furniture symbols within the separately defined relaxation nooks: rug, low bookcase, seat and lamp -->
+<g stroke="#8b755c" stroke-width="2" fill="#d7c6aa">
+  <rect x="225" y="151" width="72" height="42" rx="4"/><rect x="575" y="151" width="72" height="42" rx="4"/><rect x="925" y="151" width="72" height="42" rx="4"/>
+  <rect x="225" y="866" width="72" height="42" rx="4"/><rect x="575" y="866" width="72" height="42" rx="4"/><rect x="925" y="866" width="72" height="42" rx="4"/>
+  <rect x="193" y="460" width="38" height="48" rx="4"/><rect x="193" y="650" width="38" height="48" rx="4"/>
+  <rect x="1369" y="460" width="38" height="48" rx="4"/><rect x="1369" y="650" width="38" height="48" rx="4"/>
+</g>
+<g fill="#71866e" stroke="#40533e" stroke-width="2">
+  <rect x="315" y="155" width="48" height="34" rx="7"/><rect x="665" y="155" width="48" height="34" rx="7"/><rect x="1015" y="155" width="48" height="34" rx="7"/>
+  <rect x="315" y="870" width="48" height="34" rx="7"/><rect x="665" y="870" width="48" height="34" rx="7"/><rect x="1015" y="870" width="48" height="34" rx="7"/>
+  <rect x="196" y="520" width="32" height="38" rx="7"/><rect x="196" y="710" width="32" height="34" rx="7"/>
+  <rect x="1372" y="520" width="32" height="38" rx="7"/><rect x="1372" y="710" width="32" height="34" rx="7"/>
+</g>
+<g fill="#c79b52" stroke="#765b32" stroke-width="2">
+  <circle cx="450" cy="170" r="7"/><circle cx="800" cy="170" r="7"/><circle cx="1150" cy="170" r="7"/>
+  <circle cx="450" cy="885" r="7"/><circle cx="800" cy="885" r="7"/><circle cx="1150" cy="885" r="7"/>
+  <circle cx="212" cy="580" r="7"/><circle cx="212" cy="750" r="7"/><circle cx="1388" cy="580" r="7"/><circle cx="1388" cy="750" r="7"/>
 </g>
 
 <!-- Roof slope zones shown as schematic dashed bands inside rooms -->
@@ -140,8 +159,8 @@ text{font-family:Georgia,serif;fill:#302a24}.h{font-size:30px;font-weight:bold}.
 <rect x="170" y="1070" width="1260" height="165" rx="8" fill="#f1eadf" stroke="#c8b9a5" stroke-width="2"/>
 <text x="200" y="1100" class="rn">ZAŁOŻENIA WARIANTU</text>
 <text x="200" y="1125" class="sm">• Dziesięć pokoi w układzie 3–2–2–3, zgodnym z zatwierdzonym układem typowego piętra.</text>
-<text x="200" y="1147" class="sm">• Każdy pokój ma kameralny kącik wypoczynkowy pod skosem, na niskie meble i spokojny odpoczynek.</text>
-<text x="200" y="1169" class="sm">• Główna strefa poruszania się i podstawowe wyposażenie pozostają w części o odpowiedniej wysokości.</text>
+<text x="200" y="1147" class="sm">• Każdy pokój ma osobno wydzielony kącik pod skosem: dywanik, miękkie siedzisko, niską biblioteczkę i subtelne światło.</text>
+<text x="200" y="1169" class="sm">• Kąciki odróżniają się od reszty pokoju niskimi regałami/ażurowymi przegrodami, kolorystyką i dekoracją; parawany tylko tam, gdzie nie ograniczą przejść.</text>
 <text x="200" y="1191" class="sm">• Galeria, dziedziniec, klatka schodowa i cztery łączniki zachowują przyjętą koncepcję komunikacji.</text>
 <text x="200" y="1213" class="sm">• Skosy i lukarny są orientacyjne; wysokość użytkowa, ergonomia i konstrukcja dachu wymagają sprawdzenia na przekroju.</text>
 <text x="800" y="1255" text-anchor="middle" class="xs">WARIANT DO OCENY — NIE JEST PROJEKTEM BUDOWLANYM ANI POTWIERDZENIEM ZGODNOŚCI Z PRZEPISAMI</text>
