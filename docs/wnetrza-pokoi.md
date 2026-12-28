@@ -86,3 +86,19 @@ Przykładowo pokój poświęcony miłości może mieć inną atmosferę niż pok
 - kominki nie będą standardowym wyposażeniem wszystkich pokoi; przewiduje się je wyłącznie w wybranych, najbardziej reprezentacyjnych wnętrzach. Kawiarnia Literacka została wskazana jako jedno z takich miejsc; ewentualne kolejne pokoje zostaną wybrane osobno.
 
 Wszystkie powyższe ustalenia mają charakter koncepcyjny. Rzeczywiste wymiary, drogi przejścia, dostępność, bezpieczeństwo mebli i drabinek, instalacje oraz wymagania przeciwpożarowe będą wymagały weryfikacji na dalszym etapie.
+
+
+## 8. Salon „Miłość” — wybrany obraz główny
+
+Dla salonu „Miłość” wybrano jako główne dzieło reprodukcję obrazu **„Pocałunek” (*Il Bacio*) Francesca Hayeza z 1859 roku**, należącego do najważniejszych dzieł włoskiego romantyzmu.
+
+Zaakceptowane założenia ekspozycji:
+- reprodukcja ma wiernie przedstawiać oryginalne dzieło, bez swobodnych przeróbek;
+- obraz ma być duży i efektowny, umieszczony na głównej ścianie salonu, tak aby był widoczny od wejścia;
+- oprawa: elegancka, złocona rama;
+- oświetlenie: ciepłe, dyskretne światło galeryjne, podkreślające obraz bez dominowania nad nim;
+- pozostałe dekoracje ścienne powinny pozostać oszczędne, aby nie konkurować z głównym dziełem.
+
+Wstępny kierunek kolorystyczny salonu łączy subtelną romantyczność z nastrojową głębią: kość słoniowa i ciepły krem, przygaszony pudrowy róż, burgund, ciemny orzech oraz akcenty starego złota i mosiądzu. Jest to kierunek aranżacyjny do dalszego rozwinięcia, a nie zatwierdzony jeszcze kompletny projekt wnętrza.
+
+**Status:** wybór obrazu głównego i podstawowe zasady jego ekspozycji zostały zatwierdzone. Pozostałe elementy aranżacji salonu „Miłość” będą ustalane osobno.
