@@ -131,3 +131,10 @@ Punkty odniesienia obejmują między innymi „Lalkę”, „Emancypantki” i �
 - Ostateczne nazwy i tematy pokoi na piętrach II oraz poddaszu. Programy parteru, I i III piętra są opisane w osobnych dokumentach.
 
 **Zasada pracy:** najpierw zatwierdzamy logiczny i spójny rzut całej kamienicy. Dopiero potem przenosimy go do HTML i SVG oraz projektujemy dekoracje wnętrz.
+
+
+### Pierwszy schemat przekroju pionowego
+
+Utworzono wstępny rysunek SVG: [docs/rysunki/przekroj-pionowy.svg](rysunki/przekroj-pionowy.svg). Pokazuje pięć poziomów użytkowych — parter, trzy piętra i poddasze — oraz otwarty ku niebu Dziedziniec Myśli, galerie obwodowe, przykładowy przebieg klatki schodowej i dach nad skrzydłami kamienicy.
+
+Rysunek ma charakter koncepcyjny. Wysokości kondygnacji, proporcje, konstrukcja stropów, dokładna geometria dachu oraz przebieg klatki schodowej nie są jeszcze ustalone technicznie. Schemat służy do sprawdzenia ogólnej spójności pionowej budynku i wymaga wspólnego omówienia przed zatwierdzeniem.
