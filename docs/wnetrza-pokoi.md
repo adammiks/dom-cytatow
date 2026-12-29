@@ -331,3 +331,14 @@ Utwór podejmuje temat miłości i bliskości rodzących się za pośrednictwem 
 Proponowany dział tematyczny: **„Miłość na odległość i w świecie cyfrowym”**.
 
 **Status:** tytuł został wskazany przez użytkownika do włączenia do kolekcji Salonu „Miłość”. Może być również powiązany z pokojami poświęconymi samotności i współczesnym relacjom.
+
+### Uzupełnienie kolekcji — Stendhal
+
+Do biblioteczki Salonu „Miłość” dodano dwa dzieła Stendhala:
+
+- **„Czerwone i czarne” — Stendhal** — powieść o namiętności, ambicji, dumie, społecznych aspiracjach i konflikcie między uczuciem a pragnieniem awansu. Wątek miłosny Juliana Sorela, jego relacje z panią de Rênal i Matyldą de La Mole ukazują różne oblicza miłości, uwikłanej w konwenanse, kalkulację i walkę o pozycję.
+- **„Pustelnia parmeńska” — Stendhal** — powieść o miłości, zauroczeniu, zazdrości i intrygach dworskich. Relacje Fabrycego del Dongo z Klelią Conti i innymi postaciami ukazują namiętność oraz pragnienie wolności w świecie politycznych przemian i społecznych ograniczeń.
+
+Oba utwory zostają włączone do działu **„Powieści światowe”** i poszerzają kolekcję o romantyczne, psychologiczne i społeczne ujęcie miłości w prozie Stendhala.
+
+**Status:** oba tytuły zostały wskazane przez użytkownika do włączenia do kolekcji Salonu „Miłość”.
