@@ -298,3 +298,14 @@ Do biblioteczki Salonu „Miłość” dodano następujące dzieła:
 Utwory te poszerzają kolekcję o miłość doświadczaną w warunkach historycznych, społecznych i obyczajowych przemian. Nie wszystkie przedstawiają uczucie jako spełnienie — pokazują również jego uwikłanie w ambicję, obowiązek, nierówności i trudne wybory.
 
 **Status:** wszystkie pięć dzieł zostało wskazanych przez użytkownika do włączenia do kolekcji Salonu „Miłość”.
+
+
+### Uzupełnienie kolekcji — miłość w cieniu historii
+
+Do biblioteczki Salonu „Miłość” dodano powieść **„Doktor Żywago” — Boris Pasternak**.
+
+Utwór opowiada o miłości Jurija Żywago i Lary na tle rewolucji, wojny, przemian społecznych i rozpadu dawnego porządku. Pokazuje uczucie wystawione na próbę przez historię, rozłąkę, obowiązek i dramatyczne wybory.
+
+Proponowany dział tematyczny: **„Miłość w cieniu historii”**.
+
+**Status:** tytuł został wskazany przez użytkownika do włączenia do kolekcji Salonu „Miłość”.
