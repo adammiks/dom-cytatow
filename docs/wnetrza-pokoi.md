@@ -87,7 +87,6 @@ Przykładowo pokój poświęcony miłości może mieć inną atmosferę niż pok
 
 Wszystkie powyższe ustalenia mają charakter koncepcyjny. Rzeczywiste wymiary, drogi przejścia, dostępność, bezpieczeństwo mebli i drabinek, instalacje oraz wymagania przeciwpożarowe będą wymagały weryfikacji na dalszym etapie.
 
-
 ## 8. Salon „Miłość” — wybrany obraz główny
 
 Dla salonu „Miłość” wybrano jako główne dzieło reprodukcję obrazu **„Pocałunek” (*Il Bacio*) Francesca Hayeza z 1859 roku**, należącego do najważniejszych dzieł włoskiego romantyzmu.
@@ -102,7 +101,6 @@ Zaakceptowane założenia ekspozycji:
 Wstępny kierunek kolorystyczny salonu łączy subtelną romantyczność z nastrojową głębią: kość słoniowa i ciepły krem, przygaszony pudrowy róż, burgund, ciemny orzech oraz akcenty starego złota i mosiądzu. Jest to kierunek aranżacyjny do dalszego rozwinięcia, a nie zatwierdzony jeszcze kompletny projekt wnętrza.
 
 **Status:** wybór obrazu głównego i podstawowe zasady jego ekspozycji zostały zatwierdzone. Pozostałe elementy aranżacji salonu „Miłość” będą ustalane osobno.
-
 
 ## 9. Salon „Miłość” — biblioteczka i kierunek kolekcji
 
@@ -120,18 +118,17 @@ Zaakceptowane założenia aranżacyjne:
 Kolekcja ma obejmować literaturę polską i światową, w tym światową literaturę w polskich tłumaczeniach. Wskazani autorzy i obszary zbiorów:
 
 - **Polska klasyka:** Adam Mickiewicz, Juliusz Słowacki, Bolesław Prus, Maria Dąbrowska.
-  - **„Manon Lescaut” — Antoine François Prévost (Abbé Prévost)** — powieść o namiętności, pożądaniu, zazdrości, wierności, zdradzie i tragicznych wyborach podejmowanych pod wpływem miłości.
   - **„Nad Niemnem” — Eliza Orzeszkowa** — miłość, pamięć, tęsknota, wierność, więzi międzypokoleniowe oraz uczucie wyrastające ze wspólnych wartości i doświadczeń.
   - **„Chłopi” — Władysław Stanisław Reymont** — miłość i namiętność, małżeństwo, zazdrość, pożądanie, konflikty rodzinne oraz napięcie między osobistymi uczuciami a obyczajem i presją społeczności.
   - W dorobku Bolesława Prusa szczególnie uwzględnia się także **„Emancypantki”** — powieść o niezależności kobiet, edukacji, pracy, relacjach uczuciowych, małżeństwie i społecznych oczekiwaniach wobec kobiet.
 - **Powieści światowe:** Jane Austen, Lew Tołstoj, Emily Brontë, Charlotte Brontë, Victor Hugo.
+  - **„Manon Lescaut” — Antoine François Prévost (Abbé Prévost)** — powieść francuska o namiętności, pożądaniu, zazdrości, wierności, zdradzie i tragicznych wyborach podejmowanych pod wpływem miłości.
 - **Dramat:** William Shakespeare.
 - **Poezja miłosna polska i zagraniczna:** Wisława Szymborska, Maria Pawlikowska-Jasnorzewska oraz inni poeci i poetki, których utwory tematycznie pasują do kolekcji.
 
 Powyższe nazwiska wyznaczają zatwierdzony kierunek doboru zbiorów. Konkretne tytuły, wydania, przekłady i układ tematyczny półek zostaną opracowane w osobnym etapie. Kolekcja ma być rzeczywistym, merytorycznie dobranym księgozbiorem, a nie dekoracją z przypadkowych książek.
 
 **Status:** zatwierdzono koncepcję biblioteczki zajmującej całą ścianę oraz wskazany zestaw autorów i obszarów literackich. Szczegółowy katalog książek pozostaje do przygotowania.
-
 
 ### Uzupełnienie kolekcji — opowieści o miłości i tęsknocie
 
@@ -144,7 +141,6 @@ Do księgozbioru salonu „Miłość” dopisano następujące tytuły i tradycj
 
 Pozycje te tworzą proponowany dział tematyczny **„Miłość, tęsknota i opowieści Orientu”**. Konkretne wydania, przekłady i dobór poszczególnych tekstów zostaną ustalone podczas opracowywania katalogu. Tytuły i kierunek tego uzupełnienia zostały wskazane przez użytkownika do włączenia do kolekcji.
 
-
 ### Uzupełnienie kolekcji — miłość poza schematami
 
 Do biblioteczki salonu „Miłość” dodano powieść **„Ptasiek” Williama Whartona**.
@@ -152,8 +148,6 @@ Do biblioteczki salonu „Miłość” dodano powieść **„Ptasiek” Williama
 Książka zostaje przypisana do osobnego działu tematycznego **„Miłość poza schematami — bliskość, zrozumienie, akceptacja”**. Dział ten poszerza rozumienie miłości poza relację romantyczną: obejmuje także przyjaźń, empatię, akceptację odmienności, troskę oraz próbę zrozumienia wewnętrznego świata drugiego człowieka.
 
 **„Ptasiek”** jest wskazany jako konkretny tytuł otwierający ten dział. Kolejne książki można będzie dobierać później, kierując się tymi motywami.
-
-
 
 ### Uzupełnienie kolekcji — klasyczne powieści o miłości
 
@@ -166,7 +160,6 @@ Obie powieści należą do klasycznego trzonu kolekcji i pokazują miłość jak
 
 **Status:** wskazane tytuły zostały dodane do kolekcji salonu „Miłość”; szczegółowy katalog wydań i przekładów pozostaje do opracowania.
 
-
 ### Uzupełnienie kolekcji — klasyczne powieści o miłości
 
 Do głównego zbioru powieściowego salonu „Miłość” dodano dwa konkretne tytuły:
@@ -176,7 +169,6 @@ Do głównego zbioru powieściowego salonu „Miłość” dodano dwa konkretne 
 
 Obie powieści należą do głównej kolekcji literackiej salonu i poszerzają jej klasyczny nurt. Nie są przypisywane do działu „Miłość poza schematami”.
 
-
 ### Uzupełnienie kolekcji — Dostojewski i „Łagodna”
 
 Do kolekcji salonu „Miłość” dodano konkretny tytuł **„Łagodna” — Fiodor Dostojewski**.
@@ -184,7 +176,6 @@ Do kolekcji salonu „Miłość” dodano konkretny tytuł **„Łagodna” — 
 Utwór zostaje przypisany do proponowanego działu **„Miłość, która nie daje spokoju”**. Reprezentuje motywy dumy, milczenia, niezrozumienia, samotności, cierpienia oraz trudności w okazywaniu i przyjmowaniu uczuć.
 
 Dział ten może skupiać utwory o miłości niespełnionej, trudnej i tragicznej. „Łagodna” jest pierwszym zapisanym tu tytułem; kolejne pozycje będą dobierane osobno.
-
 
 ### Uzupełnienie kolekcji — współczesne romanse i popularne nowości
 
@@ -203,7 +194,6 @@ Kolekcję salonu „Miłość” poszerzono o współczesną literaturę obyczaj
 Nowości i popularne tytuły będą stanowiły żywą, aktualizowaną część biblioteczki, uzupełniając klasykę i literaturę o trwałej wartości. Przy doborze wydań należy sprawdzać dostępność polskich przekładów oraz aktualne dane bibliograficzne. W przypadku dark romance i innych utworów podejmujących trudne lub intensywne tematy kolekcja powinna zawierać rzetelne oznaczenia treści i informacje o zalecanej dojrzałości czytelnika. Umieszczenie książki w zbiorze ma charakter literacki i informacyjny, nie oznacza aprobaty dla przedstawionych w niej zachowań.
 
 **Status:** wskazane tytuły, autorzy i kierunki zostały dodane do koncepcji kolekcji salonu „Miłość”. Szczegółowy katalog wydań, przekładów i kolejnych popularnych serii będzie rozwijany osobno.
-
 
 ## 10. Wydzielony gabinet literatury erotycznej w Salonie „Miłość”
 
@@ -230,7 +220,6 @@ Kolekcja ma obejmować literaturę erotyczną i zmysłową, poezję, klasykę or
 
 **Do dalszego ustalenia:** ostateczna nazwa, dokładna forma wydzielenia przestrzeni, lista autorów i tytułów, sposób oznaczenia kolekcji oraz zasady dostępu i prezentacji treści. Gabinet pozostaje częścią Salonu „Miłość”, a nie osobnym pokojem w układzie architektonicznym kamienicy.
 
-
 ### Uzupełnienie Gabinetu Erosa — mitologie i opowieści o miłości
 
 Do programu księgozbioru Gabinetu Erosa włączono **mitologie** jako równorzędny, ważny nurt kolekcji. Mitologiczne opowieści będą prezentować miłość, pożądanie, piękno, zazdrość, uwodzenie, namiętność i przemianę jako tematy obecne w kulturach różnych epok.
@@ -244,7 +233,6 @@ Mitologia będzie sąsiadować z literaturą erotyczną i zmysłową, ale zachow
 
 **Status:** włączenie mitologii do koncepcji Gabinetu Erosa zostało zaakceptowane. Szczegółowy dobór tradycji i książek pozostaje do opracowania.
 
-
 ### Uzupełnienie Gabinetu Erosa — poezja Safony
 
 Do księgozbioru Gabinetu Erosa włączono **poezję Safony** — zachowane fragmenty jej twórczości oraz współczesne wydania i przekłady.
@@ -254,3 +242,14 @@ Poezja Safony wnosi do kolekcji liryczny, osobisty wymiar miłości: pragnienie,
 Przy wyborze wydań należy uwzględnić różne przekłady i opracowania, pamiętając, że twórczość Safony zachowała się w dużej mierze we fragmentach.
 
 **Status:** poezja Safony została wskazana do włączenia do kolekcji Gabinetu Erosa; konkretne wydania i przekłady zostaną wybrane przy opracowywaniu katalogu.
+
+### Uzupełnienie kolekcji — „Carmen” w literaturze i operze
+
+Do kolekcji Salonu „Miłość” dodano literacką i operową odsłonę historii **„Carmen”**:
+
+- **„Carmen” — Prosper Mérimée** — nowela z 1845 roku, literacka podstawa późniejszego libretta opery. Opowieść podejmuje tematy namiętności, wolności, zazdrości, pożądania, niezależności i tragicznych konsekwencji uczuciowego uwikłania.
+- **„Carmen” — Georges Bizet** — opera z librettem Henri’ego Meilhaca i Ludovica Halévy’ego, opartym na noweli Mériméego. Włączenie opery pozwoli pokazać, jak historia literacka zyskała odrębną interpretację muzyczną i sceniczną.
+
+Oba dzieła warto prezentować jako powiązany zestaw: **nowela i jej operowa adaptacja**. W kolekcji mogą znaleźć się wydania tekstu Mériméego, libretto oraz materiały przybliżające operę Bizeta.
+
+**Status:** użytkownik zaakceptował włączenie obu dzieł do kolekcji Salonu „Miłość”. Szczegółowy dobór wydań i materiałów operowych pozostaje do opracowania.
