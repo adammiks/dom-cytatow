@@ -425,3 +425,15 @@ Do biblioteczki Salonu „Miłość” dodano dwa współczesne utwory:
 Oba tytuły zostają włączone do nurtu **współczesnych powieści o miłości i relacjach**.
 
 **Status:** oba tytuły zostały wskazane przez użytkownika do włączenia do kolekcji Salonu „Miłość”.
+
+
+### Uzupełnienie kolekcji — współczesny romans historyczny i cykle kostiumowe
+
+Do biblioteczki Salonu „Miłość” dodano dwa tytuły otwierające miejsce dla popularnych cykli romansowych osadzonych w realiach historycznych:
+
+- **„Obca” — Diana Gabaldon** (cykl *Outlander*) — romans historyczny z elementem podróży w czasie. Claire, powojenna pielęgniarka, trafia do XVIII-wiecznej Szkocji i zakochuje się w Jamiem Fraserze. Cykl łączy miłość, przygodę, historię, lojalność i próbę odnalezienia się w obcej epoce.
+- **„Mój książę” — Julia Quinn** (cykl *Bridgertonowie*) — romans historyczny osadzony w epoce regencji w Londynie, opowiadający o udawanym narzeczeństwie Daphne Bridgerton i księcia Hastings. Utwór łączy uczucie, konwenanse, humor i społeczne reguły świata arystokracji.
+
+Oba tytuły zostają włączone do nurtu **współczesnych romansów historycznych**. W przypadku cykli kolejne tomy mogą być dodawane osobno, z zachowaniem rozróżnienia między konkretnymi książkami a całymi seriami.
+
+**Status:** oba tytuły zostały wskazane przez użytkownika do włączenia do kolekcji Salonu „Miłość”.
