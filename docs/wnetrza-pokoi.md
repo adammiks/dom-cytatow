@@ -372,3 +372,14 @@ Utwór opowiada o miłości, niezależności, godności, trudnych wyborach i pos
 Proponowany dział tematyczny: **„Miłość, niezależność i godność”**.
 
 **Status:** tytuł został wskazany przez użytkownika do włączenia do kolekcji Salonu „Miłość”.
+
+
+### Uzupełnienie kolekcji — Adam Mickiewicz, „Lilije”
+
+Do biblioteczki Salonu „Miłość” dodano balladę **„Lilije” — Adam Mickiewicz**.
+
+Utwór zostaje przypisany do działu **„Miłość, zdrada i tragiczne konsekwencje”**. Ballada podejmuje motywy zdrady małżeńskiej, zbrodni, winy, lęku, tajemnicy oraz nieuchronności kary. Pokazuje mroczną stronę relacji i konsekwencje złamania przysięgi.
+
+Z utworem wiąże się rozpoznawalny wers: „Zbrodnia to niesłychana, pani zabiła pana”.
+
+**Status:** tytuł został wskazany przez użytkownika do włączenia do kolekcji Salonu „Miłość”.
