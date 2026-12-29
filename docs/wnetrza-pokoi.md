@@ -272,3 +272,12 @@ Do biblioteczki Salonu „Miłość” dodano dwa dzieła literatury światowej:
 - **„Wichrowe Wzgórza” — Emily Brontë** — powieść o gwałtownej i destrukcyjnej relacji Catherine Earnshaw i Heathcliffa, podejmująca motywy namiętności, obsesji, tęsknoty, zazdrości i cierpienia. Utwór zostaje przypisany do działu **„Miłość namiętna, mroczna i tragiczna”**.
 
 Obie pozycje zostały wskazane i zaakceptowane przez użytkownika do włączenia do kolekcji.
+
+### Uzupełnienie kolekcji — miłość, konflikt i konwenanse
+
+Do biblioteczki Salonu „Miłość” dodano dwa dzieła literatury polskiej:
+
+- **„Zemsta” — Aleksander Fredro** — komedia, w której miłość Wacława i Klary rozwija się mimo konfliktu zwaśnionych rodzin. Utwór łączy temat uczucia z komizmem, intrygą, uporem i pojednaniem. Zostaje przypisany do działu **„Miłość, która pokonuje podziały”**.
+- **„Moralność pani Dulskiej” — Gabriela Zapolska** — dramat ukazujący relację Zbyszka i Hanki na tle nierówności społecznych, zależności, pozorów moralności i mieszczańskiej hipokryzji. Utwór zostaje przypisany do działu **„Miłość, namiętność i społeczne konwenanse”**.
+
+Obie pozycje zostały zaakceptowane przez użytkownika do włączenia do kolekcji Salonu „Miłość”.
