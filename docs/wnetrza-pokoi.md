@@ -401,3 +401,15 @@ Do biblioteczki Salonu „Miłość” dodano powieść **„Przeminęło z wiat
 Utwór zostaje przypisany do działu **„Miłość w czasie wojny i wielkich przemian”**. Historia Scarlett O’Hary rozgrywa się w okresie wojny secesyjnej i jej następstw. Powieść podejmuje motywy namiętności, miłości, ambicji, straty, przetrwania, przemiany społecznej oraz przywiązania do świata, który bezpowrotnie odchodzi.
 
 **Status:** tytuł został wskazany przez użytkownika do włączenia do kolekcji Salonu „Miłość”.
+
+
+### Uzupełnienie kolekcji — współczesne powieści o relacjach
+
+Do biblioteczki Salonu „Miłość” dodano dwa współczesne utwory:
+
+- **„Jeden dzień” — David Nicholls** — historia Emmy i Dextera, których losy śledzimy przez dwadzieścia lat, za każdym razem tego samego dnia roku, 15 lipca. Powieść podejmuje motywy przyjaźni, miłości, upływu czasu, dojrzewania i zmienności relacji.
+- **„Normalni ludzie” — Sally Rooney** — współczesny portret skomplikowanej relacji Marianne i Connella, rozwijającej się od czasów licealnych po studia w Dublinie. Utwór podejmuje tematy bliskości, różnic społecznych, komunikacji, niepewności i emocjonalnego dojrzewania.
+
+Oba tytuły zostają włączone do nurtu **współczesnych powieści o miłości i relacjach**. „Jeden dzień” Davida Nichollsa jest odrębnym utworem od „Jeden dzień w grudniu” Josie Silver, już uwzględnionego w kolekcji.
+
+**Status:** oba tytuły zostały wskazane przez użytkownika do włączenia do kolekcji Salonu „Miłość”.
