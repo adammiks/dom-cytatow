@@ -362,3 +362,13 @@ Do biblioteczki Salonu „Miłość” dodano trzy kolejne utwory:
 - **„W pustyni i w puszczy” — Henryk Sienkiewicz** — powieść przygodowa, w której ważne są także więź, przywiązanie, troska, lojalność i odpowiedzialność za drugiego człowieka. Zostaje uwzględniona w kolekcji jako szersza opowieść o bliskości i więziach, a nie jako typowa powieść romantyczna.
 
 **Status:** trzy tytuły zostały wskazane przez użytkownika do włączenia do kolekcji Salonu „Miłość”. W przypadku „W pustyni i w puszczy” zaznacza się przygodowy charakter utworu i pośredni, a nie pierwszoplanowy wymiar tematyki miłości.
+
+### Uzupełnienie kolekcji — Charlotte Brontë
+
+Do biblioteczki Salonu „Miłość” dodano powieść **„Dziwne losy Jane Eyre” — Charlotte Brontë**.
+
+Utwór opowiada o miłości, niezależności, godności, trudnych wyborach i poszukiwaniu bliskości. Historia Jane i pana Rochestera pokazuje uczucie wystawione na próbę przez tajemnice, różnice społeczne oraz konieczność zachowania własnych zasad i szacunku do siebie.
+
+Proponowany dział tematyczny: **„Miłość, niezależność i godność”**.
+
+**Status:** tytuł został wskazany przez użytkownika do włączenia do kolekcji Salonu „Miłość”.
