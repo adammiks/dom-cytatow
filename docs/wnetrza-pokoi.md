@@ -120,6 +120,7 @@ Zaakceptowane założenia aranżacyjne:
 Kolekcja ma obejmować literaturę polską i światową, w tym światową literaturę w polskich tłumaczeniach. Wskazani autorzy i obszary zbiorów:
 
 - **Polska klasyka:** Adam Mickiewicz, Juliusz Słowacki, Bolesław Prus, Maria Dąbrowska.
+  - **„Manon Lescaut” — Antoine François Prévost (Abbé Prévost)** — powieść o namiętności, pożądaniu, zazdrości, wierności, zdradzie i tragicznych wyborach podejmowanych pod wpływem miłości.
   - **„Nad Niemnem” — Eliza Orzeszkowa** — miłość, pamięć, tęsknota, wierność, więzi międzypokoleniowe oraz uczucie wyrastające ze wspólnych wartości i doświadczeń.
   - **„Chłopi” — Władysław Stanisław Reymont** — miłość i namiętność, małżeństwo, zazdrość, pożądanie, konflikty rodzinne oraz napięcie między osobistymi uczuciami a obyczajem i presją społeczności.
   - W dorobku Bolesława Prusa szczególnie uwzględnia się także **„Emancypantki”** — powieść o niezależności kobiet, edukacji, pracy, relacjach uczuciowych, małżeństwie i społecznych oczekiwaniach wobec kobiet.
