@@ -383,3 +383,12 @@ Utwór zostaje przypisany do działu **„Miłość, zdrada i tragiczne konsekwe
 Z utworem wiąże się rozpoznawalny wers: „Zbrodnia to niesłychana, pani zabiła pana”.
 
 **Status:** tytuł został wskazany przez użytkownika do włączenia do kolekcji Salonu „Miłość”.
+
+
+### Uzupełnienie kolekcji — Gabriel García Márquez, „Miłość w czasach zarazy”
+
+Do biblioteczki Salonu „Miłość” dodano powieść **„Miłość w czasach zarazy” — Gabriel García Márquez** (wydana w 1985 roku). Do kolekcji włączamy polskie wydanie w przekładzie **Carlosa Marrodána**.
+
+Utwór zostaje przypisany do działu **„Miłość, która trwa — czas, tęsknota i cierpliwość”**. Opowieść o Florentinie Arizie i Ferminie Dazie podejmuje motywy wieloletniego oczekiwania, pamięci, wierności własnemu uczuciu, przemijania oraz różnych postaci miłości.
+
+**Status:** tytuł został wskazany przez użytkownika do włączenia do kolekcji Salonu „Miłość”.
