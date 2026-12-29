@@ -309,3 +309,14 @@ Utwór opowiada o miłości Jurija Żywago i Lary na tle rewolucji, wojny, przem
 Proponowany dział tematyczny: **„Miłość w cieniu historii”**.
 
 **Status:** tytuł został wskazany przez użytkownika do włączenia do kolekcji Salonu „Miłość”.
+
+
+### Uzupełnienie kolekcji — miłość w czasie wojny
+
+Do biblioteczki Salonu „Miłość” dodano powieść **„Wojna i pokój” — Lew Tołstoj**.
+
+Wielowątkowa powieść ukazuje miłość, małżeństwo, przywiązanie, dojrzewanie emocjonalne i przemiany bohaterów na tle wojen napoleońskich. Ważne wątki uczuciowe obejmują między innymi relacje Nataszy Rostowej z Andrzejem Bołkońskim i Pierre'em Bezuchowem, a także miłość i życie rodzinne innych bohaterów.
+
+Proponowany dział tematyczny: **„Miłość w czasie wojny i wielkich przemian”**.
+
+**Status:** tytuł został wskazany przez użytkownika do włączenia do kolekcji Salonu „Miłość”.
