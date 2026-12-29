@@ -413,3 +413,15 @@ Do biblioteczki Salonu „Miłość” dodano dwa współczesne utwory:
 Oba tytuły zostają włączone do nurtu **współczesnych powieści o miłości i relacjach**. „Jeden dzień” Davida Nichollsa jest odrębnym utworem od „Jeden dzień w grudniu” Josie Silver, już uwzględnionego w kolekcji.
 
 **Status:** oba tytuły zostały wskazane przez użytkownika do włączenia do kolekcji Salonu „Miłość”.
+
+
+### Uzupełnienie kolekcji — współczesne powieści o miłości i bliskości
+
+Do biblioteczki Salonu „Miłość” dodano dwa współczesne utwory:
+
+- **„Zanim się pojawiłeś” — Jojo Moyes** — historia Lou Clark, która podejmuje pracę jako opiekunka Willa Traynora, sparaliżowanego po wypadku. Powieść podejmuje tematy bliskości, troski, przemiany, miłości, autonomii i trudnych wyborów życiowych.
+- **„Tamte dni, tamte noce” — André Aciman** — opowieść o intensywnym zauroczeniu Elia i Olivera podczas lata we Włoszech. Utwór podejmuje motywy pierwszej miłości, pożądania, odkrywania siebie, pamięci i tęsknoty.
+
+Oba tytuły zostają włączone do nurtu **współczesnych powieści o miłości i relacjach**.
+
+**Status:** oba tytuły zostały wskazane przez użytkownika do włączenia do kolekcji Salonu „Miłość”.
