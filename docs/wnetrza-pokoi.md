@@ -437,3 +437,6 @@ Do biblioteczki Salonu „Miłość” dodano dwa tytuły otwierające miejsce d
 Oba tytuły zostają włączone do nurtu **współczesnych romansów historycznych**. W przypadku cykli kolejne tomy mogą być dodawane osobno, z zachowaniem rozróżnienia między konkretnymi książkami a całymi seriami.
 
 **Status:** oba tytuły zostały wskazane przez użytkownika do włączenia do kolekcji Salonu „Miłość”.
+
+
+- **„Wiek niewinności” — Edith Wharton** — klasyczna powieść nagrodzona Pulitzerem, osadzona w nowojorskiej socjecie lat siedemdziesiątych XIX wieku. Opowiada o uczuciu Newlanda Archera do Ellen Olenskiej, wystawionym na próbę przez konwenanse, społeczną hipokryzję i ograniczenia obyczajowe. Tytuł trafia do nurtu **miłości, namiętności i społecznych konwenansów**.
