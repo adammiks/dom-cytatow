@@ -392,3 +392,12 @@ Do biblioteczki Salonu „Miłość” dodano powieść **„Miłość w czasach
 Utwór zostaje przypisany do działu **„Miłość, która trwa — czas, tęsknota i cierpliwość”**. Opowieść o Florentinie Arizie i Ferminie Dazie podejmuje motywy wieloletniego oczekiwania, pamięci, wierności własnemu uczuciu, przemijania oraz różnych postaci miłości.
 
 **Status:** tytuł został wskazany przez użytkownika do włączenia do kolekcji Salonu „Miłość”.
+
+
+### Uzupełnienie kolekcji — Margaret Mitchell, „Przeminęło z wiatrem”
+
+Do biblioteczki Salonu „Miłość” dodano powieść **„Przeminęło z wiatrem” — Margaret Mitchell**, wydaną w 1936 roku.
+
+Utwór zostaje przypisany do działu **„Miłość w czasie wojny i wielkich przemian”**. Historia Scarlett O’Hary rozgrywa się w okresie wojny secesyjnej i jej następstw. Powieść podejmuje motywy namiętności, miłości, ambicji, straty, przetrwania, przemiany społecznej oraz przywiązania do świata, który bezpowrotnie odchodzi.
+
+**Status:** tytuł został wskazany przez użytkownika do włączenia do kolekcji Salonu „Miłość”.
