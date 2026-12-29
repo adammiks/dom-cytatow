@@ -253,3 +253,13 @@ Do kolekcji Salonu „Miłość” dodano literacką i operową odsłonę histor
 Oba dzieła warto prezentować jako powiązany zestaw: **nowela i jej operowa adaptacja**. W kolekcji mogą znaleźć się wydania tekstu Mériméego, libretto oraz materiały przybliżające operę Bizeta.
 
 **Status:** użytkownik zaakceptował włączenie obu dzieł do kolekcji Salonu „Miłość”. Szczegółowy dobór wydań i materiałów operowych pozostaje do opracowania.
+
+
+### Uzupełnienie kolekcji — Shakespeare i mitologia Parandowskiego
+
+Do kolekcji Salonu „Miłość” dopisano dwa konkretne dzieła:
+
+- **„Romeo i Julia” — William Shakespeare** — dramat o miłości dwojga młodych ludzi, konflikcie rodów, namiętności, lojalności i tragicznych skutkach podziałów oraz uprzedzeń.
+- **„Mitologia. Wierzenia i podania Greków i Rzymian” — Jan Parandowski** — klasyczne opracowanie mitologii greckiej i rzymskiej, obejmujące również opowieści o Erosie, Psyche, Afrodycie i innych postaciach oraz historiach związanych z miłością, pięknem i pożądaniem. Książka zostaje uwzględniona w mitologicznym nurcie kolekcji Gabinetu Erosa.
+
+**Status:** oba tytuły zostały wskazane przez użytkownika do włączenia do kolekcji.
