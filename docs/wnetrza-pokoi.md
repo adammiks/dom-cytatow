@@ -281,3 +281,20 @@ Do biblioteczki Salonu „Miłość” dodano dwa dzieła literatury polskiej:
 - **„Moralność pani Dulskiej” — Gabriela Zapolska** — dramat ukazujący relację Zbyszka i Hanki na tle nierówności społecznych, zależności, pozorów moralności i mieszczańskiej hipokryzji. Utwór zostaje przypisany do działu **„Miłość, namiętność i społeczne konwenanse”**.
 
 Obie pozycje zostały zaakceptowane przez użytkownika do włączenia do kolekcji Salonu „Miłość”.
+
+### Uzupełnienie kolekcji — miłość w świecie historii i przemian społecznych
+
+Do biblioteczki Salonu „Miłość” dodano następujące dzieła:
+
+**Henryk Sienkiewicz — Trylogia:**
+- **„Ogniem i mieczem”** — miłość Heleny i Jana Skrzetuskiego, wystawiona na próbę przez wojnę, porwanie, rozłąkę i niebezpieczeństwa.
+- **„Potop”** — uczucie Andrzeja Kmicica i Oleńki Billewiczówny, związane z przemianą bohatera, winą, wiernością i odzyskiwaniem zaufania.
+- **„Pan Wołodyjowski”** — miłość Michała Wołodyjowskiego i Basi, a także tragiczny wątek uczucia Ketlinga i Krzysi.
+
+**Władysław Stanisław Reymont:**
+- **„Ziemia obiecana”** — relacje uczuciowe i małżeńskie uwikłane w ambicję, pieniądze, karierę oraz bezwzględne realia świata przemysłowego.
+- **„Komediantka”** — miłość, zauroczenie i rozczarowanie na tle życia teatralnego, marzeń o karierze oraz konfliktu między pragnieniami a rzeczywistością.
+
+Utwory te poszerzają kolekcję o miłość doświadczaną w warunkach historycznych, społecznych i obyczajowych przemian. Nie wszystkie przedstawiają uczucie jako spełnienie — pokazują również jego uwikłanie w ambicję, obowiązek, nierówności i trudne wybory.
+
+**Status:** wszystkie pięć dzieł zostało wskazanych przez użytkownika do włączenia do kolekcji Salonu „Miłość”.
