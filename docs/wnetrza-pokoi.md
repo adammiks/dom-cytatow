@@ -320,3 +320,14 @@ Wielowątkowa powieść ukazuje miłość, małżeństwo, przywiązanie, dojrzew
 Proponowany dział tematyczny: **„Miłość w czasie wojny i wielkich przemian”**.
 
 **Status:** tytuł został wskazany przez użytkownika do włączenia do kolekcji Salonu „Miłość”.
+
+
+### Uzupełnienie kolekcji — miłość na odległość i w świecie cyfrowym
+
+Do biblioteczki Salonu „Miłość” dodano powieść **„Samotność w sieci” — Janusz Leon Wiśniewski**.
+
+Utwór podejmuje temat miłości i bliskości rodzących się za pośrednictwem internetu, samotności, tęsknoty, idealizacji drugiej osoby oraz trudności w budowaniu relacji na odległość.
+
+Proponowany dział tematyczny: **„Miłość na odległość i w świecie cyfrowym”**.
+
+**Status:** tytuł został wskazany przez użytkownika do włączenia do kolekcji Salonu „Miłość”. Może być również powiązany z pokojami poświęconymi samotności i współczesnym relacjom.
