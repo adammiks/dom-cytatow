@@ -263,3 +263,12 @@ Do kolekcji Salonu „Miłość” dopisano dwa konkretne dzieła:
 - **„Mitologia. Wierzenia i podania Greków i Rzymian” — Jan Parandowski** — klasyczne opracowanie mitologii greckiej i rzymskiej, obejmujące również opowieści o Erosie, Psyche, Afrodycie i innych postaciach oraz historiach związanych z miłością, pięknem i pożądaniem. Książka zostaje uwzględniona w mitologicznym nurcie kolekcji Gabinetu Erosa.
 
 **Status:** oba tytuły zostały wskazane przez użytkownika do włączenia do kolekcji.
+
+### Uzupełnienie kolekcji — miłość, duma i namiętność
+
+Do biblioteczki Salonu „Miłość” dodano dwa dzieła literatury światowej:
+
+- **„Duma i uprzedzenie” — Jane Austen** — powieść o uczuciu Elizabeth Bennet i pana Darcy’ego, które rozwija się mimo dumy, uprzedzeń, błędnych ocen i różnic społecznych. Utwór zostaje przypisany do działu **„Miłość, która dojrzewa — od uprzedzenia do zrozumienia”**.
+- **„Wichrowe Wzgórza” — Emily Brontë** — powieść o gwałtownej i destrukcyjnej relacji Catherine Earnshaw i Heathcliffa, podejmująca motywy namiętności, obsesji, tęsknoty, zazdrości i cierpienia. Utwór zostaje przypisany do działu **„Miłość namiętna, mroczna i tragiczna”**.
+
+Obie pozycje zostały wskazane i zaakceptowane przez użytkownika do włączenia do kolekcji.
