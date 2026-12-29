@@ -352,3 +352,13 @@ Utwór pokazuje różne etapy dojrzewania uczuciowego Davida: młodzieńcze zaur
 Tytuł zostaje włączony do działu **„Powieści światowe”**.
 
 **Status:** tytuł został wskazany przez użytkownika do włączenia do kolekcji Salonu „Miłość”.
+
+### Uzupełnienie kolekcji — kolejne polskie i światowe powieści
+
+Do biblioteczki Salonu „Miłość” dodano trzy kolejne utwory:
+
+- **„Jørgen Stein” — Jacob Paludan** — powieść duńska, włączona do działu **„Powieści światowe”**. Poszerza kolekcję o literaturę skandynawską i jej spojrzenie na życie wewnętrzne, relacje oraz doświadczenia człowieka.
+- **„Cham” — Eliza Orzeszkowa** — powieść o małżeństwie Pawła Kobyckiego i Franki, ukazująca trudne relacje, różnice charakterów i środowisk, rozczarowanie, samotność oraz dramatyczne skutki braku porozumienia. Utwór zostaje przypisany do działu **„Miłość, która rani — niespełnienie, rozczarowanie i trudne relacje”**.
+- **„W pustyni i w puszczy” — Henryk Sienkiewicz** — powieść przygodowa, w której ważne są także więź, przywiązanie, troska, lojalność i odpowiedzialność za drugiego człowieka. Zostaje uwzględniona w kolekcji jako szersza opowieść o bliskości i więziach, a nie jako typowa powieść romantyczna.
+
+**Status:** trzy tytuły zostały wskazane przez użytkownika do włączenia do kolekcji Salonu „Miłość”. W przypadku „W pustyni i w puszczy” zaznacza się przygodowy charakter utworu i pośredni, a nie pierwszoplanowy wymiar tematyki miłości.
