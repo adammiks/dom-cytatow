@@ -342,3 +342,13 @@ Do biblioteczki Salonu „Miłość” dodano dwa dzieła Stendhala:
 Oba utwory zostają włączone do działu **„Powieści światowe”** i poszerzają kolekcję o romantyczne, psychologiczne i społeczne ujęcie miłości w prozie Stendhala.
 
 **Status:** oba tytuły zostały wskazane przez użytkownika do włączenia do kolekcji Salonu „Miłość”.
+
+### Uzupełnienie kolekcji — Charles Dickens
+
+Do biblioteczki Salonu „Miłość” dodano powieść **„David Copperfield” — Charles Dickens**.
+
+Utwór pokazuje różne etapy dojrzewania uczuciowego Davida: młodzieńcze zauroczenie i idealizację miłości w relacji z Dorą, rozczarowanie oraz odkrywanie głębszej więzi opartej na zrozumieniu i oddaniu w relacji z Agnes. Powieść poszerza kolekcję o temat miłości dojrzewającej wraz z doświadczeniem i przemianą człowieka.
+
+Tytuł zostaje włączony do działu **„Powieści światowe”**.
+
+**Status:** tytuł został wskazany przez użytkownika do włączenia do kolekcji Salonu „Miłość”.
