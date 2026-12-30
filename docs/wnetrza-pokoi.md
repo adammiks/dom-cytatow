@@ -442,9 +442,21 @@ Oba tytuły zostają włączone do nurtu **współczesnych romansów historyczny
 - **„Wiek niewinności” — Edith Wharton** — klasyczna powieść nagrodzona Pulitzerem, osadzona w nowojorskiej socjecie lat siedemdziesiątych XIX wieku. Opowiada o uczuciu Newlanda Archera do Ellen Olenskiej, wystawionym na próbę przez konwenanse, społeczną hipokryzję i ograniczenia obyczajowe. Tytuł trafia do nurtu **miłości, namiętności i społecznych konwenansów**.
 
 
+### Uzupełnienie kolekcji — Jane Austen i F. Scott Fitzgerald
+
+Do biblioteczki Salonu „Miłość” dodano dwa dzieła literatury światowej:
+
+- **„Perswazje” — Jane Austen** — powieść o Anne Elliot i Fredericku Wentworthie, których rozdzieliły dawne decyzje i presja otoczenia. Po latach spotykają się ponownie, a historia podejmuje tematy drugiej szansy, wierności uczuciom, dojrzałej miłości i społecznych konwenansów.
+- **„Wielki Gatsby” — F. Scott Fitzgerald** — powieść o Jayu Gatsbym i jego uczuciu do Daisy Buchanan. Pokazuje miłość splecioną z tęsknotą, idealizacją przeszłości, ambicją, bogactwem i złudzeniem amerykańskiego snu.
+
+Oba utwory poszerzają kolekcję o odmienne oblicza miłości: uczucie, które odradza się po latach, oraz namiętność zdominowaną przez pamięć i wyobrażenie.
+
+**Status:** oba tytuły zostały dodane do kolekcji Salonu „Miłość”.
+
+
 ## 11. Alfabetyczny indeks utworów kolekcji Salonu „Miłość”
 
-Poniższy indeks porządkuje konkretne tytuły alfabetycznie według tytułu. Jeśli w kolekcji występują różne dzieła o tym samym tytule, podano autora lub twórcę, aby je rozróżnić. Części Trylogii Sienkiewicza są osobnymi pozycjami. Kategorie zbiorów, nazwiska autorów bez wskazanego konkretnego tytułu oraz ogólne kierunki tematyczne nie są traktowane jako osobne książki.
+Poniższy indeks porządkuje konkretne tytuły alfabetycznie według tytułu. Jeśli w kolekcji występują różne dzieła o tym samym tytule, podano autora lub twórcę, aby je rozróżnić. Części Trylogii Sienkiewicza są osobnymi pozycjami. Kategorie zbiorów, nazwiska autorów bez wskazanego konkretnego tytułu oraz ogólne kierunki tematyczne nie są traktowane jako osobne książki. Indeks obejmuje 50 konkretnych pozycji.
 
 1. **„Anna Karenina”** — Lew Tołstoj
 2. **„Baśnie z tysiąca i jednej nocy”** — zbiór opowieści
@@ -479,20 +491,22 @@ Poniższy indeks porządkuje konkretne tytuły alfabetycznie według tytułu. Je
 31. **„Ogniem i mieczem”** — Henryk Sienkiewicz
 32. **„Pamiętnik”** — Nicholas Sparks
 33. **„Pan Wołodyjowski”** — Henryk Sienkiewicz
-34. **„Potop”** — Henryk Sienkiewicz
-35. **„Przeminęło z wiatrem”** — Margaret Mitchell
-36. **„Ptasiek”** — William Wharton
-37. **„Pustelnia parmeńska”** — Stendhal
-38. **„Romeo i Julia”** — William Shakespeare
-39. **„Samotność w sieci”** — Janusz Leon Wiśniewski
-40. **„Tamte dni, tamte noce”** — André Aciman
-41. **„W pustyni i w puszczy”** — Henryk Sienkiewicz
-42. **„Wichrowe Wzgórza”** — Emily Brontë
-43. **„Wiek niewinności”** — Edith Wharton
-44. **„White Shirt. Scars on Ice”** — Julia Popiel
-45. **„Wojna i pokój”** — Lew Tołstoj
-46. **„Zanim się pojawiłeś”** — Jojo Moyes
-47. **„Zemsta”** — Aleksander Fredro
-48. **„Ziemia obiecana”** — Władysław Stanisław Reymont
+34. **„Perswazje”** — Jane Austen
+35. **„Potop”** — Henryk Sienkiewicz
+36. **„Przeminęło z wiatrem”** — Margaret Mitchell
+37. **„Ptasiek”** — William Wharton
+38. **„Pustelnia parmeńska”** — Stendhal
+39. **„Romeo i Julia”** — William Shakespeare
+40. **„Samotność w sieci”** — Janusz Leon Wiśniewski
+41. **„Tamte dni, tamte noce”** — André Aciman
+42. **„W pustyni i w puszczy”** — Henryk Sienkiewicz
+43. **„Wichrowe Wzgórza”** — Emily Brontë
+44. **„Wielki Gatsby”** — F. Scott Fitzgerald
+45. **„Wiek niewinności”** — Edith Wharton
+46. **„White Shirt. Scars on Ice”** — Julia Popiel
+47. **„Wojna i pokój”** — Lew Tołstoj
+48. **„Zanim się pojawiłeś”** — Jojo Moyes
+49. **„Zemsta”** — Aleksander Fredro
+50. **„Ziemia obiecana”** — Władysław Stanisław Reymont
 
 **Uwaga katalogowa:** indeks jest porządkiem alfabetycznym tytułów, a nie przypisaniem każdego utworu wyłącznie do jednego pokoju. W dalszym etapie można powiązać jedno dzieło z kilkoma tematami i pokojami, zachowując jeden główny rekord bibliograficzny.
