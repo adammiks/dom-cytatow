@@ -440,3 +440,59 @@ Oba tytuły zostają włączone do nurtu **współczesnych romansów historyczny
 
 
 - **„Wiek niewinności” — Edith Wharton** — klasyczna powieść nagrodzona Pulitzerem, osadzona w nowojorskiej socjecie lat siedemdziesiątych XIX wieku. Opowiada o uczuciu Newlanda Archera do Ellen Olenskiej, wystawionym na próbę przez konwenanse, społeczną hipokryzję i ograniczenia obyczajowe. Tytuł trafia do nurtu **miłości, namiętności i społecznych konwenansów**.
+
+
+## 11. Alfabetyczny indeks utworów kolekcji Salonu „Miłość”
+
+Poniższy indeks porządkuje konkretne tytuły alfabetycznie według tytułu. Jeśli w kolekcji występują różne dzieła o tym samym tytule, podano autora lub twórcę, aby je rozróżnić. Części Trylogii Sienkiewicza są osobnymi pozycjami. Kategorie zbiorów, nazwiska autorów bez wskazanego konkretnego tytułu oraz ogólne kierunki tematyczne nie są traktowane jako osobne książki.
+
+1. **„Anna Karenina”** — Lew Tołstoj
+2. **„Baśnie z tysiąca i jednej nocy”** — zbiór opowieści
+3. **„Carmen”** — Prosper Mérimée (nowela)
+4. **„Carmen”** — Georges Bizet (opera)
+5. **„Cały ten błękit”** — Melissa Da Costa
+6. **„Cham”** — Eliza Orzeszkowa
+7. **„Chłopi”** — Władysław Stanisław Reymont
+8. **„Czerwone i czarne”** — Stendhal
+9. **„David Copperfield”** — Charles Dickens
+10. **„Doktor Żywago”** — Boris Pasternak
+11. **„Duma i uprzedzenie”** — Jane Austen
+12. **„Dziwne losy Jane Eyre”** — Charlotte Brontë
+13. **„Emancypantki”** — Bolesław Prus
+14. **„Haunting Adeline”** — H.D. Carlton
+15. **„Jeden dzień”** — David Nicholls
+16. **„Jeden dzień w grudniu”** — Josie Silver
+17. **„Jørgen Stein”** — Jacob Paludan
+18. **„Komediantka”** — Władysław Stanisław Reymont
+19. **„Lalka”** — Bolesław Prus
+20. **„Layla i Majnun”** — tradycja perska i arabska
+21. **„Lilije”** — Adam Mickiewicz
+22. **„Łagodna”** — Fiodor Dostojewski
+23. **„Manon Lescaut”** — Antoine François Prévost (Abbé Prévost)
+24. **„Miłość w czasach zarazy”** — Gabriel García Márquez
+25. **„Mój książę”** — Julia Quinn
+26. **„Mitologia. Wierzenia i podania Greków i Rzymian”** — Jan Parandowski
+27. **„Moralność pani Dulskiej”** — Gabriela Zapolska
+28. **„Nad Niemnem”** — Eliza Orzeszkowa
+29. **„Normalni ludzie”** — Sally Rooney
+30. **„Obca”** — Diana Gabaldon
+31. **„Ogniem i mieczem”** — Henryk Sienkiewicz
+32. **„Pamiętnik”** — Nicholas Sparks
+33. **„Pan Wołodyjowski”** — Henryk Sienkiewicz
+34. **„Potop”** — Henryk Sienkiewicz
+35. **„Przeminęło z wiatrem”** — Margaret Mitchell
+36. **„Ptasiek”** — William Wharton
+37. **„Pustelnia parmeńska”** — Stendhal
+38. **„Romeo i Julia”** — William Shakespeare
+39. **„Samotność w sieci”** — Janusz Leon Wiśniewski
+40. **„Tamte dni, tamte noce”** — André Aciman
+41. **„W pustyni i w puszczy”** — Henryk Sienkiewicz
+42. **„Wichrowe Wzgórza”** — Emily Brontë
+43. **„Wiek niewinności”** — Edith Wharton
+44. **„White Shirt. Scars on Ice”** — Julia Popiel
+45. **„Wojna i pokój”** — Lew Tołstoj
+46. **„Zanim się pojawiłeś”** — Jojo Moyes
+47. **„Zemsta”** — Aleksander Fredro
+48. **„Ziemia obiecana”** — Władysław Stanisław Reymont
+
+**Uwaga katalogowa:** indeks jest porządkiem alfabetycznym tytułów, a nie przypisaniem każdego utworu wyłącznie do jednego pokoju. W dalszym etapie można powiązać jedno dzieło z kilkoma tematami i pokojami, zachowując jeden główny rekord bibliograficzny.
