@@ -667,3 +667,18 @@ Użytkownik zatwierdził koncepcję aranżacji strefy wypoczynkowej Salonu „Mi
 Przygotowana wizualizacja przedstawia ogólny charakter i półkolisty układ strefy wypoczynkowej. Obraz widoczny w wizualizacji jest wyłącznie ilustracją kompozycyjną; w docelowym wnętrzu pozostaje wcześniej zatwierdzony „Pocałunek” Hayeza z 1859 roku.
 
 **Status:** koncepcja aranżacyjna strefy wypoczynkowej została zatwierdzona. Nie określa wymiarów wykonawczych, dokładnych odległości komunikacyjnych, konstrukcji mebli ani parametrów instalacji. Te kwestie pozostają do opracowania na dalszym etapie.
+
+
+## 20. Salon „Miłość” — lokalizacja ściany ekspozycji cytatów
+
+Użytkownik zatwierdził lokalizację ekspozycji cytatów na ścianie **naprzeciwko głównego obrazu „Pocałunek” Francesca Hayeza**.
+
+Założenia:
+- ekspozycja cytatów zajmuje ścianę po przeciwnej stronie salonu niż obraz Hayeza;
+- półkolista kanapa i głębokie fotele są skierowane ku ścianie cytatów, tak aby osoby siedzące mogły wygodnie czytać prezentowane teksty;
+- ekspozycja obejmuje cytaty polskich i zagranicznych autorów, z nazwiskiem autora i tytułem dzieła;
+- typografia ma być elegancka i czytelna, z dyskretnymi elementami art déco;
+- prezentowane cytaty można okresowo zmieniać, np. według tematu, kolekcji lub pory roku;
+- aranżacja ściany powinna pozostać powściągliwa i nie konkurować z obrazem ani biblioteczką.
+
+**Status:** lokalizacja i ogólna funkcja ściany cytatów zostały zatwierdzone koncepcyjnie. Szczegółowy projekt ekspozycji, jej układ, materiały, sposób wymiany cytatów i oświetlenie zostaną ustalone osobno.
