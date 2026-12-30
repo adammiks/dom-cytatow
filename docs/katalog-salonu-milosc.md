@@ -430,3 +430,84 @@ Wszystkie pozycje należą do księgozbioru Salonu „Miłość”. W polu powi�
 - Adaptacje artystyczne będą osobnymi rekordami wtedy, gdy są samodzielnymi dziełami (jak nowela i opera „Carmen”).
 - Kolejne tomy cykli wpisywać osobno, jeżeli są odrębnymi utworami i mają być częścią kolekcji.
 - Opisy i motywy powinny być rzeczowe, bez spoilerów wykraczających poza podstawowy opis katalogowy.
+
+
+## Podział biblioteczki na działy i przypisanie 50 pozycji
+
+Poniższy układ jest **głównym przypisaniem półkowym**: każda pozycja ma jedno miejsce w fizycznej biblioteczce, nawet jeśli jej rekord łączy ją z wieloma pokojami i tematami. Dzięki temu nie dublujemy egzemplarzy ani rekordów. W przyszłej wersji cyfrowej wyszukiwarka będzie mogła pokazywać tę samą książkę także w innych ścieżkach tematycznych.
+
+### 1. Polska klasyka
+
+- Cham — Eliza Orzeszkowa
+- Chłopi — Władysław Stanisław Reymont
+- Emancypantki — Bolesław Prus
+- Komediantka — Władysław Stanisław Reymont
+- Lalka — Bolesław Prus
+- Nad Niemnem — Eliza Orzeszkowa
+- Ogniem i mieczem — Henryk Sienkiewicz
+- Pan Wołodyjowski — Henryk Sienkiewicz
+- Potop — Henryk Sienkiewicz
+- W pustyni i w puszczy — Henryk Sienkiewicz
+- Ziemia obiecana — Władysław Stanisław Reymont
+
+### 2. Powieści światowe
+
+- Anna Karenina — Lew Tołstoj
+- Czerwone i czarne — Stendhal
+- David Copperfield — Charles Dickens
+- Doktor Żywago — Boris Pasternak
+- Dziwne losy Jane Eyre — Charlotte Brontë
+- Jørgen Stein — Jacob Paludan
+- Manon Lescaut — Antoine François Prévost
+- Przeminęło z wiatrem — Margaret Mitchell
+- Pustelnia parmeńska — Stendhal
+- Wiek niewinności — Edith Wharton
+- Wielki Gatsby — F. Scott Fitzgerald
+- Wojna i pokój — Lew Tołstoj
+- Carmen — Prosper Mérimée
+
+### 3. Miłość, duma i namiętność
+
+- Duma i uprzedzenie — Jane Austen
+- Wichrowe Wzgórza — Emily Brontë
+- Mój książę — Julia Quinn
+- Obca — Diana Gabaldon
+
+### 4. Miłość, tęsknota i rozłąka
+
+- Layla i Majnun — tradycja arabska i perska
+- Perswazje — Jane Austen
+- Miłość w czasach zarazy — Gabriel García Márquez
+- Pamiętnik — Nicholas Sparks
+- Jeden dzień w grudniu — Josie Silver
+
+### 5. Miłość i trudne emocje
+
+- Łagodna — Fiodor Dostojewski
+- Ptasiek — William Wharton
+- Samotność w sieci — Janusz Leon Wiśniewski
+- Tamte dni, tamte noce — André Aciman
+- Cały ten błękit — Mélissa Da Costa
+- Haunting Adeline — H.D. Carlton
+
+### 6. Dramat, poezja i opera
+
+- Romeo i Julia — William Shakespeare
+- Zemsta — Aleksander Fredro
+- Moralność pani Dulskiej — Gabriela Zapolska
+- Lilije — Adam Mickiewicz
+- Carmen — Georges Bizet
+
+### 7. Mity, baśnie i opowieści Orientu
+
+- Baśnie z tysiąca i jednej nocy — zbiór opowieści
+- Mitologia. Wierzenia i podania Greków i Rzymian — Jan Parandowski
+
+### 8. Współczesne romanse i nowości
+
+- Jeden dzień — David Nicholls
+- Normalni ludzie — Sally Rooney
+- White Shirt. Scars on Ice — Julia Popiel
+- Zanim się pojawiłeś — Jojo Moyes
+
+**Kontrola kompletności:** 50 pozycji, 50 przypisań głównych, bez powtórzeń. Tytuły, które mogą pasować do kilku działów, otrzymują jedno miejsce na półce, a pozostałe skojarzenia pozostają w polu „Powiązane pokoje i tematy” ich rekordu.
