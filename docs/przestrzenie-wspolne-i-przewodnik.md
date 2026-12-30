@@ -216,3 +216,35 @@ Zaakceptowany kierunek obejmuje:
 Plik: [wariant-koncepcyjny-galerii-od-strony-dziedzinca.svg](rysunki/wariant-koncepcyjny-galerii-od-strony-dziedzinca.svg).
 
 Status: koncepcja wizualna galerii została zaakceptowana. Rysunek pozostaje poglądowy i nie stanowi projektu wykonawczego; wymiary, konstrukcja, parametry balustrad, instalacje i oświetlenie wymagają dalszego opracowania oraz weryfikacji technicznej.
+
+
+## 7. „Myśl miesiąca” i „Księga Myśli Gości” w Kawiarni Literackiej
+
+W Kawiarni Literackiej zostanie wprowadzona comiesięczna prezentacja własnej myśli zgłoszonej przez odwiedzającego Dom Cytatów. Wyróżnienie nosi nazwę **„Myśl miesiąca”** — nie „Myśl tygodnia”.
+
+### „Myśl miesiąca”
+- raz w miesiącu wybierana i prezentowana jest jedna myśl napisana przez odwiedzającego;
+- myśl może być refleksją, krótką sentencją, aforyzmem lub inną autorską wypowiedzią;
+- publikacja i wyróżnienie muszą być wyraźnie oznaczone jako twórczość odwiedzającego, a nie cytat literacki;
+- przed wyróżnieniem autor wyraża zgodę na prezentację swojej myśli w Kawiarni Literackiej;
+- wpis jest prezentowany z takim podpisem, jaki wybrał autor: anonimowo, pod pseudonimem lub pod imieniem;
+- wyróżnienie ma oprawę zgodną z kameralnym, eleganckim charakterem Zielonej Kawiarni.
+
+### „Księga Myśli Gości”
+W kawiarni powstanie również **„Księga Myśli Gości”** — cyfrowe archiwum wszystkich myśli wyróżnionych jako „Myśl miesiąca”. Będzie można wracać do wcześniejszych wpisów i przeglądać je:
+- według daty lub miesiąca wyróżnienia;
+- według tematów i powiązanych pokoi Domu Cytatów.
+
+Księga ma zachowywać historię wyróżnionych myśli i ułatwiać ich ponowne odkrywanie. Nie zastępuje komentarzy ani pełnego zbioru wszystkich propozycji odwiedzających — obejmuje myśli wyróżnione w ramach comiesięcznej inicjatywy.
+
+### Powiązanie z systemem „Własne Myśli”
+„Myśl miesiąca” i „Księga Myśli Gości” są częścią szerszej przestrzeni „Własne Myśli”, w której odwiedzający mogą publikować własne teksty, komentować je i reagować na wypowiedzi innych. Zatwierdzony kierunek tej przestrzeni obejmuje:
+- natychmiastową publikację wpisów z możliwością moderacji następczej;
+- możliwość zgłaszania treści nieodpowiednich i ich ukrywania lub usuwania przez moderatorów;
+- wybór podpisu przy każdym wpisie: anonimowo, pod pseudonimem lub pod imieniem;
+- komentarze i odpowiedzi do myśli;
+- reakcje: „Poruszyło mnie”, „Daje do myślenia”, „Pięknie ujęte” i „Czuję podobnie”.
+
+Szczegółowe zasady wyboru „Myśli miesiąca”, zgód na wyróżnienie, moderacji, ochrony prywatności, przechowywania i usuwania treści oraz techniczny sposób działania archiwum zostaną dopracowane na etapie projektowania funkcjonalnego.
+
+Status: koncepcja „Myśli miesiąca” w Kawiarni Literackiej i cyfrowej „Księgi Myśli Gości” została zaakceptowana. Nie oznacza to, że funkcje zostały już zaimplementowane.
