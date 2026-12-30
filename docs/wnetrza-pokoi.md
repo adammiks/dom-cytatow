@@ -564,3 +564,18 @@ Zaakceptowany kierunek:
 Szczegółowy rozmiar, krój pisma, sposób mocowania i dokładne położenie tabliczek zostaną ustalone podczas przygotowania rysunku całej ściany bibliotecznej.
 
 **Status:** styl oznaczeń ośmiu działów — wariant A, mosiężne tabliczki — został zatwierdzony koncepcyjnie.
+
+
+## 15. Salon „Miłość” — wykończenie boków biblioteczki
+
+Użytkownik zatwierdził **wariant C — drewno z mosiężnymi akcentami**.
+
+Zaakceptowany kierunek:
+- boki biblioteczki pozostają eleganckie i stosunkowo gładkie, wykonane w ciemnym orzechu;
+- dekorację stanowią wąskie, pionowe linie lub inkrustacje w kolorze starego złota / satynowego mosiądzu;
+- metaliczne akcenty mają być subtelne, nie błyszczące i nie dominować nad drewnem;
+- wykończenie powinno współgrać z mosiężnymi tabliczkami działów oraz pozostałymi detalami art déco.
+
+Dokładna liczba, szerokość i rozmieszczenie mosiężnych linii zostaną ustalone na rysunku całej zabudowy.
+
+**Status:** wariant C wykończenia boków biblioteczki został zatwierdzony koncepcyjnie.
