@@ -749,3 +749,16 @@ Założenia:
 Dokładne proporcje marginesów, wielkość kroju pisma i skład typograficzny zostaną ustalone w projekcie wizualnym.
 
 **Status:** małe marginesy i większe wykorzystanie powierzchni ekranu zostały zatwierdzone koncepcyjnie.
+
+
+### Wyrównanie tekstu na ekranie cytatów
+
+Użytkownik wybrał **wyrównanie wyśrodkowane**.
+
+Założenia:
+- główny cytat jest wyśrodkowany na ekranie;
+- nazwisko autora i tytuł dzieła również tworzą wyważoną, centralną kompozycję;
+- hierarchia typograficzna wyraźnie odróżnia cytat od podpisu;
+- skład zachowuje czytelność, elegancję i spójność z art déco.
+
+**Status:** wyśrodkowanie tekstu zostało zatwierdzone koncepcyjnie.
