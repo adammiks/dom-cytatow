@@ -593,3 +593,20 @@ Zaakceptowany kierunek:
 - detal i proporcje zostaną dopracowane na rysunku całej ściany.
 
 **Status:** wariant A górnego zwieńczenia został zatwierdzony koncepcyjnie.
+
+
+## 17. Salon „Miłość” — oświetlenie biblioteczki
+
+Użytkownik zatwierdził **wariant C — oświetlenie wielowarstwowe**.
+
+Zaakceptowany kierunek:
+- ukryte, ciepłe oświetlenie pod półkami, równomiernie wydobywające grzbiety książek i ułatwiające odczytanie tytułów;
+- subtelne pionowe akcenty świetlne w obrębie boków biblioteczki, podkreślające strukturę ciemnego orzecha i podziały sekcji;
+- dyskretne podświetlenie geometrycznego, stopniowanego zwieńczenia;
+- źródła światła powinny być ukryte lub niewidoczne z typowej perspektywy odwiedzającego;
+- światło ma być ciepłe, łagodne i równomierne, bez olśnienia, ostrych punktów i efektu witryny sklepowej;
+- natężenie oświetlenia powinno umożliwiać komfortowe odczytywanie grzbietów książek i podlegać regulacji.
+
+Szczegółowe rozmieszczenie opraw, parametry i sterowanie zostaną dopracowane na rysunku aranżacyjnym i dalszym etapie technicznym.
+
+**Status:** wariant C oświetlenia wielowarstwowego został zatwierdzony koncepcyjnie.
