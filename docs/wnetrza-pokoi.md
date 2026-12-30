@@ -579,3 +579,17 @@ Zaakceptowany kierunek:
 Dokładna liczba, szerokość i rozmieszczenie mosiężnych linii zostaną ustalone na rysunku całej zabudowy.
 
 **Status:** wariant C wykończenia boków biblioteczki został zatwierdzony koncepcyjnie.
+
+
+## 16. Salon „Miłość” — górne zwieńczenie biblioteczki
+
+Użytkownik wybrał **wariant A — geometryczne, stopniowane zwieńczenie**.
+
+Zaakceptowany kierunek:
+- górna korona biblioteczki będzie zbudowana z kilku stopniowanych, cofniętych i wysuniętych poziomów drewna;
+- materiał i kolor: ciemny orzech, spójny z całą zabudową;
+- forma: prosta, geometryczna, elegancka, inspirowana klasycznym art déco;
+- zwieńczenie ma podkreślać wysokość i reprezentacyjny charakter biblioteczki, ale nie być ciężkie ani nadmiernie ozdobne;
+- detal i proporcje zostaną dopracowane na rysunku całej ściany.
+
+**Status:** wariant A górnego zwieńczenia został zatwierdzony koncepcyjnie.
