@@ -700,3 +700,20 @@ Zaakceptowany kierunek:
 Dokładna liczba, rozmiar i rozmieszczenie ekranów, sposób ich osadzenia, interakcje, sterowanie, parametry obrazu i zasilanie zostaną ustalone w dalszym projekcie.
 
 **Status:** cyfrowa forma ekspozycji została zatwierdzona koncepcyjnie; szczegóły techniczne i wizualne pozostają do opracowania.
+
+
+### Układ ekspozycji cyfrowej — jeden duży ekran
+
+Użytkownik wybrał **wariant A — jeden duży ekran** jako centralny element ściany cytatów.
+
+Założenia:
+- jeden duży ekran umieszczony centralnie na ścianie naprzeciwko obrazu „Pocałunek”;
+- ekran ma być elegancko i dyskretnie wkomponowany w ścianę, z oprawą zgodną z art déco;
+- na ekranie prezentowany jest jeden główny cytat naraz, wraz z nazwiskiem autora i tytułem dzieła;
+- treść może być okresowo zmieniana i aktualizowana zdalnie;
+- kompozycja typograficzna ma zapewniać dobrą czytelność z kanapy i foteli;
+- przejścia między cytatami powinny być spokojne i nienachalne.
+
+Wymiary, proporcje ekranu, technologia wyświetlania, sposób montażu i szczegółowy projekt oprawy pozostają do ustalenia.
+
+**Status:** wybór jednego dużego ekranu został zatwierdzony koncepcyjnie.
