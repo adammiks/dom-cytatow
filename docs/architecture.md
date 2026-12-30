@@ -462,3 +462,30 @@ Przyjęte rozwiązania koncepcyjne:
 Zasada przewodnia brzmi: elewacja ma być prosta, elegancka i wiarygodna historycznie, bez nadmiaru ozdób. Uproszczenie nie zmienia zatwierdzonego charakteru wejścia ani ogólnej koordynacji z pięciopoziomową bryłą i mansardą.
 
 Akceptacja dotyczy koncepcji wizualnej i kompozycyjnej, nie projektu budowlanego ani wykonawczego. Rzeczywiste wymiary, proporcje, konstrukcja dachu, parametry i rozmieszczenie lukarn, osie okienne, materiały oraz zgodność z przepisami wymagają dalszej weryfikacji przez uprawnionego projektanta. Zmiany pozostają na gałęzi roboczej `draft/korytarze-i-klatka-schodowa` i nie oznaczają scalenia z `main` ani rozpoczęcia programowania aplikacji.
+
+
+## Kalendarz wydarzeń literackich i publikowanie cytatów
+
+Użytkownik zaakceptował koncepcję wspólnego dla całego Domu Cytatów **Kalendarza Wydarzeń Literackich**, powiązanego z systemem prezentowania cytatów. Kalendarz ma umożliwiać publikowanie cytatów związanych z ważnymi datami literackimi, z przypisaniem ich do odpowiednich pokoi, pięter i tematów.
+
+### Zakres kalendarza
+
+W kalendarzu można zapisywać między innymi:
+- urodziny i rocznice śmierci pisarzy, pisarek, poetów i poetek;
+- rocznice wydania ważnych dzieł;
+- ważne wydarzenia i nagrody literackie;
+- międzynarodowe i polskie dni poświęcone książkom, czytelnictwu i poezji;
+- inne daty istotne dla literatury polskiej i światowej.
+
+Każde wydarzenie powinno mieć datę, nazwę i opis, powiązanego autora lub dzieło oraz wybrany cytat z nazwiskiem autora, tytułem dzieła i zweryfikowanym źródłem. Cytat może być przypisany do jednego lub wielu tematów, pokoi i pięter.
+
+### Zatwierdzone zasady publikowania
+
+1. W zwykłe tygodnie cytat zmienia się automatycznie w poniedziałek o godzinie **21:00 czasu polskiego**.
+2. W dniu ważnego wydarzenia literackiego automatycznie publikowany jest cytat związany z tym wydarzeniem.
+3. Po wydarzeniu system wraca do zwykłego harmonogramu cotygodniowego.
+4. Każdy cytat musi mieć podane autorstwo i tytuł dzieła, a jego autentyczność oraz źródło powinny zostać sprawdzone.
+
+Kalendarz ma być wspólny dla całego Domu Cytatów, z możliwością dopasowania cytatów do konkretnych pokoi, pięter i tematów. Zasady te zatwierdzono koncepcyjnie; szczegółowy model danych, sposób zarządzania kalendarzem, reguły rozstrzygania nakładających się wydarzeń i mechanizm automatycznej publikacji zostaną opracowane na etapie projektowania funkcjonalnego.
+
+**Status:** koncepcja Kalendarza Wydarzeń Literackich i cztery zasady publikowania cytatów zostały zaakceptowane. Nie oznacza to, że automatyzacja jest już zaimplementowana.
