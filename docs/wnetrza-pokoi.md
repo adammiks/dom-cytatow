@@ -682,3 +682,21 @@ Założenia:
 - aranżacja ściany powinna pozostać powściągliwa i nie konkurować z obrazem ani biblioteczką.
 
 **Status:** lokalizacja i ogólna funkcja ściany cytatów zostały zatwierdzone koncepcyjnie. Szczegółowy projekt ekspozycji, jej układ, materiały, sposób wymiany cytatów i oświetlenie zostaną ustalone osobno.
+
+
+### Forma ekspozycji cytatów — wariant C: ekspozycja cyfrowa
+
+Użytkownik wybrał **wariant C — elegancką ekspozycję cyfrową** na ścianie naprzeciwko obrazu „Pocałunek”.
+
+Zaakceptowany kierunek:
+- cytaty będą prezentowane na ekranach dyskretnie wkomponowanych w ścianę;
+- oprawa ekranów i cała kompozycja mają być eleganckie, spokojne i zgodne z art déco, bez wyglądu typowych monitorów lub reklamowych ekranów;
+- system umożliwi okresową i zdalną zmianę prezentowanych cytatów;
+- każdy cytat będzie opatrzony nazwiskiem autora i tytułem dzieła;
+- dobór obejmie literaturę polską i światową;
+- typografia ma być estetyczna, czytelna, z dyskretnymi akcentami geometrycznymi;
+- prezentacja ma zachować spokojny rytm i nie rozpraszać osób odpoczywających w salonie.
+
+Dokładna liczba, rozmiar i rozmieszczenie ekranów, sposób ich osadzenia, interakcje, sterowanie, parametry obrazu i zasilanie zostaną ustalone w dalszym projekcie.
+
+**Status:** cyfrowa forma ekspozycji została zatwierdzona koncepcyjnie; szczegóły techniczne i wizualne pozostają do opracowania.
