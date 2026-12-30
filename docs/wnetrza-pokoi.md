@@ -610,3 +610,21 @@ Zaakceptowany kierunek:
 Szczegółowe rozmieszczenie opraw, parametry i sterowanie zostaną dopracowane na rysunku aranżacyjnym i dalszym etapie technicznym.
 
 **Status:** wariant C oświetlenia wielowarstwowego został zatwierdzony koncepcyjnie.
+
+
+## 18. Salon „Miłość” — rysunek koncepcyjny całej ściany bibliotecznej
+
+Przygotowano frontalny rysunek koncepcyjny ciągłej zabudowy bibliotecznej, obejmujący osiem zatwierdzonych działów w ustalonej kolejności od lewej do prawej, drabinkę po lewej stronie, mosiężne oznaczenia oraz wielowarstwowe oświetlenie.
+
+**Rysunek:** [Koncepcja biblioteczki Salonu „Miłość”](rysunki/koncepcja-biblioteczki-salon-milosc.svg)
+
+Rysunek przedstawia:
+- jedną ciągłą, wysoką zabudowę z ciemnego orzecha;
+- osiem sąsiadujących sekcji z mosiężnymi tabliczkami i nazwami działów;
+- książki ustawione grzbietami w stronę pokoju;
+- drabinkę biblioteczną po lewej stronie, na prowadnicach;
+- gładkie boki z wąskimi pionowymi akcentami z satynowego mosiądzu;
+- geometryczne, stopniowane zwieńczenie z ciemnego orzecha;
+- koncepcyjne oświetlenie ukryte pod półkami, pionowe akcenty świetlne i delikatne podświetlenie zwieńczenia.
+
+**Status:** rysunek jest koncepcyjnym przedstawieniem zatwierdzonych decyzji aranżacyjnych. Nie określa wymiarów wykonawczych, konstrukcji, nośności, mocowań, szczegółów instalacji ani parametrów oświetlenia. Elementy te zostaną opracowane na dalszym etapie.
