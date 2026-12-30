@@ -734,3 +734,18 @@ Założenia:
 Dokładny odcień tła, kroje pisma, proporcje tekstu i animacje zostaną dopracowane na etapie projektu wizualnego.
 
 **Status:** stylistyka ekranu zatwierdzona koncepcyjnie.
+
+
+### Marginesy i wykorzystanie powierzchni ekranu
+
+Użytkownik wybrał **małe marginesy** dla cyfrowej ekspozycji cytatów.
+
+Założenia:
+- cytat ma wykorzystywać większą część dostępnej powierzchni ekranu;
+- marginesy pozostają niewielkie, równe i starannie wyważone;
+- tekst nie może być ściśnięty ani dotykać krawędzi ekranu lub oprawy;
+- kompozycja ma zachować czytelność z kanapy i foteli oraz elegancki charakter art déco.
+
+Dokładne proporcje marginesów, wielkość kroju pisma i skład typograficzny zostaną ustalone w projekcie wizualnym.
+
+**Status:** małe marginesy i większe wykorzystanie powierzchni ekranu zostały zatwierdzone koncepcyjnie.
