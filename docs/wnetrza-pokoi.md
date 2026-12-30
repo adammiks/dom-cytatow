@@ -510,3 +510,17 @@ Poniższy indeks porządkuje konkretne tytuły alfabetycznie według tytułu. Je
 50. **„Ziemia obiecana”** — Władysław Stanisław Reymont
 
 **Uwaga katalogowa:** indeks jest porządkiem alfabetycznym tytułów, a nie przypisaniem każdego utworu wyłącznie do jednego pokoju. W dalszym etapie można powiązać jedno dzieło z kilkoma tematami i pokojami, zachowując jeden główny rekord bibliograficzny.
+
+
+## 12. Salon „Miłość” — układ i ekspozycja biblioteczki
+
+Użytkownik zatwierdził następujący układ biblioteczki Salonu „Miłość”:
+
+- **Jedna ciągła zabudowa:** wszystkie działy tematyczne znajdują się obok siebie, jako kolejne, czytelnie rozdzielone sekcje jednego dużego regału.
+- **Wysokie drewniane półki:** regał ma być wysoki, sięgać niemal sufitu i zachować wcześniej ustalony charakter ciemnego orzecha oraz eleganckiego art déco.
+- **Drabinka po lewej stronie:** drewniana drabinka biblioteczna znajduje się po lewej stronie regału i porusza się po prowadnicy; zachowuje ustalony styl ciemnego orzecha i mosiężnych mocowań.
+- **Ekspozycja książek:** wszystkie książki są ustawione grzbietami w stronę pokoju, tak aby odwiedzający widzieli tytuły i nazwiska autorów.
+
+Działy mają sąsiadować ze sobą w ramach jednej zabudowy, ale ich granice powinny być łatwe do rozpoznania dzięki dyskretnym oznaczeniom. Szczegółowa kolejność działów na ścianie oraz podział półek w obrębie poszczególnych sekcji pozostają do ustalenia przy przygotowaniu rysunku aranżacyjnego.
+
+**Status:** układ ciągłej biblioteczki, sąsiadujące działy, wysokie drewniane półki, położenie drabinki po lewej stronie oraz ustawienie książek grzbietami do pokoju zostały zaakceptowane koncepcyjnie. Rzeczywiste wymiary, nośność, mocowania, stateczność drabinki, dostępność i bezpieczne użytkowanie wymagają dalszego opracowania.
