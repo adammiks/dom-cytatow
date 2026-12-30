@@ -524,3 +524,27 @@ Użytkownik zatwierdził następujący układ biblioteczki Salonu „Miłość�
 Działy mają sąsiadować ze sobą w ramach jednej zabudowy, ale ich granice powinny być łatwe do rozpoznania dzięki dyskretnym oznaczeniom. Szczegółowa kolejność działów na ścianie oraz podział półek w obrębie poszczególnych sekcji pozostają do ustalenia przy przygotowaniu rysunku aranżacyjnego.
 
 **Status:** układ ciągłej biblioteczki, sąsiadujące działy, wysokie drewniane półki, położenie drabinki po lewej stronie oraz ustawienie książek grzbietami do pokoju zostały zaakceptowane koncepcyjnie. Rzeczywiste wymiary, nośność, mocowania, stateczność drabinki, dostępność i bezpieczne użytkowanie wymagają dalszego opracowania.
+
+
+## 13. Salon „Miłość” — zatwierdzona kolejność działów biblioteczki według inspiracji UKD
+
+Użytkownik zatwierdził kolejność ośmiu działów na ciągłym regale, **od lewej do prawej**:
+
+1. **Mity, baśnie i opowieści Orientu** — orientacyjna inspiracja klasyfikacją baśni i folkloru (m.in. 398.2) oraz literackich opracowań opowieści.
+2. **Dramat, poezja i opera** — rozróżnienie form literackich, w szczególności poezji (82-1) i dramatu (82-2); opera jest ujmowana jako forma muzyczno-teatralna i wymaga odrębnego opisu katalogowego.
+3. **Polska klasyka** — literatura polska, z oznaczeniem językowym/literaturowym właściwym dla UKD (m.in. 821.162.1).
+4. **Powieści światowe** — literatura piękna innych literatur narodowych, z odpowiednim oznaczeniem języka/literatury oraz formy powieściowej.
+5. **Miłość, duma i namiętność** — tematyczny wybór utworów, przede wszystkim prozy o relacjach i uczuciach.
+6. **Miłość, tęsknota i rozłąka** — tematyczny wybór utworów o miłości, oczekiwaniu, pamięci i rozłące.
+7. **Miłość i trudne emocje** — tematyczny wybór utworów o trudnych relacjach, cierpieniu, samotności i złożonych emocjach.
+8. **Współczesne romanse i nowości** — współczesna proza romansowa i obyczajowa, uzupełniana o nowe tytuły.
+
+### Zasady stosowania UKD
+
+Kolejność jest **układem inspirowanym UKD**, dostosowanym do charakteru tematycznej biblioteczki. Nie jest to pełna ani formalna klasyfikacja UKD każdego egzemplarza. UKD rozróżnia między innymi język/literaturę narodową i formę dzieła; nasze działy 5–8 są natomiast działami tematycznymi, które mogą obejmować utwory o różnej formie i pochodzeniu.
+
+Przy opracowaniu szczegółowego katalogu symbole klasyfikacyjne będą przypisywane poszczególnym dziełom zgodnie z ich rzeczywistą formą, literaturą/językiem i tematyką. Oznaczenia na regale mają być dyskretne i czytelne, bez sugerowania, że same nazwy działów są oficjalnymi symbolami UKD.
+
+Jedno dzieło zachowuje jeden główny rekord katalogowy i jedno główne miejsce na półce, ale może być powiązane z wieloma tematami, pokojami i ścieżkami wyszukiwania w cyfrowym katalogu.
+
+**Status:** kolejność ośmiu działów od lewej do prawej została zatwierdzona koncepcyjnie. Szczegółowe symbole UKD dla poszczególnych pozycji wymagają osobnego opracowania katalogowego.
