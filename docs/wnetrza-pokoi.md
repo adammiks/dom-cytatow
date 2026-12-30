@@ -774,6 +774,6 @@ Założenia:
 - zmiana powinna odbywać się spokojnie, z nienachalnym przejściem;
 - każdy prezentowany cytat zachowuje podpis autora i tytuł dzieła.
 
-Dokładny dzień i godzina zmiany oraz sposób zarządzania harmonogramem pozostają do ustalenia.
+Harmonogram zmiany: **w każdy poniedziałek o godzinie 21:00** (czas lokalny dla Polski). Sposób zarządzania harmonogramem pozostaje do ustalenia.
 
 **Status:** cotygodniowa automatyczna zmiana cytatu została zatwierdzona koncepcyjnie.
