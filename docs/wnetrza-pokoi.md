@@ -717,3 +717,20 @@ Założenia:
 Wymiary, proporcje ekranu, technologia wyświetlania, sposób montażu i szczegółowy projekt oprawy pozostają do ustalenia.
 
 **Status:** wybór jednego dużego ekranu został zatwierdzony koncepcyjnie.
+
+
+### Stylistyka ekranu ekspozycji cytatów — wariant A
+
+Użytkownik wybrał **ciemne tło, jasne kremowe litery i złote akcenty**.
+
+Założenia:
+- głębokie, eleganckie ciemne tło, bez czystej, agresywnej czerni;
+- cytat zapisany dużą, czytelną typografią w ciepłym odcieniu kości słoniowej lub kremu;
+- nazwisko autora i tytuł dzieła wyraźnie odróżnione od treści cytatu, z dyskretnym akcentem starego złota;
+- subtelne geometryczne detale art déco, bez nadmiernych ornamentów;
+- wysoki kontrast i czytelność z miejsc wypoczynkowych;
+- spokojne, nienachalne przejścia między prezentowanymi cytatami.
+
+Dokładny odcień tła, kroje pisma, proporcje tekstu i animacje zostaną dopracowane na etapie projektu wizualnego.
+
+**Status:** stylistyka ekranu zatwierdzona koncepcyjnie.
