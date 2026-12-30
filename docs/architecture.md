@@ -489,3 +489,12 @@ Każde wydarzenie powinno mieć datę, nazwę i opis, powiązanego autora lub dz
 Kalendarz ma być wspólny dla całego Domu Cytatów, z możliwością dopasowania cytatów do konkretnych pokoi, pięter i tematów. Zasady te zatwierdzono koncepcyjnie; szczegółowy model danych, sposób zarządzania kalendarzem, reguły rozstrzygania nakładających się wydarzeń i mechanizm automatycznej publikacji zostaną opracowane na etapie projektowania funkcjonalnego.
 
 **Status:** koncepcja Kalendarza Wydarzeń Literackich i cztery zasady publikowania cytatów zostały zaakceptowane. Nie oznacza to, że automatyzacja jest już zaimplementowana.
+
+
+### Źródła do Kalendarza Wydarzeń Literackich
+
+Jako jedno ze źródeł pomocniczych do wyszukiwania i planowania rocznic wpisano:
+
+- [ACopy — „Rocznice 2027–2030. Kalendarz historyczny, literacki i edukacyjny”](https://acopy.pl/rocznice-2027-2030-historycznie-i-literacko/) — zestawienie rocznic na lata 2027–2030, obejmujące literaturę oraz wybrane wydarzenia historyczne, edukacyjne i kulturalne.
+
+**Zasady korzystania ze źródła:** materiał służy jako punkt wyjścia do wyszukiwania dat i wydarzeń, a nie jako jedyne ani ostateczne źródło prawdy. Każda data, rocznica i informacja bibliograficzna przeznaczona do kalendarza Domu Cytatów powinna zostać niezależnie zweryfikowana w wiarygodnych źródłach. Cytaty publikowane z okazji wydarzeń wymagają osobnego sprawdzenia brzmienia, autorstwa, tytułu dzieła i źródła tekstu.
