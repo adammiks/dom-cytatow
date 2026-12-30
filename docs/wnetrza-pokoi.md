@@ -548,3 +548,19 @@ Przy opracowaniu szczegółowego katalogu symbole klasyfikacyjne będą przypisy
 Jedno dzieło zachowuje jeden główny rekord katalogowy i jedno główne miejsce na półce, ale może być powiązane z wieloma tematami, pokojami i ścieżkami wyszukiwania w cyfrowym katalogu.
 
 **Status:** kolejność ośmiu działów od lewej do prawej została zatwierdzona koncepcyjnie. Szczegółowe symbole UKD dla poszczególnych pozycji wymagają osobnego opracowania katalogowego.
+
+
+## 14. Salon „Miłość” — oznaczenia działów biblioteczki
+
+Użytkownik zatwierdził **wariant A — klasyczne mosiężne tabliczki** jako styl oznaczeń ośmiu działów biblioteczki.
+
+Zaakceptowany kierunek:
+- każda z ośmiu sekcji otrzyma własną tabliczkę z nazwą działu;
+- tabliczki będą wykonane z mosiądzu o satynowym, lekko patynowanym wykończeniu, spójnym z pozostałymi mosiężnymi detalami wnętrza;
+- nazwy działów zostaną wygrawerowane czytelnym, eleganckim krojem pisma;
+- oznaczenia będą umieszczone nad odpowiednimi sekcjami regału, w sposób ułatwiający orientację i nieprzytłaczający książek;
+- tabliczki mają współgrać z ciemnym orzechem i klasycznym art déco, bez nadmiernych ornamentów.
+
+Szczegółowy rozmiar, krój pisma, sposób mocowania i dokładne położenie tabliczek zostaną ustalone podczas przygotowania rysunku całej ściany bibliotecznej.
+
+**Status:** styl oznaczeń ośmiu działów — wariant A, mosiężne tabliczki — został zatwierdzony koncepcyjnie.
