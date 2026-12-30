@@ -628,3 +628,10 @@ Rysunek przedstawia:
 - koncepcyjne oświetlenie ukryte pod półkami, pionowe akcenty świetlne i delikatne podświetlenie zwieńczenia.
 
 **Status:** rysunek jest koncepcyjnym przedstawieniem zatwierdzonych decyzji aranżacyjnych. Nie określa wymiarów wykonawczych, konstrukcji, nośności, mocowań, szczegółów instalacji ani parametrów oświetlenia. Elementy te zostaną opracowane na dalszym etapie.
+
+
+### Korekta rysunku biblioteczki — szersza zabudowa
+
+Na prośbę użytkownika poszerzono całą zabudowę biblioteczną w rysunku koncepcyjnym. Zachowano osiem równorzędnych działów, ich zatwierdzoną kolejność, wysokość zabudowy, drabinkę po lewej stronie, tabliczki, wykończenie i oświetlenie. Poszerzenie ma dać każdej sekcji więcej miejsca na książki i czytelniejszą ekspozycję grzbietów.
+
+To korekta proporcji koncepcyjnych, nie ustalenie wymiarów wykonawczych.
