@@ -777,3 +777,18 @@ Założenia:
 Harmonogram zmiany: **w każdy poniedziałek o godzinie 21:00** (czas lokalny dla Polski). Sposób zarządzania harmonogramem pozostaje do ustalenia.
 
 **Status:** cotygodniowa automatyczna zmiana cytatu została zatwierdzona koncepcyjnie.
+
+
+### Powiązanie ekranu z Kalendarzem Wydarzeń Literackich
+
+Ekran cytatów w Salonie „Miłość” będzie korzystać ze wspólnego dla całego Domu Cytatów Kalendarza Wydarzeń Literackich.
+
+Zatwierdzone zasady:
+- w zwykłym trybie nowy cytat pojawia się automatycznie w każdy poniedziałek o 21:00 czasu polskiego;
+- w dniu ważnego wydarzenia literackiego ekran prezentuje cytat związany z tym wydarzeniem;
+- po wydarzeniu ekran wraca do zwykłego harmonogramu cotygodniowego;
+- każdy cytat ma zweryfikowane autorstwo i źródło oraz podany tytuł dzieła.
+
+Kalendarz będzie wspólny dla całego Domu Cytatów, ale cytaty będą mogły być dobierane do tematów i konkretnych pokoi. Szczegóły obsługi wielu wydarzeń przypadających tego samego dnia oraz zarządzania kalendarzem zostaną ustalone podczas projektowania funkcjonalnego.
+
+**Status:** powiązanie ekranu z kalendarzem i powyższe zasady zostały zaakceptowane koncepcyjnie. Automatyzacja nie została jeszcze zaimplementowana.
