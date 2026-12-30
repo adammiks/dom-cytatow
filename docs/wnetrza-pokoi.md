@@ -635,3 +635,35 @@ Rysunek przedstawia:
 Na prośbę użytkownika poszerzono całą zabudowę biblioteczną w rysunku koncepcyjnym. Zachowano osiem równorzędnych działów, ich zatwierdzoną kolejność, wysokość zabudowy, drabinkę po lewej stronie, tabliczki, wykończenie i oświetlenie. Poszerzenie ma dać każdej sekcji więcej miejsca na książki i czytelniejszą ekspozycję grzbietów.
 
 To korekta proporcji koncepcyjnych, nie ustalenie wymiarów wykonawczych.
+
+
+## 19. Salon „Miłość” — zatwierdzona koncepcja strefy wypoczynkowej
+
+Użytkownik zatwierdził koncepcję aranżacji strefy wypoczynkowej Salonu „Miłość”. Przyjęto następujące rozwiązania:
+
+### Układ i meble
+- Strefa wypoczynkowa ma układ półkolisty, sprzyjający rozmowie i wspólnemu odpoczynkowi.
+- Głównym meblem jest półokrągła kanapa w ciemnobrązowej tapicerce, z funkcją powiększania powierzchni siedziska przez wysuwany spod niego segment.
+- Fotele są głębokie, szerokie, o geometrycznej formie art déco, w kolorystyce dopasowanej do kanapy; dopuszczalne jest subtelnie połyskujące wykończenie.
+- Stolik kawowy jest owalny, w ciemnym brązie / ciemnym orzechu, z eleganckim wykończeniem i dyskretnymi detalami.
+- Dywan jest jaśniejszy od mebli, w ciepłym beżu, z delikatnym geometrycznym ornamentem art déco.
+- Poduszki dekoracyjne łączą bordo i burgund, przygaszony pudrowy róż oraz akcenty starego złota.
+- Przy fotelach przewidziano stoliki pomocnicze z mosiężną podstawą i ciemnym kamiennym blatem.
+- Oświetlenie strefy wypoczynkowej zapewniają geometryczne lampy stojące art déco, z mosiężnymi elementami i kloszami dającymi ciepłe, rozproszone światło.
+
+### Okna, ściany i sufit
+- Zasłony i firany są w odcieniach brązu, z delikatnymi, geometrycznymi wzorami; zasłony są ciemniejsze, firany lżejsze i półprzezroczyste.
+- Ściany są białe, w ciepłym odcieniu złamanej bieli.
+- W aranżacji przewidziano lustro w geometrycznej ramie art déco, w kolorze starego złota lub mosiądzu.
+- Sufit jest całkowicie biały, gładki i pozbawiony dekoracji, kasetonów, rozet, sztukaterii oraz ornamentów.
+- Nie dodaje się dodatkowych obrazów ani grafik poza wcześniej zatwierdzonym głównym obrazem „Pocałunek” Francesca Hayeza (1859). Nie przewiduje się dodatkowych kinkietów ściennych ani konsoli pod lustrem.
+
+### Podłoga i dekoracje
+- Podłoga: jasny parkiet z naturalnego, ciepłego drewna; jako kierunek wzorniczy przyjęto klasyczną jodełkę i matowe lub satynowe wykończenie.
+- Dekoracje stojące ograniczono do dużych ceramicznych wazonów umieszczonych bezpośrednio na podłodze, bez postumentów i dodatkowych stolików.
+- Całość ma pozostać elegancka i powściągliwa: bez nadmiaru dodatków, z naciskiem na proporcje, materiały i spójność art déco.
+
+### Rysunek koncepcyjny
+Przygotowana wizualizacja przedstawia ogólny charakter i półkolisty układ strefy wypoczynkowej. Obraz widoczny w wizualizacji jest wyłącznie ilustracją kompozycyjną; w docelowym wnętrzu pozostaje wcześniej zatwierdzony „Pocałunek” Hayeza z 1859 roku.
+
+**Status:** koncepcja aranżacyjna strefy wypoczynkowej została zatwierdzona. Nie określa wymiarów wykonawczych, dokładnych odległości komunikacyjnych, konstrukcji mebli ani parametrów instalacji. Te kwestie pozostają do opracowania na dalszym etapie.
