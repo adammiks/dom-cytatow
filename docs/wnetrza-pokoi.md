@@ -762,3 +762,18 @@ Założenia:
 - skład zachowuje czytelność, elegancję i spójność z art déco.
 
 **Status:** wyśrodkowanie tekstu zostało zatwierdzone koncepcyjnie.
+
+
+### Częstotliwość zmiany prezentowanego cytatu
+
+Użytkownik ustalił, że główny cytat na ekranie będzie **zmieniany automatycznie raz w tygodniu**.
+
+Założenia:
+- nowy cytat pojawia się raz na tydzień, według ustalonego harmonogramu;
+- nadal możliwa jest zdalna, ręczna aktualizacja treści poza harmonogramem, np. przy okazji wydarzeń lub świąt literackich;
+- zmiana powinna odbywać się spokojnie, z nienachalnym przejściem;
+- każdy prezentowany cytat zachowuje podpis autora i tytuł dzieła.
+
+Dokładny dzień i godzina zmiany oraz sposób zarządzania harmonogramem pozostają do ustalenia.
+
+**Status:** cotygodniowa automatyczna zmiana cytatu została zatwierdzona koncepcyjnie.
