@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Dom Cytatów — logo</title>
+  <desc id="desc">Burgundowo-złoty emblemat łączący fasadę kamienicy z otwartą księgą, z nazwą Dom Cytatów.</desc>
+  <defs>
+    <style>
+      .burgundy{fill:#641D2B}.gold{fill:#B08A4A}.gold-stroke{stroke:#B08A4A;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;fill:none}
+      .cream{fill:#F4EBDD}.word{font-family:Georgia,'Times New Roman',serif;font-weight:600;letter-spacing:8px;fill:#641D2B}
+    </style>
+  </defs>
+  <g transform="translate(0 5)">
+    <path class="burgundy" d="M500 55 C292 55 145 206 145 405 L145 474 L855 474 L855 405 C855 206 708 55 500 55Z"/>
+    <path class="gold-stroke" d="M500 82 C309 82 172 220 172 407 L172 449 L828 449 L828 407 C828 220 691 82 500 82Z"/>
+    <path class="gold" d="M254 275 L500 157 L746 275 L746 295 L254 295Z"/>
+    <path class="cream" d="M280 286 L500 181 L720 286Z"/>
+    <path class="gold" d="M294 294 H706 V440 H294Z"/>
+    <path class="burgundy" d="M310 310 H690 V440 H310Z"/>
+    <path class="cream" d="M450 440 V310 Q450 260 500 260 Q550 260 550 310 V440Z"/>
+    <path class="gold" d="M465 440 V312 Q465 275 500 275 Q535 275 535 312 V440Z"/>
+    <path class="burgundy" d="M480 440 V316 Q480 290 500 290 Q520 290 520 316 V440Z"/>
+    <path class="gold-stroke" d="M350 335 V420 M650 335 V420 M330 350 H405 M595 350 H670 M500 290 V435"/>
+    <path class="gold" d="M245 440 H755 V458 H245Z"/>
+    <path class="gold-stroke" d="M500 454 V484"/>
+    <path class="burgundy" d="M112 500 Q300 490 500 590 Q700 490 888 500 L888 610 Q690 590 500 680 Q310 590 112 610Z"/>
+    <path class="gold-stroke" d="M112 500 Q300 490 500 590 Q700 490 888 500 M112 610 Q310 590 500 680 Q690 590 888 610"/>
+    <path class="gold-stroke" d="M500 590 V680 M135 523 Q320 520 500 610 Q680 520 865 523"/>
+    <path class="cream" d="M150 535 Q320 535 485 617 L485 649 Q315 575 150 582Z"/>
+    <path class="cream" d="M850 535 Q680 535 515 617 L515 649 Q685 575 850 582Z"/>
+    <path class="gold-stroke" d="M160 551 Q330 552 480 630 M840 551 Q670 552 520 630"/>
+    <path class="gold" d="M500 665 L520 685 L500 705 L480 685Z"/>
+  </g>
+  <g text-anchor="middle">
+    <text class="word" x="500" y="790" font-size="76">DOM</text>
+    <path class="gold-stroke" d="M245 825 H755"/>
+    <text class="word" x="500" y="900" font-size="78" letter-spacing="5">CYTATÓW</text>
+    <path class="gold-stroke" d="M310 940 H690"/>
+    <path class="gold" d="M500 925 L514 940 L500 955 L486 940Z"/>
+  </g>
+</svg>
