@@ -464,6 +464,17 @@ Poniższy układ jest **głównym przypisaniem półkowym**: każda pozycja ma j
       - **Kontekst:** skarga Franki pojawia się w rozmowie z Marcelą, która również wspomina ciężar swojego życia i samotną starość. Wypowiedź Franki jest głosem bohaterki, nie należy utożsamiać jej z bezpośrednim komentarzem autorki.
       - **Status:** zatwierdzony przez użytkownika.
 
+   2. **„Przysięga nie żart. Kiedy przysiągłem, że nie opuszczę, to nie opuściłem... i do śmierci tak, jak przysiągłem, nie opuszczę...”**
+      - **Autor:** Eliza Orzeszkowa.
+      - **Dzieło:** *Cham*.
+      - **Wypowiada:** Paweł.
+      - **Lokalizacja:** część III, strona 92 w wydaniu Gebethnera i Wolffa z 1932 roku; lokalizacja według wskazania w Wolnych Lekturach.
+      - **Źródło:** [Wolne Lektury — *Cham*](https://wolnelektury.pl/katalog/lektura/orzeszkowa-cham.html).
+      - **Motywy:** wierność, przysięga, odpowiedzialność, współczucie, przebaczenie, miłość mimo krzywdy.
+      - **Uzasadnienie:** Paweł traktuje daną obietnicę jako zobowiązanie na całe życie. Jego słowa pokazują miłość nie jako namiętność, lecz jako trudną, konsekwentną wierność drugiemu człowiekowi.
+      - **Kontekst:** Paweł mówi te słowa do Franki po jej powrocie. W zestawieniu z jej wcześniejszą skargą powstaje kontrast między doświadczeniem miłości, która rani i porzuca, a miłością, która trwa pomimo cierpienia.
+      - **Status:** zatwierdzony przez użytkownika.
+
 ### 2. Powieści światowe
 
 - Anna Karenina — Lew Tołstoj
