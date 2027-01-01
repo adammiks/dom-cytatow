@@ -564,3 +564,14 @@ Pierwszy cytat wybrany i zaakceptowany przez użytkownika do Salonu „Miłość
    - **Kontekst:** Carmen przedstawia miłość jako siłę nieposłuszną i niemożliwą do oswojenia. Habanera ustanawia jej niezależność jako jeden z głównych tematów opery.
 
 **Status:** pierwszy cytat zaakceptowany przez użytkownika. Cytat należy traktować jako brzmienie polskiego przekładu, nie jako dosłowny tekst oryginału francuskiego. Przed wykorzystaniem na ekranie trzeba potwierdzić dokładne brzmienie i dane tłumacza w wybranym wydaniu libretta. Kompozytorem jest Bizet; autorami libretta są Meilhac i Halévy.
+
+
+2. **„Na próżno, by uniknąć gorzkich odpowiedzi, na próżno będziesz tasować karty. Nic to nie da — karty są szczere i nie skłamią. […] Lecz jeśli masz umrzeć, jeśli straszne słowo zostało zapisane przez los, choćbyś zaczynała dwadzieścia razy, bezlitosna karta zawsze powtórzy: śmierć!”**
+   - **Źródło:** akt III, scena wróżenia z kart; aria Carmen z kartami („En vain pour éviter…”), libretto Henri Meilhaca i Ludovica Halévy’ego.
+   - **Wersja tekstu:** własne tłumaczenie z francuskiego oryginału, przygotowane roboczo na potrzeby katalogu; nie jest to cytat z ustalonego polskiego wydania libretta. Przy publikacji należy zachować to oznaczenie albo zastąpić tekst zweryfikowanym przekładem.
+   - **Tekst porównawczy:** [OperaForMe — libretto „Carmen”](https://operaforme.com/pl/carmen); oryginał francuski: [Wikisource — „Carmen”, akt III](https://fr.wikisource.org/wiki/Carmen_(opéra)/Acte_III).
+   - **Motywy:** przeznaczenie, śmierć, nieuchronność, tragizm, bunt, odwaga, świadomość własnego losu.
+   - **Kontekst:** podczas wróżenia z kart Frasquita i Mercedes widzą dla siebie pomyślną przyszłość. Carmen odkrywa natomiast, że karty zapowiadają śmierć — najpierw jej własną, a potem Don Joségo. Próbuje odczytać je ponownie, lecz przepowiednia się nie zmienia. W dalszej części arii nie poddaje się jednak biernie: deklaruje, że stawi czoło temu, co ją czeka.
+   - **Znaczenie zestawienia:** Habanera przedstawia miłość jako wolną i nieoswajalną; aria z kartami odsłania drugą stronę Carmen — świadomość tragicznego przeznaczenia i gotowość, by mu stawić czoło. Wolność nie oznacza tu możliwości uniknięcia każdego końca.
+
+**Status:** drugi cytat zaakceptowany przez użytkownika. Zestaw dwóch cytatów pokazuje dwa uzupełniające się wymiary postaci Carmen: wolność w miłości oraz bunt wobec nieuchronności losu.
