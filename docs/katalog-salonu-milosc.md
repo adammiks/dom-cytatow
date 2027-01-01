@@ -666,4 +666,16 @@ Pierwszy cytat wybrany i zaakceptowany przez użytkownika do Salonu „Miłość
    - **Brzmienie:** zapis zgodny z tekstem Wolnych Lektur; w propozycji użytkownika występowało dodatkowe „to” po słowie „otrzyma”, którego w przywołanym wydaniu nie ma.
    - **Motywy:** spełnienie pragnienia; miłość; oczekiwanie; pustka po osiągnięciu celu; rozczarowanie; psychologia uczuć.
    - **Uzasadnienie:** Stendhal opisuje paradoks spełnionego pragnienia: człowiek tak długo żyje oczekiwaniem, że po osiągnięciu celu traci dotychczasowy przedmiot tęsknoty, a nowe doświadczenie nie zdążyło jeszcze stać się wspomnieniem. Fragment pokazuje nieoczywistą stronę miłości — zamęt i pustkę, które mogą pojawić się tuż po spełnieniu.
-   - **Status:** zatwierdzony przez użytkownika. Drugi cytat zostanie wybrany osobno.
+   - **Status:** zatwierdzony przez użytkownika.
+
+
+2. **„Z chwilą gdy cię widzę, wszystkie obowiązki znikają, jestem już tylko miłością dla ciebie, lub raczej słowo miłość jest za słabe.”**
+   - **Autor:** Stendhal (Marie-Henri Beyle).
+   - **Dzieło:** *Czerwone i czarne*.
+   - **Lokalizacja:** tom II, rozdział LXXIII.
+   - **Postać i kontekst:** pani de Rênal mówi do Juliana Sorela o sile uczucia, które w jego obecności przesłania jej wszystkie inne obowiązki.
+   - **Źródło:** [Wikiźródła — *Czerwone i czarne*, tom II, rozdział LXXIII](https://pl.wikisource.org/wiki/Czerwone_i_czarne_%28Stendhal%2C_1932%29/Tom_II/LXXIII), wydanie z 1932 r.
+   - **Motywy:** miłość pochłaniająca; oddanie; namiętność; podporządkowanie uczuciu; konflikt miłości z obowiązkiem.
+   - **Uzasadnienie:** pani de Rênal opisuje uczucie tak intensywne, że w obecności ukochanego traci z pola widzenia wszystkie inne powinności. To kontrast wobec pierwszego cytatu, w którym spełnienie długo wyczekiwanego pragnienia przynosi osłupienie i pustkę.
+   - **Znaczenie zestawienia:** pierwszy fragment ukazuje chwilę po spełnieniu pragnienia — stan zamętu, gdy znika oczekiwanie; drugi przedstawia miłość jako siłę, która całkowicie wypełnia teraźniejszość i spycha na dalszy plan resztę świata. Razem pokazują dwa odmienne doświadczenia miłości: pustkę po osiągnięciu celu oraz uczucie przekraczające zwykłe miary.
+   - **Status:** zatwierdzony przez użytkownika.
