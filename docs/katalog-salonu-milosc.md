@@ -588,3 +588,13 @@ Pierwszy cytat wybrany i zaakceptowany przez użytkownika do Salonu „Miłość
    - **Kontekst i uzasadnienie:** wypowiedź odróżnia uczucie, które osłabia i pomniejsza człowieka, od miłości, która dodaje siły i pozwala wzrastać. Pasuje do Salonu „Miłość” jako refleksja nad tym, że dobra relacja nie powinna odbierać człowiekowi godności ani poczucia własnej wartości.
 
 **Status:** pierwszy cytat zaakceptowany przez użytkownika. Do uzupełnienia pozostaje dokładna lokalizacja oraz identyfikacja polskiego wydania i tłumaczenia. Drugi cytat zostanie wybrany osobno.
+
+
+2. **„Ponieważ nie można zmienić kierunku wiatru, trzeba się nauczyć ustawiać żagle.”**
+   - **Źródło:** powiedzenie przywołane w powieści „Cały ten błękit” Mélissy Da Costy.
+   - **Lokalizacja w utworze:** wspomnienie powiedzenia ojca bohaterki; w powieści zostaje ono przypisane Jamesowi Deanowi. Dokładne miejsce w konkretnym polskim wydaniu pozostaje do ustalenia.
+   - **Wskazane źródło katalogowe:** [Lubimyczytać.pl — cytaty z „Całego tego błękitu”](https://lubimyczytac.pl/cytaty/5182567/ksiazka/caly-ten-blekit). Serwis potwierdza przypisanie cytatu do książki; wpis czytelniczy podaje również kontekst wspomnienia słów ojca i przypisania powiedzenia Jamesowi Deanowi.
+   - **Motywy:** los i przeciwności; akceptacja tego, na co nie mamy wpływu; elastyczność; odwaga; nadzieja; umiejętność przystosowania się.
+   - **Kontekst i uzasadnienie:** metafora żagli przypomina, że nie zawsze możemy zmienić okoliczności, ale możemy szukać sposobu, by mimo nich płynąć dalej. W zestawieniu z pierwszym cytatem tworzy szerszą myśl: dobra miłość wzmacnia człowieka, a życiowa mądrość pomaga mu odnaleźć kierunek w trudnych warunkach.
+
+**Status:** drugi cytat zaakceptowany przez użytkownika. Cytat występuje w powieści, ale sama sentencja jest w jej kontekście przypisana Jamesowi Deanowi, nie należy więc przedstawiać jej jako autorskiej myśli Mélissy Da Costy. Dokładne miejsce i brzmienie należy jeszcze porównać z wybranym wydaniem.
