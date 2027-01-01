@@ -837,3 +837,18 @@ Plansza jest przygotowana w wymiarze 210 × 75 mm i zawiera przykłady w skali 1
 Przed produkcją należy wykonać próbki na docelowym materiale i przy użyciu wybranej techniki. Trzeba ocenić czytelność napisu, ciągłość cienkich linii i zachowanie drobnych detali. Ostateczny minimalny rozmiar zależy od materiału, metody grawerowania, głębokości i kontrastu. W razie potrzeby należy zastosować sam symbol bez napisu na bardzo małych powierzchniach.
 
 **Status:** przygotowano wersję grawerską z tekstem jako krzywymi oraz planszę do kontroli skali; fizyczna próba u wykonawcy pozostaje konieczna.
+
+### Cyfrowa prezentacja logo na wyposażeniu Kącika Refleksji — zatwierdzony zakres
+
+Użytkownik potwierdził, że Dom Cytatów jest projektem realizowanym cyfrowo. Logo i wyposażenie Kącika Refleksji mają być opracowywane oraz prezentowane jako elementy cyfrowej aranżacji, bez zakładania fizycznej produkcji przedmiotów.
+
+Zatwierdzone zasady:
+- **Logo:** pozostaje w wersji wektorowej jako podstawowy plik znaku.
+- **Pióra wieczne:** logo będzie przedstawione jako cyfrowy grawer na korpusie pióra.
+- **Naczynie na atrament:** otrzyma cyfrowe oznaczenie logo.
+- **Przybornik:** logo zostanie pokazane na wieku lub przedniej ściance.
+- **Kontrola skali:** czytelność i proporcje oznaczenia będą oceniane na wizualizacjach w kilku rozmiarach, bez drukowania i bez fizycznych prób.
+
+Wizualizacje mają zachować proporcje znaku, odpowiednią czytelność i wiarygodny wygląd graweru/oznaczenia na różnych materiałach. Nie należy opisywać tych elementów jako fizycznie wykonanych ani wymagać prób produkcyjnych.
+
+**Status:** cyfrowny sposób prezentacji logo na wyposażeniu oraz kontrola skali wyłącznie na wizualizacjach zostały zatwierdzone.
