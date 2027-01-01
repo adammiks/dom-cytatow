@@ -792,3 +792,25 @@ Zatwierdzone zasady:
 Kalendarz będzie wspólny dla całego Domu Cytatów, ale cytaty będą mogły być dobierane do tematów i konkretnych pokoi. Szczegóły obsługi wielu wydarzeń przypadających tego samego dnia oraz zarządzania kalendarzem zostaną ustalone podczas projektowania funkcjonalnego.
 
 **Status:** powiązanie ekranu z kalendarzem i powyższe zasady zostały zaakceptowane koncepcyjnie. Automatyzacja nie została jeszcze zaimplementowana.
+
+## Kącik Refleksji — zatwierdzone logo Domu Cytatów
+
+Użytkownik zaakceptował koncepcję logo Domu Cytatów przedstawioną w formie projektu graficznego.
+
+Założenia znaku:
+- kompozycja inspirowana klasycznym, eleganckim art déco;
+- centralny motyw otwartej księgi połączonej z uproszczoną fasadą kamienicy;
+- emblemat ujęty w symetryczną, łukową formę;
+- kolorystyka: głęboki burgund oraz stare złoto;
+- nazwa „DOM CYTATÓW” umieszczona pod emblematem elegancką typografią szeryfową;
+- geometryczne, oszczędne detale dekoracyjne, bez nadmiernego ornamentu.
+
+Logo ma być wspólnym znakiem identyfikacyjnym Domu Cytatów, również dla analogicznego wyposażenia Kącika Refleksji:
+- papieru listowego — w lewym górnym rogu;
+- piór wiecznych — jako subtelny grawer na korpusie;
+- naczynia na atrament — jako dyskretne oznaczenie;
+- przybornika — na wieku lub przedniej ściance.
+
+Na przedmiotach użytkowych należy stosować odpowiednio uproszczoną, czytelną wersję znaku, dostosowaną do techniki wykonania i niewielkiej powierzchni. Zachować spójność proporcji, kolorystyki i charakteru logo.
+
+**Status:** koncepcja logo została zaakceptowana przez użytkownika. Projekt wymaga przygotowania wersji produkcyjnych (m.in. wektorowej, jednobarwnej i uproszczonej do graweru); sam projekt poglądowy nie jest jeszcze plikiem produkcyjnym.
