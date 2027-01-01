@@ -864,3 +864,18 @@ Użytkownik zaakceptował wspólną koncepcję wizualną cyfrowego zestawu wypos
 Całość utrzymana jest w palecie burgundu, starego złota i ciemnego drewna, w stylistyce eleganckiego gabinetu literackiego. Wizualizacja ma charakter poglądowy i cyfrowy; nie oznacza wykonania ani planowania fizycznych przedmiotów. Ocena skali odbywa się wyłącznie na wizualizacjach.
 
 **Status:** wspólna koncepcja wizualna zestawu została zaakceptowana przez użytkownika.
+
+
+### Papier listowy i kartki Kącika Refleksji — zatwierdzona forma
+
+Użytkownik zatwierdził prostą, pozbawioną zdobień formę papieru listowego i kartek do zapisywania własnych myśli.
+
+Założenia:
+- kolor papieru: kremowy;
+- faktura: prosta, bez dekoracyjnej faktury ani wizualnych imitacji ozdobnego papieru;
+- powierzchnia: bez dodatkowych zdobień, ornamentów, ramek i wzorów;
+- logo Domu Cytatów pozostaje umieszczone w lewym górnym rogu kartki, zgodnie z wcześniejszą decyzją.
+
+Projekt papieru jest elementem cyfrowej aranżacji Kącika Refleksji; nie zakłada fizycznego druku.
+
+**Status:** kolor, prostą fakturę i brak zdobień zatwierdzono koncepcyjnie.
