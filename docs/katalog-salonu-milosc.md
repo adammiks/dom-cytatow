@@ -511,3 +511,24 @@ Poniższy układ jest **głównym przypisaniem półkowym**: każda pozycja ma j
 - Zanim się pojawiłeś — Jojo Moyes
 
 **Kontrola kompletności:** 50 pozycji, 50 przypisań głównych, bez powtórzeń. Tytuły, które mogą pasować do kilku działów, otrzymują jedno miejsce na półce, a pozostałe skojarzenia pozostają w polu „Powiązane pokoje i tematy” ich rekordu.
+
+
+## Cytaty — zatwierdzone zestawy
+
+### „Lalka” — Bolesław Prus
+
+Dwa cytaty wybrane do Salonu „Miłość” i zaakceptowane przez użytkownika:
+
+1. **„Kochanek wszystko wybaczy kochance, wyjąwszy drugiego kochanka…”**
+   - **Źródło:** tom II, rozdział II „Szare dnie i krwawe godziny”.
+   - **Wskazane wydanie online:** Wolne Lektury, [Lalka — tom drugi](https://wolnelektury.pl/katalog/lektura/lalka-tom-drugi.html).
+   - **Motywy:** miłość, zazdrość, zdrada, wierność, rozczarowanie.
+   - **Kontekst:** kwestia wypowiedziana przez aktora podczas przedstawienia teatralnego w świecie powieści; Wokulski odnosi ją do własnej sytuacji uczuciowej.
+
+2. **„Odtąd serce jego nie zaznało spokoju.”**
+   - **Źródło:** tom I, fragment 521; opisuje reakcję Wokulskiego po pierwszym zobaczeniu Izabeli Łęckiej. W wydaniu PDF Wolnych Lektur fragment znajduje się na stronie 31.
+   - **Wskazane wydanie online:** Wolne Lektury, [Lalka — tom pierwszy](https://wolnelektury.pl/katalog/lektura/lalka-tom-pierwszy.html).
+   - **Motywy:** miłość, zauroczenie, tęsknota, niepokój serca, początek namiętności.
+   - **Kontekst:** narrator opisuje początek uczucia Wokulskiego do Izabeli.
+
+**Status:** oba cytaty zaakceptowane przez użytkownika jako zestaw dwóch cytatów z „Lalki”. Przed publikacją na ekranie cytatów należy zachować pełne oznaczenie dzieła i tomu oraz sprawdzić zapis względem wybranego wydania.
