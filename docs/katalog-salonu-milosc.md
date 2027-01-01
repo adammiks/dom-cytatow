@@ -551,3 +551,16 @@ Dwa cytaty wybrane do Salonu „Miłość” i zaakceptowane przez użytkownika.
    - **Kontekst:** Carmen odrzuca możliwość powrotu do Joségo i nie zgadza się, by miłość oznaczała rezygnację z wolności.
 
 **Status:** oba cytaty zaakceptowane przez użytkownika jako zestaw do noweli Prospera Mériméego. Ich zestawienie jest celowe: pierwszy ukazuje okrucieństwo i przemoc wpisane w opowiadaną relację, drugi podkreśla niezależność Carmen i jej odmowę podporządkowania się. Nowela Mériméego jest odrębnym dziełem od opery „Carmen” Georges’a Bizeta; cytaty przypisane są wyłącznie noweli.
+
+
+### „Carmen” — Georges Bizet (opera; libretto Henri Meilhac i Ludovic Halévy)
+
+Pierwszy cytat wybrany i zaakceptowany przez użytkownika do Salonu „Miłość”:
+
+1. **„Miłość to zbuntowany ptak, którego nikt nie zdoła oswoić”.**
+   - **Źródło:** akt I, Habanera („L'amour est un oiseau rebelle”); libretto Henri Meilhaca i Ludovica Halévy’ego, muzyka Georges’a Bizeta.
+   - **Wskazany tekst:** [OperaForMe — libretto równoległe francusko-polskie](https://operafor.me/) — polskie brzmienie cytatu należy ostatecznie przypisać do konkretnej wersji przekładu przed publikacją.
+   - **Motywy:** miłość, wolność, niezależność, nieprzewidywalność uczucia, niezgoda na podporządkowanie.
+   - **Kontekst:** Carmen przedstawia miłość jako siłę nieposłuszną i niemożliwą do oswojenia. Habanera ustanawia jej niezależność jako jeden z głównych tematów opery.
+
+**Status:** pierwszy cytat zaakceptowany przez użytkownika. Cytat należy traktować jako brzmienie polskiego przekładu, nie jako dosłowny tekst oryginału francuskiego. Przed wykorzystaniem na ekranie trzeba potwierdzić dokładne brzmienie i dane tłumacza w wybranym wydaniu libretta. Kompozytorem jest Bizet; autorami libretta są Meilhac i Halévy.
