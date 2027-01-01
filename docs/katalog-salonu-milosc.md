@@ -623,3 +623,32 @@ Pierwszy cytat wybrany i zaakceptowany przez użytkownika do Salonu „Miłość
    - **Kontekst i uzasadnienie:** metafora żagli przypomina, że nie zawsze możemy zmienić okoliczności, ale możemy szukać sposobu, by mimo nich płynąć dalej. W zestawieniu z pierwszym cytatem tworzy szerszą myśl: dobra miłość wzmacnia człowieka, a życiowa mądrość pomaga mu odnaleźć kierunek w trudnych warunkach.
 
 **Status:** drugi cytat zaakceptowany przez użytkownika. Cytat występuje w powieści, ale sama sentencja jest w jej kontekście przypisana Jamesowi Deanowi, nie należy więc przedstawiać jej jako autorskiej myśli Mélissy Da Costy. Dokładne miejsce i brzmienie należy jeszcze porównać z wybranym wydaniem.
+
+
+### „Chłopi” — Władysław Stanisław Reymont
+
+Dwa cytaty wybrane do Salonu „Miłość” i zaakceptowane przez użytkownika. Zestaw pokazuje dwa oblicza relacji Jagny i Antka: zazdrość, która rodzi gniew i wypiera miłość, oraz namiętność przedstawioną jako gwałtowny żywioł.
+
+1. **„Nie, nie miłowanie w nim wzrastało, ino złość i tysiące uczuć nienawistnych, aż się zdziwił temu! Suka, ścierwa, rzucili jej gnat, to i poszła! — myślał. Ale przyszły nań wspomnienia, wypełzły skądciś, z tych pól nagich, z dróg, z sadów sczerniałych i pokurczonych i osiadły mu serce, czepiały się myśli, majaczyły przed oczami… aż pot pokrył mu czoło, oczy rozbłysły i dreszcz go przechodził mocny, ognisty!... Hej, a tam w sadzie… a w lesie… a kiedyś razem powracali z miasta…”**
+   - **Autor:** Władysław Stanisław Reymont.
+   - **Dzieło:** *Chłopi*, tom I, „Jesień”.
+   - **Perspektywa:** narrator przedstawia myśli i wspomnienia Antka.
+   - **Lokalizacja:** fragment 2141 w numeracji Wolnych Lektur; tekst w wydaniu online, strona 84 PDF.
+   - **Źródło:** [Wolne Lektury — *Chłopi*, część pierwsza: „Jesień”](https://wolnelektury.pl/katalog/lektura/chlopi-czesc-pierwsza-jesien.html).
+   - **Motywy:** zazdrość; namiętność; gniew; wyparcie uczuć; wspomnienia; tęsknota; konflikt między miłością a urażoną dumą.
+   - **Uzasadnienie:** Antek próbuje nazwać swoje uczucia złością i nienawiścią, lecz wspomnienia bliskości z Jagną nie pozwalają mu uwolnić się od dawnego miłowania. Fragment pokazuje, jak zazdrość i poczucie odrzucenia splatają się z tęsknotą.
+   - **Kontekst tekstowy:** użytkownik zaproponował dłuższy fragment obejmujący także wcześniejsze zdania sceny. Powyższy zapis koncentruje się na jego kluczowej części; przy publikacji można przywrócić pełny zakres wskazany przez użytkownika. Brzmienie i pisownię ujednolicono według tekstu Wolnych Lektur.
+   - **Status:** zatwierdzony przez użytkownika.
+
+2. **„Ale oni oślepli na wszystko, burza się w nich zerwała i rosła wzmagając się co mgnienie, przewalała się z serca do serca potokiem palących a niewypowiedzianych żądz, błyskawicowych spojrzeń, bolesnych drżeń, niepokojów nagłych, całunków parzących, słów splątanych, bezładnych a olśniewających niby dzikie mioty piorunów, oniemień śmiertelnych, tkliwości, a takiego czaru zarazem…”**
+   - **Autor:** Władysław Stanisław Reymont.
+   - **Dzieło:** *Chłopi*, tom II, „Zima”.
+   - **Perspektywa:** narrator opisuje namiętność Antka i Jagny.
+   - **Lokalizacja:** strona 209 tekstu Wolnych Lektur; w wydaniu PDF tomu „Zima” fragment znajduje się na stronie 96.
+   - **Źródło:** [Wolne Lektury — *Chłopi*, część druga: „Zima”](https://wolnelektury.pl/katalog/lektura/reymont-chlopi-zima/).
+   - **Motywy:** namiętność; pożądanie; zatracenie; cielesność; wzajemne przyciąganie; żywioł uczuć.
+   - **Uzasadnienie:** Reymont przedstawia uczucie jako burzę, która ogarnia oboje i odbiera im zdolność dostrzegania świata poza sobą. To obraz miłości gwałtownej, zmysłowej i niepoddającej się spokojnej kontroli.
+   - **Uwaga redakcyjna:** w pierwszej propozycji pojawiła się forma „oślepili”; tekst źródłowy podaje „oślepli”. W katalogu zapisano brzmienie zgodne z Wolnymi Lekturami. Wielokropek na końcu oznacza skrócenie dalszego ciągu zdania.
+   - **Status:** zatwierdzony przez użytkownika.
+
+**Znaczenie zestawienia:** pierwszy fragment pokazuje Antka rozdart ego między zazdrością a powracającą tęsknotą; drugi odsłania namiętność, która wcześniej stała się źródłem tego rozdarcia. Razem ukazują miłość jako uczucie intensywne, ale niekoniecznie dające szczęście ani spokój.
