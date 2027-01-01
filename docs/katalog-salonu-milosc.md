@@ -450,6 +450,20 @@ Poniższy układ jest **głównym przypisaniem półkowym**: każda pozycja ma j
 - W pustyni i w puszczy — Henryk Sienkiewicz
 - Ziemia obiecana — Władysław Stanisław Reymont
 
+   
+   **Wybrane cytaty**
+   
+   1. **„A jaż co zyskała u nich! Figa, rożek i pierożek zostawały mi zawsze z każdej tej miłości i z każdej tej służby. Kiedy najwięcej lubiłam, lubić przestawali. Kiedy chorowałam, do szpitala mnie rzucali. Kiedy zamąż szłam, trzy dziurawe koszule miałam. Oj, świat! oj, ludzie! Żeby taki świat pioruny spaliły! Żeby tacy ludzie wskróś ziemi przewalili się!”**
+      - **Autor:** Eliza Orzeszkowa.
+      - **Dzieło:** *Cham*.
+      - **Wypowiada:** Franka, w rozmowie z Marcelą.
+      - **Lokalizacja:** część II, fragment 645 w numeracji Wolnych Lektur.
+      - **Źródło:** [Wolne Lektury — *Cham*](https://wolnelektury.pl/katalog/lektura/orzeszkowa-cham.html), tekst na podstawie wydania Gebethnera i Wolffa, Warszawa 1932.
+      - **Motywy:** zawiedzione uczucia, wykorzystanie, porzucenie, rozczarowanie miłością, gniew i żal.
+      - **Uzasadnienie:** Franka podsumowuje doświadczenia kolejnych relacji, w których jej uczucie i oddanie nie spotykały się z wzajemnością. Fragment pokazuje gorzką, bolesną stronę miłości — bez romantycznego upiększenia.
+      - **Kontekst:** skarga Franki pojawia się w rozmowie z Marcelą, która również wspomina ciężar swojego życia i samotną starość. Wypowiedź Franki jest głosem bohaterki, nie należy utożsamiać jej z bezpośrednim komentarzem autorki.
+      - **Status:** zatwierdzony przez użytkownika.
+
 ### 2. Powieści światowe
 
 - Anna Karenina — Lew Tołstoj
