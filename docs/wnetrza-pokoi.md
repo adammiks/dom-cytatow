@@ -824,3 +824,16 @@ Przygotowano dwa edytowalne pliki SVG:
 Przed wykonaniem fizycznych przedmiotów należy sprawdzić minimalne grubości linii, czytelność w docelowej skali oraz możliwości konkretnej techniki grawerowania. W razie potrzeby przygotować wariant samego symbolu bez napisu. Wersje z tekstem należy przed produkcją zamienić na krzywe, aby uniezależnić wygląd od dostępności fontów.
 
 **Status:** przygotowano robocze pliki wektorowe SVG; wymagają próby skali i technicznej adaptacji do wybranej metody produkcji.
+
+### Kontrola skali i przygotowanie wersji grawerskiej
+
+W pliku `assets/logo/dom-cytatow-grawer.svg` napis „DOM CYTATÓW” został zamieniony na ścieżki wektorowe, dzięki czemu jego wygląd nie zależy od fontów zainstalowanych u wykonawcy.
+
+Przygotowano planszę kontrolną:
+- [Próba skali graweru — 30 mm, 25 mm i 20 mm](../assets/logo/proba-skali-grawer.svg).
+
+Plansza jest przygotowana w wymiarze 210 × 75 mm i zawiera przykłady w skali 1:1. Przy wydruku należy wyłączyć opcję dopasowania do strony. To kontrola wstępna, a nie potwierdzenie jakości rzeczywistego graweru.
+
+Przed produkcją należy wykonać próbki na docelowym materiale i przy użyciu wybranej techniki. Trzeba ocenić czytelność napisu, ciągłość cienkich linii i zachowanie drobnych detali. Ostateczny minimalny rozmiar zależy od materiału, metody grawerowania, głębokości i kontrastu. W razie potrzeby należy zastosować sam symbol bez napisu na bardzo małych powierzchniach.
+
+**Status:** przygotowano wersję grawerską z tekstem jako krzywymi oraz planszę do kontroli skali; fizyczna próba u wykonawcy pozostaje konieczna.
