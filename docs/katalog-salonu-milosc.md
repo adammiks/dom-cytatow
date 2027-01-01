@@ -652,3 +652,18 @@ Dwa cytaty wybrane do Salonu „Miłość” i zaakceptowane przez użytkownika.
    - **Status:** zatwierdzony przez użytkownika.
 
 **Znaczenie zestawienia:** pierwszy fragment pokazuje Antka rozdart ego między zazdrością a powracającą tęsknotą; drugi odsłania namiętność, która wcześniej stała się źródłem tego rozdarcia. Razem ukazują miłość jako uczucie intensywne, ale niekoniecznie dające szczęście ani spokój.
+
+
+### „Czerwone i czarne” — Stendhal
+
+Pierwszy cytat wybrany i zaakceptowany przez użytkownika do Salonu „Miłość”:
+
+1. **„Ogarnął go stan owego osłupienia oraz dziwnego zamętu, w jaki popada dusza, skoro otrzyma, czego dawno pragnęła. Przywykła pragnąć, nie ma już czego pragnąć, a nie ma jeszcze wspomnień.”**
+   - **Autor:** Stendhal (Marie-Henri Beyle).
+   - **Dzieło:** *Czerwone i czarne*.
+   - **Lokalizacja:** część I, rozdział XV „Kogut pieje”; scena po zbliżeniu Juliana Sorela i pani de Rênal.
+   - **Źródło:** [Wolne Lektury — *Czerwone i czarne*](https://wolnelektury.pl/katalog/lektura/stendhal-czerwone-i-czarne/), tekst w wydaniu online, strona 46 PDF.
+   - **Brzmienie:** zapis zgodny z tekstem Wolnych Lektur; w propozycji użytkownika występowało dodatkowe „to” po słowie „otrzyma”, którego w przywołanym wydaniu nie ma.
+   - **Motywy:** spełnienie pragnienia; miłość; oczekiwanie; pustka po osiągnięciu celu; rozczarowanie; psychologia uczuć.
+   - **Uzasadnienie:** Stendhal opisuje paradoks spełnionego pragnienia: człowiek tak długo żyje oczekiwaniem, że po osiągnięciu celu traci dotychczasowy przedmiot tęsknoty, a nowe doświadczenie nie zdążyło jeszcze stać się wspomnieniem. Fragment pokazuje nieoczywistą stronę miłości — zamęt i pustkę, które mogą pojawić się tuż po spełnieniu.
+   - **Status:** zatwierdzony przez użytkownika. Drugi cytat zostanie wybrany osobno.
