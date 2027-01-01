@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-labelledby="title desc">
+  <title id="title">Dom Cytatów — znak do grawerowania</title>
+  <desc id="desc">Jednobarwny, uproszczony znak otwartej księgi i kamienicy, z nazwą Dom Cytatów.</desc>
+  <g fill="none" stroke="#641D2B" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M300 24 C205 24 135 94 135 185 V210 H465 V185 C465 94 395 24 300 24Z"/>
+    <path d="M190 145 L300 82 L410 145 V206 H190Z"/>
+    <path d="M270 206 V145 Q270 113 300 113 Q330 113 330 145 V206"/>
+    <path d="M300 114 V205 M215 164 H255 M345 164 H385"/>
+    <path d="M70 230 Q190 220 300 292 Q410 220 530 230 V300 Q405 286 300 350 Q195 286 70 300Z"/>
+    <path d="M300 292 V350 M90 250 Q205 250 290 310 M510 250 Q395 250 310 310"/>
+  </g>
+  <g fill="#641D2B" font-family="Georgia,'Times New Roman',serif" text-anchor="middle">
+    <text x="300" y="395" font-size="34" font-weight="bold" letter-spacing="4">DOM CYTATÓW</text>
+  </g>
+</svg>
