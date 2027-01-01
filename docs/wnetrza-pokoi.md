@@ -852,3 +852,15 @@ Zatwierdzone zasady:
 Wizualizacje mają zachować proporcje znaku, odpowiednią czytelność i wiarygodny wygląd graweru/oznaczenia na różnych materiałach. Nie należy opisywać tych elementów jako fizycznie wykonanych ani wymagać prób produkcyjnych.
 
 **Status:** cyfrowny sposób prezentacji logo na wyposażeniu oraz kontrola skali wyłącznie na wizualizacjach zostały zatwierdzone.
+
+### Zatwierdzona wizualizacja cyfrowego zestawu z logo Domu Cytatów
+
+Użytkownik zaakceptował wspólną koncepcję wizualną cyfrowego zestawu wyposażenia Kącika Refleksji:
+- pióro wieczne w burgundowej tonacji ze złotymi detalami i cyfrowym grawerem logo na korpusie;
+- naczynie na atrament z dyskretnym oznaczeniem logo;
+- elegancki przybornik w burgundowym wykończeniu z logo na przedniej ściance;
+- porównanie czytelności znaku w kilku rozmiarach: 30 mm, 25 mm i 20 mm.
+
+Całość utrzymana jest w palecie burgundu, starego złota i ciemnego drewna, w stylistyce eleganckiego gabinetu literackiego. Wizualizacja ma charakter poglądowy i cyfrowy; nie oznacza wykonania ani planowania fizycznych przedmiotów. Ocena skali odbywa się wyłącznie na wizualizacjach.
+
+**Status:** wspólna koncepcja wizualna zestawu została zaakceptowana przez użytkownika.
