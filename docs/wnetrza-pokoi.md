@@ -814,3 +814,13 @@ Logo ma być wspólnym znakiem identyfikacyjnym Domu Cytatów, również dla ana
 Na przedmiotach użytkowych należy stosować odpowiednio uproszczoną, czytelną wersję znaku, dostosowaną do techniki wykonania i niewielkiej powierzchni. Zachować spójność proporcji, kolorystyki i charakteru logo.
 
 **Status:** koncepcja logo została zaakceptowana przez użytkownika. Projekt wymaga przygotowania wersji produkcyjnych (m.in. wektorowej, jednobarwnej i uproszczonej do graweru); sam projekt poglądowy nie jest jeszcze plikiem produkcyjnym.
+
+### Pliki wektorowe logo
+
+Przygotowano dwa edytowalne pliki SVG:
+- [Pełne logo Domu Cytatów](../assets/logo/dom-cytatow.svg) — wersja burgundowo-złota z emblematem kamienicy i otwartej księgi.
+- [Uproszczony znak do grawerowania](../assets/logo/dom-cytatow-grawer.svg) — jednobarwna wersja o ograniczonej liczbie detali, przeznaczona jako punkt wyjścia do znakowania piór, naczynia na atrament i przybornika.
+
+Przed wykonaniem fizycznych przedmiotów należy sprawdzić minimalne grubości linii, czytelność w docelowej skali oraz możliwości konkretnej techniki grawerowania. W razie potrzeby przygotować wariant samego symbolu bez napisu. Wersje z tekstem należy przed produkcją zamienić na krzywe, aby uniezależnić wygląd od dostępności fontów.
+
+**Status:** przygotowano robocze pliki wektorowe SVG; wymagają próby skali i technicznej adaptacji do wybranej metody produkcji.
