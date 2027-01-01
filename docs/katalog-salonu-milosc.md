@@ -532,3 +532,22 @@ Dwa cytaty wybrane do Salonu „Miłość” i zaakceptowane przez użytkownika:
    - **Kontekst:** narrator opisuje początek uczucia Wokulskiego do Izabeli.
 
 **Status:** oba cytaty zaakceptowane przez użytkownika jako zestaw dwóch cytatów z „Lalki”. Przed publikacją na ekranie cytatów należy zachować pełne oznaczenie dzieła i tomu oraz sprawdzić zapis względem wybranego wydania.
+
+
+### „Carmen” — Prosper Mérimée
+
+Dwa cytaty wybrane do Salonu „Miłość” i zaakceptowane przez użytkownika. Zestaw celowo zestawia brutalność relacji z niezgodą Carmen na utratę wolności.
+
+1. **„Pewnego razu pchnął ją nożem. I cóż, ona kochała go tym mocniej! Kobiety są już takie, zwłaszcza Andaluzyjki. Ta była dumna z blizny, którą miała na ramieniu, i pokazywała ją niby najpiękniejszą rzecz na świecie. A przy tym José Maria, na dobitkę, był bardzo złym kolegą!… W wyprawie, którą odbyliśmy razem, urządził się tak dobrze, że cały zysk przypadł jemu, a nam guzy i kłopoty.”**
+   - **Źródło:** nowela „Carmen”, fragment 240 w wydaniu Wolnych Lektur; przekład Tadeusza Boya-Żeleńskiego.
+   - **Wskazane wydanie online:** Wolne Lektury, [Carmen](https://wolnelektury.pl/katalog/lektura/merimee-carmen.html).
+   - **Motywy:** przemoc, toksyczne przywiązanie, namiętność, zazdrość, krzywda, ironia narratora.
+   - **Kontekst:** narrator przytacza historię kobiety, która z dumą nosi bliznę po przemocy kochanka. Fragment pokazuje okrutny wymiar relacji i zawiera uogólnienie narratora o kobietach, które warto odczytywać krytycznie, a nie jako prawdę o miłości.
+
+2. **„Jako mój rom masz prawo zabić swoją romi, ale Carmen zawsze będzie wolna.”**
+   - **Źródło:** nowela „Carmen”, część III, fragment 339; przekład Tadeusza Boya-Żeleńskiego.
+   - **Wskazane wydanie online:** Wolne Lektury, [Carmen](https://wolnelektury.pl/katalog/lektura/merimee-carmen.html).
+   - **Motywy:** wolność, niezależność, zaborczość, granice w relacji, odmowa podporządkowania.
+   - **Kontekst:** Carmen odrzuca możliwość powrotu do Joségo i nie zgadza się, by miłość oznaczała rezygnację z wolności.
+
+**Status:** oba cytaty zaakceptowane przez użytkownika jako zestaw do noweli Prospera Mériméego. Ich zestawienie jest celowe: pierwszy ukazuje okrucieństwo i przemoc wpisane w opowiadaną relację, drugi podkreśla niezależność Carmen i jej odmowę podporządkowania się. Nowela Mériméego jest odrębnym dziełem od opery „Carmen” Georges’a Bizeta; cytaty przypisane są wyłącznie noweli.
