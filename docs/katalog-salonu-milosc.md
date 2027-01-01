@@ -575,3 +575,16 @@ Pierwszy cytat wybrany i zaakceptowany przez użytkownika do Salonu „Miłość
    - **Znaczenie zestawienia:** Habanera przedstawia miłość jako wolną i nieoswajalną; aria z kartami odsłania drugą stronę Carmen — świadomość tragicznego przeznaczenia i gotowość, by mu stawić czoło. Wolność nie oznacza tu możliwości uniknięcia każdego końca.
 
 **Status:** drugi cytat zaakceptowany przez użytkownika. Zestaw dwóch cytatów pokazuje dwa uzupełniające się wymiary postaci Carmen: wolność w miłości oraz bunt wobec nieuchronności losu.
+
+### „Cały ten błękit” — Mélissa Da Costa
+
+Pierwszy cytat wybrany i zaakceptowany przez użytkownika do Salonu „Miłość”:
+
+1. **„... czasami pozwalamy, żeby nasze uczucia nas osłabiały. Miłość, ta prawdziwa, zawsze powinna sprawiać, że czujemy się więksi. Nigdy na odwrót.”**
+   - **Źródło:** powieść „Cały ten błękit” Mélissy Da Costy.
+   - **Lokalizacja w utworze:** do ustalenia na podstawie konkretnego polskiego wydania.
+   - **Brzmienie:** cytat przekazany przez użytkownika; przed publikacją należy porównać zapis, interpunkcję i tłumaczenie z wybranym wydaniem.
+   - **Motywy:** miłość; siła i słabość; poczucie własnej wartości; bliskość; wzajemne wsparcie; rozwój osobisty.
+   - **Kontekst i uzasadnienie:** wypowiedź odróżnia uczucie, które osłabia i pomniejsza człowieka, od miłości, która dodaje siły i pozwala wzrastać. Pasuje do Salonu „Miłość” jako refleksja nad tym, że dobra relacja nie powinna odbierać człowiekowi godności ani poczucia własnej wartości.
+
+**Status:** pierwszy cytat zaakceptowany przez użytkownika. Do uzupełnienia pozostaje dokładna lokalizacja oraz identyfikacja polskiego wydania i tłumaczenia. Drugi cytat zostanie wybrany osobno.
